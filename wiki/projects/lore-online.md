@@ -1,0 +1,133 @@
+---
+type: project
+title: Lore Online
+aliases: [lore-online, online repo, online delivery plan]
+tags: [online, platform, plan]
+status: draft
+lang: en
+created: 2026-11-17
+updated: 2026-11-18
+repo: "~/Projects/lore-dungeon/lore-online"
+sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]"]
+related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
+uses: ["[[godot]]"]
+depends_on: []
+part_of: ["[[multiplayer-engine]]"]
+---
+# Lore Online
+
+The shared online part of the [[multiplayer-engine]]: its own repository and Claude Code session,
+next to the two game sessions. Steps and actions for all three sessions are below
+([[multiplayer-note]], Q&A 2026-11-17).
+
+## Status (2026-11-18)
+- **Step 0 done** for Lore Online: the contract (**protocol v1**) was approved on 2026-11-18;
+  free-tier check and privacy policy draft written ([[lore-online-repo-docs]]).
+- **Step 1 nearly done** for Lore Online: slices S1–S8 done — room service, Edgegap check with the
+  reference server (S4b), client add-on with panel (S7), leaderboards, reports and Delete my data
+  (S5), admin and privacy pages (S6), and the **production deploy** on workers.dev with a cloud
+  end-to-end match (S8). **Cloudflare Access on `/admin` is done** (commit `63355e8`)
+  ([[lore-online-repo-docs]]). Room service language: [[room-service-typescript]].
+- **Lore Bomber's side of S9 is built** (not released): game server behind the Lore Online door,
+  prediction, rejoin, "Play online" with the add-on's panel. A whole match was played on one Mac
+  against the local room service, with Lore Online's launcher starting Bomber servers
+  ([[lore-bomber-repo-docs]]).
+- Left for Step 1: the **Bomber server image is built and pushed** (`bomber-0.6.0-36ec6b5`); its
+  Edgegap app version and switching the room service from the reference server to it are left;
+  then the deployed address in the game and the friends beta.
+
+## Three Claude Code sessions
+| Session | Repo | Builds |
+|---|---|---|
+| **Lore Online** (new) | `~/Projects/lore-dungeon/lore-online` | Cloudflare room service, D1, Edgegap setup, admin page, the contract, the shared Godot add-on |
+| **Lore Bomber** | `~/Projects/lore-dungeon/lore-bomber` | Bomber server mode (headless, ENet/UDP), prediction, online screens |
+| **Lore Chess** | `~/Projects/lore-dungeon/chess` | Chess server mode (many games per server), online screens |
+
+Game servers live in each game's repo (same rules offline and online). Shared client code is a
+**Godot add-on in `lore-online`**, copied into both games.
+
+## Decisions (Q&A 2026-11-17)
+| Topic | Decision |
+|---|---|
+| Contract | **Markdown protocol doc + JSON schemas**, owned by Lore Online |
+| Shared client code | Godot add-on in `lore-online` (e.g. `addons/lore_online`), copied into the games |
+| Bomber transport | **ENet over UDP** |
+| Guests | **Device ID + chosen display name** |
+| Leaderboards | **All players**, guests included |
+| Accounts later | **Google / Apple / Discord** sign-in |
+| Chat | **Room chat only**, word filter, rate limit, **off for guests** (fixed messages for guests) |
+| Chat age limit | None |
+| Reports | Reviewed by me on a **simple admin page** (mute, ban, delete) |
+| Privacy | **Privacy policy**, **Delete my data** button, chat kept **30 days** unless reported |
+| Start | **Now, contract only**, while Bomber builds 0.6.0 |
+
+## Steps and actions
+
+### Step 0 — now (in parallel)
+**Lore Online session**
+1. ~~Create the repo `lore-dungeon/lore-online` with a `CLAUDE.md`~~ — done.
+2. ~~Write the **contract**: `docs/protocol.md` + `schemas/*.json`~~ — **protocol v1 approved
+   2026-11-18** ([[lore-online-repo-docs]])
+   - client ↔ room service: guest sign-in, profile, create/join room by invite code, room state, chat, report, leaderboards, delete my data;
+   - room service ↔ game server: start a server on Edgegap, **signed join token** format and expiry, **signed result report**;
+   - error codes and versioning.
+3. ~~**Free-tier check**~~ — done: Cloudflare fine with hibernation and indexed queries; Edgegap
+   free trial runs **one match at a time**; about $4–5 a month after the trial.
+4. ~~Draft the **privacy policy**~~ — done (draft).
+
+**Lore Bomber session**
+1. ~~Commit the roadmap and architecture changes.~~ Done 2026-11-17.
+2. ~~Ship **0.6.0 couch Battle**~~ — released 2026-11-18 ([[lore-bomber-repo-docs]]). The milestone 1.5
+   leftovers (tune Normal/Hard, Linux and pad tests) were **not** folded in and stay open; Windows was tested and plays well.
+3. Fix the itch.io text ("chiptune" → breakbeat). New text written in `docs/store/itch-page.md` (2026-11-18), with co-op and Battle; to paste into the itch.io page by hand.
+4. ~~Add a pointer to the contract in `CLAUDE.md`~~ — done 2026-11-18.
+
+**Lore Chess session**
+1. Commit the roadmap changes; add the contract pointer to `CLAUDE.md`.
+2. No online work yet; keep improving the local game.
+
+**Me**
+1. ~~Review and approve the contract.~~ Approved 2026-11-18.
+2. ~~Create Cloudflare and Edgegap accounts (free plans).~~ Done.
+
+### Step 1 — Bomber online co-op (Bomber milestone 2a)
+In progress. Lore Online works in slices S1–S9 (`docs/step-1-plan.md`): **S1–S8 done** by
+2026-11-18; S9 is the Bomber integration, together with the Bomber session. Bomber has built its
+side (game server, Lore Online door, online screens); its Edgegap image is pushed, the Edgegap app
+version is left.
+
+**Lore Online**
+- Room service MVP on Cloudflare: guest sign-in (device ID + name), shared profile, rooms and
+  invite codes, join tokens, result endpoint, **leaderboards (all players)** in D1.
+- Edgegap: Bomber server image, start per room, stop when the room ends; EU only.
+- Godot add-on v1: sign-in, create/join room, invite-code screen, fixed messages, Report button.
+- **Admin page** for reports (mute, ban, delete). Privacy policy page, **Delete my data**,
+  30-day chat clean-up job.
+
+**Lore Bomber**
+- Headless server export; **ENet/UDP**; join-token check; inputs in, state and events out;
+  prediction for the own mage; reconnects; result report.
+- Online co-op with shared lives; second hero model; uses the add-on.
+
+**Together:** beta with friends; measure lag; check free-tier usage.
+
+### Step 2 — accounts, chat, Bomber 1v1 (milestone 2b)
+- Lore Online: **Google / Apple / Discord** sign-in; guest → account upgrade; **room chat for
+  accounts** with word filter (HU + EN) and rate limit.
+- Lore Bomber: online 1v1 (skeletons on/off), 1v1 leaderboards.
+
+### Step 3 — Lore Chess online
+- Lore Chess: chess server mode on Edgegap (many games per server, clocks, `scripts/core` as referee);
+  invite-code games; uses the add-on.
+- Lore Online: chess rooms; then **Arena tournaments**; then **ranks** (Glicko-2).
+
+### Step 4 — later
+- Lore Bomber: four players online (milestone 3).
+- Both games: **Steam** (achievements, cloud saves, Steam sign-in and friends).
+- Public rooms and quick match; slow chess; playoffs.
+
+## Open points
+- With chat off for guests and accounts only in step 2, step 1 has **fixed messages only**.
+- No chat age limit: chat is accounts-only and room-only, and rooms are friends-only at first.
+  Revisit (age limit or stricter rules) **before public rooms or quick match** open chat to strangers.
+- Apple sign-in needs an Apple developer account (already used for notarizing); Discord and Google need app registrations.

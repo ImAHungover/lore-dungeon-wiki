@@ -1,0 +1,121 @@
+---
+type: log
+title: Log
+---
+# Log
+
+Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
+
+## [2026-11-04] init | Vault created
+- Set up `raw/`, `wiki/`, `templates/`, schema (`CLAUDE.md`).
+- Seeded pages from the initial design discussion: [[lore-dungeon]], [[markdown-source-html-output]], [[multi-language-approach]], [[llm-wiki-pattern]], [[c4-model]], [[andrej-karpathy]], [[obsidian]], [[pagefind]], [[mermaid]], [[overview]].
+
+## [2026-11-04] ingest | First raw notes (portfolio, Lore Dungeon, games, books) + Resultlab images
+- Correction: "Lore Dungeon" is a product brand in the portfolio, not the name of this wiki. The wiki's own page is now [[knowledge-base]]; [[lore-dungeon]] now describes the brand. Links in decisions/concepts/entities, README and the CLAUDE.md title updated.
+- Sources created: [[freelancer-portfolio-note]], [[lore-dungeon-note]], [[books-note]], [[multiplayer-note]], [[game-ideas-note]], [[resultlab-logo-concepts]].
+- Pages created: [[freelance-portfolio]], [[lore-dungeon-games]], [[multiplayer-engine]], [[lore-chess]], [[lore-bomber]], [[witchcraft-game]], [[lore-dungeon-book-shop]], [[lore-dungeon-toy-shop]], [[resultlab]], [[knowledge-base]].
+- Pages updated: [[lore-dungeon]] (rewritten), [[overview]], [[index]].
+- Skipped: `raw/lore-dungeon/Toys/Toys.md` (empty).
+- Open questions recorded on pages: link `~/Projects/chess` and `~/Projects/resultlab`? Resultlab services and final logo; multiplayer real-time vs turn-based.
+
+## [2026-11-07] ingest | Games in Multiplayer (updated note)
+- Source updated: [[multiplayer-note]] (backend engine, rooms by player count, per-game room rules).
+- Decision created: [[turn-based-and-real-time-multiplayer]] — shared room service + turn-based backend + real-time server; chess can ship first.
+- Pages updated: [[multiplayer-engine]] (modes table, room types, new C4 container diagram), [[lore-chess]], [[lore-bomber]], [[witchcraft-game]], [[lore-dungeon-games]], [[index]].
+- Resolved: real-time vs turn-based question (both needed).
+- New open questions: chess time limit per game or per move, timeout rule, tournament duration/tie-break, playoff bracket sizes, Bomberman 1v1 with AI enemies.
+
+## [2026-11-07] ingest | Games in Multiplayer (answers)
+- Source updated: [[multiplayer-note]].
+- Answered: room duration is configurable per game and room type with a default configuration (3 days as the chess starting point); tournaments max 16 players; timeout makes a game invalid or a draw; Bomberman 1v1 = players fight each other and AI enemies.
+- Pages updated: [[lore-chess]], [[multiplayer-engine]], [[lore-bomber]].
+- Still open: invalid vs draw on timeout, duration per game vs per move, tournament duration (16-player round-robin = 120 games), tie-break, playoff bracket sizes.
+
+## [2026-11-14] ingest | Lore Bomber refinement
+- Source created: [[lore-bomber-refinement]].
+- Rename: "Bomberman remake" is now **Lore Bomber**; page `bomberman-remake` replaced by [[lore-bomber]] and all links updated (including earlier log entries).
+- Decision created: [[lore-bomber-godot]] (Godot desktop app for macOS, Windows, Linux).
+- Entity created: [[godot]].
+- Pages updated: [[lore-dungeon-games]], [[multiplayer-engine]], [[index]].
+- Remaining questions (art style, names, curse, room-service integration) to be refined during development.
+
+## [2026-11-14] lint | Consistency pass after Lore Bomber
+- Checked all raw files against source pages: no new raw files since the Lore Bomber ingest.
+- Fixed leftover "Bomberman" wording: [[multiplayer-engine]] C4 diagram, [[turn-based-and-real-time-multiplayer]] consequences (now point to [[lore-bomber]] and [[lore-bomber-godot]]).
+- Noted: `raw/resultlab/` is an empty folder; `raw/lore-dungeon/Toys/Toys.md` is still empty.
+
+## [2026-11-17] ingest | Delivered games: Lore Chess 1.11.0 and Lore Bomber 0.5.0
+- New sources: [[lore-chess-repo-docs]], [[lore-bomber-repo-docs]] (repo docs in `~/Projects/lore-dungeon/`; not in `raw/`).
+- Rewritten: [[lore-chess]] (now a released Stockfish chess game with a Steam → online → ranks → tournaments roadmap), [[lore-bomber]] (released; status, versions, modes, enemies, build).
+- Updated: [[multiplayer-engine]], [[turn-based-and-real-time-multiplayer]], [[lore-bomber-godot]], [[lore-dungeon-games]], [[lore-dungeon]], [[freelance-portfolio]], [[godot]], [[overview]], [[index]].
+- New: [[lore-dungeon-release-pipeline]], [[stockfish]], [[kaykit]], [[itch-io]].
+- Contradictions flagged: chess as async multi-day rooms ([[multiplayer-note]]) vs live clocks + Arena tournaments (chess roadmap); couch co-op shared lives vs online co-op separate lives (both kept, different modes); Bomber store text says "chiptune" but sound is breakbeat.
+- Open: one shared room service or a server per game (Cloudflare for chess, headless Godot for Bomber).
+
+## [2026-11-17] ingest | Chess note
+- Source created: [[chess-note]] (`raw/lore-dungeon/Games/lore-chess/Chess.md`).
+- Updated: [[lore-chess]] (local part marked done; online milestone 1 = room with player 2, milestone 2 = tournament/playoff; mapped to repo phases 3 and 5), [[multiplayer-engine]], [[index]].
+- Open: playoff (note) vs Arena-first (repo roadmap); whether Steam comes before online; live vs correspondence play still undecided.
+
+## [2026-11-17] decision | Lore Chess online plan
+- Raw: answers appended to `raw/lore-dungeon/Games/lore-chess/Chess.md` (at my request) as "Decisions (2026-11-17)".
+- Decision created: [[lore-chess-online-plan]] — multiplayer engine before Steam; live games first, slow games maybe later; Arena first, playoff later.
+- Contradiction resolved: async multi-day chess rooms vs live clocks → live first; slow-room rules deferred.
+- Updated: [[chess-note]], [[lore-chess]], [[multiplayer-engine]], [[lore-dungeon-games]], [[index]].
+- New open questions: where online ranks fit; sign-in without Steam. Repo `docs/roadmap.md` still lists Steam as phase 2.
+
+## [2026-11-17] update | Lore Chess repo roadmap
+- At my request, `~/Projects/lore-dungeon/chess/docs/roadmap.md` updated to [[lore-chess-online-plan]]: decisions table; phases reordered to 1 local stats, 2 online play (live, sign-in without Steam), 3 Arena tournaments, 4 ranks, 5 Steam launch; Later section for slow games and playoffs; steps table renumbered. Not committed.
+- Wiki updated: [[lore-chess]], [[lore-chess-online-plan]].
+
+## [2026-11-17] decision | Lore Bomber multiplayer roadmap
+- Q&A recorded in `raw/lore-dungeon/Games/lore-bomber/refinment.md` ("Multiplayer roadmap — Q&A 2026-11-17").
+- Decision created: [[lore-bomber-online-plan]].
+- Repo updated (not committed): `lore-bomber/docs/roadmap.md` (decisions table; milestones 2a co-op, 2b 1v1, 3 four players online, 4 Steam; Later and open questions) and `docs/architecture.md` (room service and hosting).
+- Superseded: online co-op "separate lives" → shared lives; online 1v1 "with skeletons" → room setting; couch seats 3–4 dropped (4 players online only).
+- Updated: [[lore-bomber]], [[multiplayer-engine]], [[lore-bomber-refinement]], [[index]].
+
+## [2026-11-17] decision | Multiplayer engine design
+- Q&A recorded in `raw/lore-dungeon/Games/Games in Multiplayer.md` ("Multiplayer engine — Q&A 2026-11-17").
+- Decision created: [[multiplayer-engine-design]] — Cloudflare room service + D1; Godot game servers on Edgegap for both games (chess reuses GDScript rules); signed join tokens; guest first; shared profile; EU first; free text chat; free tiers; Bomber online first; chess ranks after Arena; Report button.
+- Rewritten: [[multiplayer-engine]]. Updated: [[multiplayer-note]], [[turn-based-and-real-time-multiplayer]], [[lore-chess-online-plan]], [[lore-bomber-online-plan]], [[lore-chess]], [[lore-bomber]], [[index]].
+- Superseded: chess TypeScript port on Cloudflare Durable Objects. Repo roadmaps not yet updated for this.
+
+## [2026-11-17] update | Repo roadmaps aligned with the engine design
+- At my request, updated (not committed): `chess/docs/roadmap.md` (Godot game server on Edgegap instead of TypeScript port; Cloudflare room service; join tokens; guest first; shared profile; invite code first, quick match later; free text chat with safety tools; free tiers; Bomber first; ranks after Arena; steps 3, 4 and 8), `lore-bomber/docs/roadmap.md` (decisions table, milestone 2a tasks, open questions) and `lore-bomber/docs/architecture.md` (Cloudflare + Edgegap, join tokens).
+- Wiki: [[lore-chess]], [[multiplayer-engine]], [[multiplayer-engine-design]].
+
+## [2026-11-17] decision | Online delivery plan
+- Q&A recorded in `raw/lore-dungeon/Games/Games in Multiplayer.md` ("Online delivery — Q&A 2026-11-17").
+- Created: [[lore-online]] — three Claude Code sessions, decisions, and steps 0–4 with actions per session.
+- Updated: [[multiplayer-engine]], [[multiplayer-engine-design]], [[multiplayer-note]], [[index]].
+- Flagged: fixed messages only until accounts (step 2); no chat age limit — revisit before public rooms.
+
+## [2026-11-18] update | Lore Bomber 0.6.0 released
+- Couch Battle shipped in 0.6.0 (best of three, closing stone walls, draws replayed, battle stats); milestone 1.75 done. Released to GitHub, Homebrew, Scoop and itch.io.
+- Repo got a `CLAUDE.md` importing the shared wiki ([[index]], [[multiplayer-engine-design]], [[lore-online]], [[lore-bomber]]).
+- Updated: [[lore-bomber-repo-docs]] (now v0.6.0), [[lore-bomber]], [[lore-online]] (Bomber step 0: items 1–2 done, 3 open, 4 waits for the contract), [[lore-dungeon-games]], [[lore-dungeon]], [[lore-bomber-godot]], [[overview]], [[index]].
+- Still open: milestone 1.5 leftovers were not folded into 0.6.0; itch.io text still says "chiptune".
+
+## [2026-11-18] update | Lore Bomber Windows test, itch.io text
+- Windows build tested by me and plays well; Linux and pad tests still open ([[lore-bomber]], [[lore-online]]).
+- New itch.io description in the repo's `docs/store/itch-page.md`: breakbeat instead of chiptune, couch co-op and Battle, kick; waiting to be pasted on itch.io.
+
+## [2026-11-18] ingest | Lore Online repo docs
+- Read `~/Projects/lore-dungeon/lore-online` (protocol, step-1 plan, free-tier check, ADR 0001, git log to `5f5a58b`).
+- Created: [[lore-online-repo-docs]].
+- Updated: [[lore-online]] (status section; Step 0 done for Lore Online and me; Bomber item 4 done; Step 1 slices), [[multiplayer-engine]] (being built; free-tier question answered), [[lore-bomber]] (milestone 2a row), [[overview]], [[index]].
+- Lore Bomber repo: `CLAUDE.md` now points to the contract; roadmap 2a chat item changed to fixed messages, chat for accounts in 2b (matches [[lore-online]] step 2).
+
+## [2026-11-18] update | Lore Bomber online co-op built; Lore Online S5–S8
+- Lore Bomber (not released, commits to `9123639`): game server as referee sending each tick's inputs and a checksum; own-mage prediction; rejoin from the input log; arrow on the own mage's ring; the Lore Online door (join tokens, signed ready and result) with the add-on 0.2.0; "Play online" with the add-on's panel. Played end to end on one Mac against the local room service. Tests: net, prediction, Lore Online door, online screens.
+- Decision recorded in [[lore-bomber-online-plan]]: a short drop does **not** pause the match (I chose "keep going"); plus how the netcode is built.
+- Lore Online: S5 (leaderboards, reports, Delete my data), S6 (admin, privacy page), S8 (production deploy, cloud e2e) done; Access on `/admin` still a hand step.
+- Updated: [[lore-bomber]], [[lore-bomber-repo-docs]], [[lore-bomber-online-plan]], [[lore-online]], [[lore-online-repo-docs]], [[multiplayer-engine]], [[overview]], [[index]].
+- Open: the Bomber Edgegap image (the room service still deploys the reference server); the deployed address in the game; leaving early still waits the 2-minute abandoned rule.
+
+## [2026-11-18] ingest | Late repo changes; repair after a write clash
+- No new files in `raw/`. Read the three repos' git logs and docs up to `63355e8` (Lore Online) and `c86e24a` (Lore Bomber).
+- Mistake: this ingest rewrote [[lore-online-repo-docs]] in full and appended a duplicate update to [[lore-bomber-repo-docs]], over the versions the game sessions had written earlier today. The duplicate was removed. [[lore-online-repo-docs]] now holds this session's version, which covers the repo up to S8 and Access; the earlier session's wording is lost.
+- New decision: [[room-service-typescript]] (ADR 0001).
+- Updated: [[lore-online]] (Access on `/admin` done; Bomber image pushed), [[lore-bomber]] (image status; stale README and sign-in row flagged), [[multiplayer-engine-design]], [[knowledge-base]] (how sessions share the wiki), [[index]].
