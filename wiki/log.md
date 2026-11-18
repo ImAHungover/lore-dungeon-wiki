@@ -119,3 +119,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Mistake: this ingest rewrote [[lore-online-repo-docs]] in full and appended a duplicate update to [[lore-bomber-repo-docs]], over the versions the game sessions had written earlier today. The duplicate was removed. [[lore-online-repo-docs]] now holds this session's version, which covers the repo up to S8 and Access; the earlier session's wording is lost.
 - New decision: [[room-service-typescript]] (ADR 0001).
 - Updated: [[lore-online]] (Access on `/admin` done; Bomber image pushed), [[lore-bomber]] (image status; stale README and sign-in row flagged), [[multiplayer-engine-design]], [[knowledge-base]] (how sessions share the wiki), [[index]].
+
+## [2026-11-18] update | Version history and rules for several sessions (knowledge session)
+- The vault is now a git repository (`main`, first commit `92b2616`), so overwrites can be seen and undone.
+- `CLAUDE.md` got a "Several sessions write here" section: re-read before editing, change only the lines needed, never rewrite a whole existing file, `log.md` append-only, name the session in the log, commit after each batch, no destructive git commands.
