@@ -138,3 +138,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Production switched to Edgegap version `bomber-0.7.0-96825b9` (0.6.0 version deleted; free plan holds two), clients must be Bomber 0.7.0+; test deploy ready in about 7 s (Milan).
 - Lore Online repo: new `docs/architecture.md` (Mermaid C4 context, container, component and deployment diagrams; room states; data model) and `docs/operations.md` (deploy, rollback, secrets, switching server versions, incidents).
 - Updated: [[lore-online]].
+
+## [2026-11-19] update | Lore Bomber 0.7.0 released (Lore Bomber session)
+- 0.7.0 on GitHub, Homebrew, Scoop and itch.io: online co-op by invite code, online leaderboard, Rejoin after a lost connection, menus with the mouse.
+- Production room service runs `bomber-0.7.0-96825b9` on Edgegap and turns away clients older than 0.7.0 (set by the Lore Online session).
+- Slow next match (about a minute) traced to Edgegap's single free slot; Lore Online's fix (retry every 5 s, stop the old server early) waits for the user's OK.
+- Updated: [[lore-bomber]].

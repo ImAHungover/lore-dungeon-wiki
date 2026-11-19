@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-19
-version: 0.6.0
+version: 0.7.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.6.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.7.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -27,7 +27,7 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | 1 | Single player, five stages | **done** |
 | 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18) |
 | 1.75 | Couch multiplayer on one screen | **done**: co-op (0.5.0), Battle (0.6.0) |
-| 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **in progress**: Bomber side built (game server, prediction, rejoin, Lore Online door, online screens, Edgegap image, online leaderboard on the Scores page); played over the internet through the deployed room service (2026-11-18/19). Left: 0.7.0 release and friends beta. Room service deployed by [[lore-online]] (S8) |
+| 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **released as 0.7.0** (2026-11-19): game server, prediction, rejoin, Lore Online door, online screens, Edgegap image `bomber-0.7.0-96825b9`, online leaderboard on the Scores page. Left: friends beta. Room service deployed by [[lore-online]] (S8) |
 | 2b | Online **1v1** (skeletons as a room setting) | not started |
 | 3 | Four players online (battle) | planned |
 | 4 | Steam | after online |
@@ -44,6 +44,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.4.0 | Kick power-up, Easy / Normal / Hard, fullscreen by default |
 | 0.5.0 | Couch co-op for two |
 | 0.6.0 | Couch Battle for two: best of three, closing walls, draws played again, battle stats |
+| 0.7.0 | Online co-op by invite code (Lore Online + Edgegap), online leaderboard, Rejoin after a lost connection, menus with the mouse |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -72,7 +73,7 @@ except on Easy.
 | Solo | 1 | as above | done |
 | Couch co-op | 2 on one screen | keyboard + gamepad; **5 shared lives**; fallen mage returns with a shield; one extra skeleton per stage; own score list | done (0.5.0) |
 | Couch Battle | 2 on one screen | each other only, no skeletons; best of three; 3-min rounds; stone walls close in for the last minute; draws replayed | done (0.6.0) |
-| Online co-op | 2 | same stages; **5 shared lives** like couch co-op, friendly fire on; a short drop does not pause | built, played online through the deployed room service and Edgegap (2026-11-19, first leaderboard score 225); not released |
+| Online co-op | 2 | same stages; **5 shared lives** like couch co-op, friendly fire on; a short drop does not pause | built, played online through the deployed room service and Edgegap (2026-11-19, first leaderboard score 225); released in 0.7.0 |
 | Online 1v1 | 2 | best of three; 3-min rounds; sudden death; **skeletons on/off as a room setting** | milestone 2b |
 | Online battle | up to 4 | classic battle; **online only** | milestone 3 |
 
@@ -101,7 +102,7 @@ room by the **shared Lore Dungeon room service** ([[multiplayer-engine]]); invit
 same sign-in as [[lore-chess]]; clients send inputs, predict their own mage; online leaderboards;
 a second hero model. Details: [[lore-bomber-online-plan]].
 
-**Built so far (2026-11-18, not released):** the server referees and relays the inputs of each
+**Built (released in 0.7.0, 2026-11-19):** the server referees and relays the inputs of each
 tick with a checksum every second, so clients run the same rules and stay in step; prediction of
 the own mage; rejoin by replaying the input log; the Lore Online door (join tokens, signed ready
 and result); "Play online" with the Lore Online panel. A whole match was played on one Mac:
@@ -109,8 +110,6 @@ online screens → room and invite code → Bomber server started by Lore Online
 result accepted ([[lore-bomber-repo-docs]]).
 
 ## Open questions
-- Edgegap: the Bomber server image is built and pushed (`bomber-0.6.0-36ec6b5`); its Edgegap app
-  version and pointing the room service at it are left (it still deploys Lore Online's reference server).
 - The repo `README.md` status still says "latest release 0.3.0"; the roadmap's sign-in row still says
   "for example an email link" (decision: Google / Apple / Discord).
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
