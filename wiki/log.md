@@ -129,3 +129,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Bomber's Scores page now turns (left/right) to an Online Co-op page: the best ten teams from the room service, own team marked; no sign-in needed.
 - Bomber roadmap: room service, online co-op and online leaderboards ticked; guests on leaderboards settled by the contract. Left in 2a: 0.7.0 release and friends beta.
 - Updated: [[lore-bomber]].
+
+## [2026-11-19] update | Sessions load the wiki rules (knowledge session)
+- `CLAUDE.md` of `chess` (`41beaf9`), `lore-bomber` (`a92ce61`) and `lore-online` (`549954e`) now imports `~/Projects/knowledge/CLAUDE.md`, so every session starts with the wiki schema and the several-sessions rules.
+- A private GitHub repository for the wiki is planned for later.

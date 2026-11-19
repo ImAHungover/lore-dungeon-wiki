@@ -53,8 +53,9 @@ Rel(reader, build, "views output of")
 
 ## Shared memory for Claude Code sessions
 The `CLAUDE.md` of `chess`, `lore-bomber` and `lore-online` imports this wiki at start-up (index,
-engine design, Lore Online and the repo's own game page). The game sessions also **edit the wiki
-directly** and log their changes. Several sessions can write at once, so before an edit a session
+engine design, Lore Online and the repo's own game page). Each session also imports the wiki's `CLAUDE.md`
+(schema and session rules). The game sessions **edit the wiki directly** and log their changes.
+The vault is a git repository; a private GitHub remote is planned for later. Several sessions can write at once, so before an edit a session
 should re-read the page, change only the lines it needs, and never rewrite a whole file.
 
 ## History
