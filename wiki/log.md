@@ -133,3 +133,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-19] update | Sessions load the wiki rules (knowledge session)
 - `CLAUDE.md` of `chess` (`41beaf9`), `lore-bomber` (`a92ce61`) and `lore-online` (`549954e`) now imports `~/Projects/knowledge/CLAUDE.md`, so every session starts with the wiki schema and the several-sessions rules.
 - A private GitHub repository for the wiki is planned for later.
+
+## [2026-11-19] update | Bomber 0.7.0 server live, architecture docs (Lore Online session)
+- Production switched to Edgegap version `bomber-0.7.0-96825b9` (0.6.0 version deleted; free plan holds two), clients must be Bomber 0.7.0+; test deploy ready in about 7 s (Milan).
+- Lore Online repo: new `docs/architecture.md` (Mermaid C4 context, container, component and deployment diagrams; room states; data model) and `docs/operations.md` (deploy, rollback, secrets, switching server versions, incidents).
+- Updated: [[lore-online]].

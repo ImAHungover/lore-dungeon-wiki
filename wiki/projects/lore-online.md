@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-11-18
+updated: 2026-11-19
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -32,9 +32,12 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   prediction, rejoin, "Play online" with the add-on's panel. A whole match was played on one Mac
   against the local room service, with Lore Online's launcher starting Bomber servers
   ([[lore-bomber-repo-docs]]).
-- Left for Step 1: the **Bomber server image is built and pushed** (`bomber-0.6.0-36ec6b5`); its
-  Edgegap app version and switching the room service from the reference server to it are left;
-  then the deployed address in the game and the friends beta.
+- **S9 done (2026-11-19):** production runs Lore Bomber 0.7.0's server (Edgegap version
+  `bomber-0.7.0-96825b9`, ready in about 7 s in Milan) and requires Bomber clients 0.7.0+. The first real
+  two-player match put a score on the co-op leaderboard. Left for Step 1: the **friends beta** and the
+  privacy policy placeholders.
+- **Architecture docs:** C4 diagrams (context, containers, components, deployment), room states and
+  data model in the repo's `docs/architecture.md`; deploy and server-version runbook in `docs/operations.md`.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |
@@ -91,10 +94,8 @@ Game servers live in each game's repo (same rules offline and online). Shared cl
 2. ~~Create Cloudflare and Edgegap accounts (free plans).~~ Done.
 
 ### Step 1 — Bomber online co-op (Bomber milestone 2a)
-In progress. Lore Online works in slices S1–S9 (`docs/step-1-plan.md`): **S1–S8 done** by
-2026-11-18; S9 is the Bomber integration, together with the Bomber session. Bomber has built its
-side (game server, Lore Online door, online screens); its Edgegap image is pushed, the Edgegap app
-version is left.
+Built. Lore Online worked in slices S1–S9 (`docs/step-1-plan.md`): **S1–S9 done** by
+2026-11-19; production runs Bomber 0.7.0's server. Left: the friends beta.
 
 **Lore Online**
 - Room service MVP on Cloudflare: guest sign-in (device ID + name), shared profile, rooms and
