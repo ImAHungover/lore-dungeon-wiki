@@ -6,7 +6,7 @@ tags: [games, real-time, released]
 status: stable
 lang: en
 created: 2026-11-04
-updated: 2026-11-18
+updated: 2026-11-19
 version: 0.6.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
@@ -27,7 +27,7 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | 1 | Single player, five stages | **done** |
 | 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18) |
 | 1.75 | Couch multiplayer on one screen | **done**: co-op (0.5.0), Battle (0.6.0) |
-| 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **in progress**: Bomber side built (game server, prediction, rejoin, Lore Online door, online screens) and played locally; Edgegap image and beta left. Room service deployed by [[lore-online]] (S8) |
+| 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **in progress**: Bomber side built (game server, prediction, rejoin, Lore Online door, online screens, Edgegap image, online leaderboard on the Scores page); played over the internet through the deployed room service (2026-11-18/19). Left: 0.7.0 release and friends beta. Room service deployed by [[lore-online]] (S8) |
 | 2b | Online **1v1** (skeletons as a room setting) | not started |
 | 3 | Four players online (battle) | planned |
 | 4 | Steam | after online |
@@ -72,7 +72,7 @@ except on Easy.
 | Solo | 1 | as above | done |
 | Couch co-op | 2 on one screen | keyboard + gamepad; **5 shared lives**; fallen mage returns with a shield; one extra skeleton per stage; own score list | done (0.5.0) |
 | Couch Battle | 2 on one screen | each other only, no skeletons; best of three; 3-min rounds; stone walls close in for the last minute; draws replayed | done (0.6.0) |
-| Online co-op | 2 | same stages; **5 shared lives** like couch co-op, friendly fire on; a short drop does not pause | built, played locally (2a); not released |
+| Online co-op | 2 | same stages; **5 shared lives** like couch co-op, friendly fire on; a short drop does not pause | built, played online through the deployed room service and Edgegap (2026-11-19, first leaderboard score 225); not released |
 | Online 1v1 | 2 | best of three; 3-min rounds; sudden death; **skeletons on/off as a room setting** | milestone 2b |
 | Online battle | up to 4 | classic battle; **online only** | milestone 3 |
 

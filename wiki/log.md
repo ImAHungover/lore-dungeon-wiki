@@ -123,3 +123,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-18] update | Version history and rules for several sessions (knowledge session)
 - The vault is now a git repository (`main`, first commit `92b2616`), so overwrites can be seen and undone.
 - `CLAUDE.md` got a "Several sessions write here" section: re-read before editing, change only the lines needed, never rewrite a whole existing file, `log.md` append-only, name the session in the log, commit after each batch, no destructive git commands.
+
+## [2026-11-19] update | Bomber online co-op played, first leaderboard score (Lore Bomber session)
+- Two-window match through the deployed room service and Edgegap: names right (add-on 0.2.1), smooth; left early, so "abandoned" with team score 225, the first `bomber/coop-score` entry.
+- Bomber's Scores page now turns (left/right) to an Online Co-op page: the best ten teams from the room service, own team marked; no sign-in needed.
+- Bomber roadmap: room service, online co-op and online leaderboards ticked; guests on leaderboards settled by the contract. Left in 2a: 0.7.0 release and friends beta.
+- Updated: [[lore-bomber]].
