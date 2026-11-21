@@ -144,3 +144,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Production room service runs `bomber-0.7.0-96825b9` on Edgegap and turns away clients older than 0.7.0 (set by the Lore Online session).
 - Slow next match (about a minute) traced to Edgegap's single free slot; Lore Online's fix (retry every 5 s, stop the old server early) waits for the user's OK.
 - Updated: [[lore-bomber]].
+
+## [2026-11-21] update | Lore Bomber 0.8.0 released (Lore Bomber session)
+- 0.8.0 on GitHub, Homebrew, Scoop and itch.io: a new Hard built around enemies, Easy dropped, mouse on the whole menu row, a gold working sign while rooms and games start.
+- The room offers only Normal and Hard through Lore Online add-on 0.2.2; Lore Online keeps "easy" valid for 0.7.0 clients.
+- Server image `bomber-0.8.0-45d1531` pushed; Lore Online switches Edgegap and sets the 0.8.0 minimum after the user's OK. Until then 0.8.0 cannot play online.
+- Updated: [[lore-bomber]].

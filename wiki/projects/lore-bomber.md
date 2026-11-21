@@ -6,8 +6,8 @@ tags: [games, real-time, released]
 status: stable
 lang: en
 created: 2026-11-04
-updated: 2026-11-19
-version: 0.7.0
+updated: 2026-11-21
+version: 0.8.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.7.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.8.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -45,6 +45,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.5.0 | Couch co-op for two |
 | 0.6.0 | Couch Battle for two: best of three, closing walls, draws played again, battle stats |
 | 0.7.0 | Online co-op by invite code (Lore Online + Edgegap), online leaderboard, Rejoin after a lost connection, menus with the mouse |
+| 0.8.0 | New Hard built around enemies, Easy dropped (Normal and Hard only), mouse on the whole menu row, a working sign while online games start |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -52,7 +53,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 - **Power-ups:** orb up, fire up, speed up, and **kick** from stage 2; carried to the next stage.
 - **Stages:** five; blast every skeleton, find the gate under a block. Blasting the gate releases
   three more enemies; when time runs out, hunters arrive. 3 lives; score; high scores and lifetime stats.
-- **Difficulty:** Easy / Normal / Hard change the number of soft blocks and the score share.
+- **Difficulty:** Normal and Hard (Easy dropped in 0.8.0). Normal is the stage list as built; Hard brings each enemy kind a stage earlier with about two more per stage (5, 6, 7, 9, 11), 20 s less, tougher gate penalties, 6 hunters at time up, three quarters of the blocks; full score against Normal's three quarters.
 - **Maps** (look only): Stone Dungeon, Old Library, Deep Forest.
 
 | Enemy | Behaviour |
@@ -64,8 +65,8 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | Brute (Skeleton Golem) | two hits |
 | Hunter (Necromancer) | very fast, appears when time is up |
 
-Stage times run 200 s → 160 s with more and tougher enemies; numbers are first guesses
-except on Easy.
+Stage times run 200 s → 160 s on Normal (180 s → 140 s on Hard) with more and tougher enemies;
+the new Hard is not play-tested yet.
 
 ## Modes
 | Mode | Players | Rules | State |
@@ -115,8 +116,7 @@ result accepted ([[lore-bomber-repo-docs]]).
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
   abandoned rule before reporting (a Lore Online rule; matters once servers cost money).
 - Curse power-up: effects and modes.
-- Tuning Normal and Hard (not play-tested yet).
+- Tuning the new Hard (0.8.0, not play-tested yet).
 - Battle balance (blocks, power-ups, wall speed) after one play-test; may change.
 - "A pinch of RPG": which classes and advantages.
-- Should Easy also have fewer skeletons or more time?
 - The itch.io description still says "chiptune spirit"; new text (breakbeat, co-op, Battle) is in `docs/store/itch-page.md`, waiting to be pasted on itch.io.
