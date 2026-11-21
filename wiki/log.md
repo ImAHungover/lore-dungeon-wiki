@@ -174,3 +174,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-21] update | Production on Bomber 0.9.0 with online 1v1 (Lore Online session)
 - Edgegap version `bomber-0.8.0-45d1531` replaced by `bomber-0.9.0-e3468af` (co-op and 1v1); `MIN_CLIENT_VERSIONS` bomber 0.9.0. Test start ready in about 8 s.
 - Updated: [[lore-online]].
+
+## [2026-11-21] update | Bomber 0.9.0 tested online with friends (Lore Bomber session)
+- The user played a real 0.9.0 match in the cloud and reports it works well.
+- Updated: [[lore-bomber]].
