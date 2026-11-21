@@ -159,3 +159,10 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-21] update | Online 1v1 built (Lore Bomber session)
 - Bomber's game server and client play Lore Online duel rooms (contract v1.1): best of three, skeletons on or off, a missing mage pauses the match and forfeits after 60 s; result report per §7.4. Tested end to end against the local room service; 1v1 leaderboard page added. Not released: needs a Bomber release and server image, then Lore Online switches Edgegap.
 - Updated: [[lore-bomber]].
+
+## [2026-11-21] update | Step 2: contract v1.1, 1v1 live, own domain (Lore Online session)
+- T0 done: privacy policy filled in; inactive players deleted after 24 months, reports after 90 days.
+- S1: contract v1.1 approved after an independent review (browser sign-in with a confirm code, duel rules and per-opponent win cap, `easy` removed).
+- S2: `bomber/duel` and the `bomber/duel-wins` board live in production; the Edgegap server stays Bomber 0.8.0 until Bomber ships its 1v1 image (S9).
+- S3: `loredungeon.com` bought at Cloudflare; room service on `https://online.loredungeon.com` (game servers report there), `/admin` behind Access on both hosts, cloud match green; workers.dev kept for released builds. Next: S4 provider apps.
+- Updated: [[lore-online]].

@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-11-21
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -42,6 +42,14 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   dropped, Steam later), own domain **loredungeon.com** (room service on `online.loredungeon.com`),
   **Bomber online 1v1** with a wins leaderboard. **No room chat** in Step 2 (moved to Step 4 with public
   rooms). Edgegap stays on the free plan.
+- **Step 2 progress (2026-11-21):** T0 done (privacy policy filled in; inactive players deleted after
+  24 months, reports after 90 days). **S1 contract v1.1 approved** after an independent review (browser
+  sign-in with a 6-character confirm code against phishing, duel rules, `easy` removed). **S2 1v1 (`bomber/duel`)
+  live** in the room service with the `bomber/duel-wins` board (max 5 wins per opponent per day); production's
+  Edgegap server is still Bomber 0.8.0, which cannot play duels yet. **S3 done:** `loredungeon.com` bought
+  (Cloudflare Registrar); the room service answers on **`https://online.loredungeon.com`** (game servers
+  report there), `/admin` behind Access on both hosts, cloud match green; workers.dev stays for released
+  builds. Next: **S4** Discord and Google apps (owner's dashboard steps).
 - **Architecture docs:** C4 diagrams (context, containers, components, deployment), room states and
   data model in the repo's `docs/architecture.md`; deploy and server-version runbook in `docs/operations.md`.
 
@@ -119,7 +127,9 @@ went well.
 **Together:** beta with friends; measure lag; check free-tier usage.
 
 ### Step 2 — accounts, own domain, Bomber 1v1 (milestone 2b)
-Plan approved 2026-11-21 (`docs/step-2-plan.md`, slices T0, S1–S9).
+Plan approved 2026-11-21 (`docs/step-2-plan.md`, slices T0, S1–S9). **T0, S1, S2, S3 done** (2026-11-21);
+S4–S9 open. Bomber's 1v1 works against the local room service and waits for its 0.9.0 release and
+server image (S9).
 - Lore Online: **Discord / Google** sign-in (Apple dropped 2026-11-21; Steam sign-in in Step 4); guest →
   account upgrade; own domain `loredungeon.com`. Room chat moved to Step 4 (decided 2026-11-21).
 - Lore Bomber: online 1v1 (skeletons on/off), 1v1 leaderboards.
