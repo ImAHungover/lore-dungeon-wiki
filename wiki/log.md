@@ -170,3 +170,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-21] release | Lore Bomber 0.9.0 (Lore Bomber session)
 - Online 1v1 (skeletons on or off), the 1v1 leaderboard page, the room service at online.loredungeon.com. Server image `bomber-0.9.0-e3468af` pushed; Lore Online switches Edgegap and the minimum client with the user's OK.
 - Updated: [[lore-bomber]].
+
+## [2026-11-21] update | Production on Bomber 0.9.0 with online 1v1 (Lore Online session)
+- Edgegap version `bomber-0.8.0-45d1531` replaced by `bomber-0.9.0-e3468af` (co-op and 1v1); `MIN_CLIENT_VERSIONS` bomber 0.9.0. Test start ready in about 8 s.
+- Updated: [[lore-online]].

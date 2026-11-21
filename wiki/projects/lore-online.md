@@ -50,6 +50,8 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   (Cloudflare Registrar); the room service answers on **`https://online.loredungeon.com`** (game servers
   report there), `/admin` behind Access on both hosts, cloud match green; workers.dev stays for released
   builds. Next: **S4** Discord and Google apps (owner's dashboard steps).
+- **Production on Bomber 0.9.0 (2026-11-21):** Edgegap version `bomber-0.9.0-e3468af` plays co-op and
+  **1v1**; clients need 0.9.0+ (0.8.0 gets "update the game"). 0.9.0 uses `online.loredungeon.com`.
 - **Architecture docs:** C4 diagrams (context, containers, components, deployment), room states and
   data model in the repo's `docs/architecture.md`; deploy and server-version runbook in `docs/operations.md`.
 
