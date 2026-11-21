@@ -166,3 +166,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - S2: `bomber/duel` and the `bomber/duel-wins` board live in production; the Edgegap server stays Bomber 0.8.0 until Bomber ships its 1v1 image (S9).
 - S3: `loredungeon.com` bought at Cloudflare; room service on `https://online.loredungeon.com` (game servers report there), `/admin` behind Access on both hosts, cloud match green; workers.dev kept for released builds. Next: S4 provider apps.
 - Updated: [[lore-online]].
+
+## [2026-11-21] release | Lore Bomber 0.9.0 (Lore Bomber session)
+- Online 1v1 (skeletons on or off), the 1v1 leaderboard page, the room service at online.loredungeon.com. Server image `bomber-0.9.0-e3468af` pushed; Lore Online switches Edgegap and the minimum client with the user's OK.
+- Updated: [[lore-bomber]].

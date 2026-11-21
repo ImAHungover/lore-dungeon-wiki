@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-21
-version: 0.8.0
+version: 0.9.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.8.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.9.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -28,7 +28,7 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18) |
 | 1.75 | Couch multiplayer on one screen | **done**: co-op (0.5.0), Battle (0.6.0) |
 | 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **released as 0.7.0** (2026-11-19): game server, prediction, rejoin, Lore Online door, online screens, Edgegap image `bomber-0.7.0-96825b9`, online leaderboard on the Scores page. Left: friends beta. Room service deployed by [[lore-online]] (S8) |
-| 2b | Online **1v1** (skeletons as a room setting) | 1v1 built 2026-11-21 (not released); accounts next |
+| 2b | Online **1v1** (skeletons as a room setting) | 1v1 released in 0.9.0 (2026-11-21); accounts next |
 | 3 | Four players online (battle) | planned |
 | 4 | Steam | after online |
 | Later | Public rooms / quick match, couch pair online, "A pinch of RPG", more power-ups, curse | ideas |
