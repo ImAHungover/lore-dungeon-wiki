@@ -155,3 +155,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Friends beta played: three completed matches; the next-match delay (Edgegap's single slot) was fixed. Production moved to Bomber 0.8.0's server (`bomber-0.8.0-45d1531`, clients 0.8.0+). Test players removed.
 - Step 2 plan approved: Discord and Google sign-in (Apple dropped, Steam later), own domain loredungeon.com (`online.loredungeon.com`), Bomber online 1v1 with a match-wins leaderboard; room chat moved to Step 4; Edgegap stays free.
 - Updated: [[lore-online]].
+
+## [2026-11-21] update | Online 1v1 built (Lore Bomber session)
+- Bomber's game server and client play Lore Online duel rooms (contract v1.1): best of three, skeletons on or off, a missing mage pauses the match and forfeits after 60 s; result report per §7.4. Tested end to end against the local room service; 1v1 leaderboard page added. Not released: needs a Bomber release and server image, then Lore Online switches Edgegap.
+- Updated: [[lore-bomber]].
