@@ -150,3 +150,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - The room offers only Normal and Hard through Lore Online add-on 0.2.2; Lore Online keeps "easy" valid for 0.7.0 clients.
 - Server image `bomber-0.8.0-45d1531` pushed; Lore Online switches Edgegap and sets the 0.8.0 minimum after the user's OK. Until then 0.8.0 cannot play online.
 - Updated: [[lore-bomber]].
+
+## [2026-11-21] update | Step 1 done, Step 2 plan approved (Lore Online session)
+- Friends beta played: three completed matches; the next-match delay (Edgegap's single slot) was fixed. Production moved to Bomber 0.8.0's server (`bomber-0.8.0-45d1531`, clients 0.8.0+). Test players removed.
+- Step 2 plan approved: Discord and Google sign-in (Apple dropped, Steam later), own domain loredungeon.com (`online.loredungeon.com`), Bomber online 1v1 with a match-wins leaderboard; room chat moved to Step 4; Edgegap stays free.
+- Updated: [[lore-online]].

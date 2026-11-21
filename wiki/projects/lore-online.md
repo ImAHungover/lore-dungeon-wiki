@@ -20,7 +20,7 @@ The shared online part of the [[multiplayer-engine]]: its own repository and Cla
 next to the two game sessions. Steps and actions for all three sessions are below
 ([[multiplayer-note]], Q&A 2026-11-17).
 
-## Status (2026-11-18)
+## Status (2026-11-21)
 - **Step 0 done** for Lore Online: the contract (**protocol v1**) was approved on 2026-11-18;
   free-tier check and privacy policy draft written ([[lore-online-repo-docs]]).
 - **Step 1 nearly done** for Lore Online: slices S1–S8 done — room service, Edgegap check with the
@@ -34,8 +34,14 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   ([[lore-bomber-repo-docs]]).
 - **S9 done (2026-11-19):** production runs Lore Bomber 0.7.0's server (Edgegap version
   `bomber-0.7.0-96825b9`, ready in about 7 s in Milan) and requires Bomber clients 0.7.0+. The first real
-  two-player match put a score on the co-op leaderboard. Left for Step 1: the **friends beta** and the
-  privacy policy placeholders.
+  two-player match put a score on the co-op leaderboard.
+- **Step 1 done (2026-11-21):** friends beta played (three completed matches; next match starts in 15–20 s
+  after the Edgegap slot fix). Production runs **Bomber 0.8.0's server** (`bomber-0.8.0-45d1531`, clients
+  0.8.0+). Test players removed.
+- **Step 2 plan approved (2026-11-21)** (`docs/step-2-plan.md`): **Discord and Google** sign-in (Apple
+  dropped, Steam later), own domain **loredungeon.com** (room service on `online.loredungeon.com`),
+  **Bomber online 1v1** with a wins leaderboard. **No room chat** in Step 2 (moved to Step 4 with public
+  rooms). Edgegap stays on the free plan.
 - **Architecture docs:** C4 diagrams (context, containers, components, deployment), room states and
   data model in the repo's `docs/architecture.md`; deploy and server-version runbook in `docs/operations.md`.
 
@@ -94,8 +100,8 @@ Game servers live in each game's repo (same rules offline and online). Shared cl
 2. ~~Create Cloudflare and Edgegap accounts (free plans).~~ Done.
 
 ### Step 1 — Bomber online co-op (Bomber milestone 2a)
-Built. Lore Online worked in slices S1–S9 (`docs/step-1-plan.md`): **S1–S9 done** by
-2026-11-19; production runs Bomber 0.7.0's server. Left: the friends beta.
+**Done 2026-11-21.** Lore Online worked in slices S1–S9 (`docs/step-1-plan.md`); the friends beta
+went well.
 
 **Lore Online**
 - Room service MVP on Cloudflare: guest sign-in (device ID + name), shared profile, rooms and
@@ -112,9 +118,10 @@ Built. Lore Online worked in slices S1–S9 (`docs/step-1-plan.md`): **S1–S9 d
 
 **Together:** beta with friends; measure lag; check free-tier usage.
 
-### Step 2 — accounts, chat, Bomber 1v1 (milestone 2b)
-- Lore Online: **Google / Apple / Discord** sign-in; guest → account upgrade; **room chat for
-  accounts** with word filter (HU + EN) and rate limit.
+### Step 2 — accounts, own domain, Bomber 1v1 (milestone 2b)
+Plan approved 2026-11-21 (`docs/step-2-plan.md`, slices T0, S1–S9).
+- Lore Online: **Discord / Google** sign-in (Apple dropped 2026-11-21; Steam sign-in in Step 4); guest →
+  account upgrade; own domain `loredungeon.com`. Room chat moved to Step 4 (decided 2026-11-21).
 - Lore Bomber: online 1v1 (skeletons on/off), 1v1 leaderboards.
 
 ### Step 3 — Lore Chess online
@@ -125,7 +132,7 @@ Built. Lore Online worked in slices S1–S9 (`docs/step-1-plan.md`): **S1–S9 d
 ### Step 4 — later
 - Lore Bomber: four players online (milestone 3).
 - Both games: **Steam** (achievements, cloud saves, Steam sign-in and friends).
-- Public rooms and quick match; slow chess; playoffs.
+- Public rooms and quick match, with **room chat for accounts** (word filter, rate limit, block); slow chess; playoffs.
 
 ## Open points
 - With chat off for guests and accounts only in step 2, step 1 has **fixed messages only**.
