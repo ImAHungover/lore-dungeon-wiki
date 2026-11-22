@@ -246,3 +246,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - User's decision afterwards: all Edgegap work is done strictly by Lore Online; the reference version stays.
 - Catch-up of the day: 0.9.0–0.11.0 in the version table, open tests and known issues, the stricter release check, stale 0.6.0 mentions fixed. Sign-in providers on [[multiplayer-engine]] now Discord and Google (Apple dropped 2026-11-21, superseding the 2026-11-17 plan).
 - Created: [[edgegap-operated-by-lore-online]], [[stylized-explosion-fx]]. Updated: [[lore-bomber]], [[lore-online]], [[multiplayer-engine]], [[lore-dungeon-release-pipeline]], [[kaykit]], [[lore-dungeon-games]], [[lore-dungeon]], [[lore-bomber-godot]], overview, index.
+
+## [2026-11-22] update | Lore Bomber: 25% fewer blocks, not released (Lore Bomber session)
+- At the user's word Normal and Hard get 25% fewer blocks; made in the repo's working tree, not committed, play-tested or released. Tests pass; a simulation shows earlier catches for a mage standing still.
+- Updated: [[lore-bomber]].

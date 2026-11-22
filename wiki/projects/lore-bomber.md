@@ -57,6 +57,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 - **Stages:** five; blast every skeleton, find the gate under a block. Blasting the gate releases
   three more enemies; when time runs out, hunters arrive. 3 lives; score; high scores and lifetime stats.
 - **Difficulty:** Normal and Hard (Easy dropped in 0.8.0). Normal is the stage list as built; Hard brings each enemy kind a stage earlier with about two more per stage (5, 6, 7, 9, 11), 20 s less, tougher gate penalties, 6 hunters at time up, three quarters of the blocks; full score against Normal's three quarters.
+- **Blocks, next version (not released):** 25% fewer on both, asked for 2026-11-22: 23–26 a stage on Normal (30–35 in 0.11.0), 28–33 on Hard (38–44). The same power-ups; 1v1 unchanged. Less cover: in a simulation a mage standing still is caught sooner on nearly every stage.
 - **Maps** (look only): Stone Dungeon, Old Library, Deep Forest.
 
 | Enemy | Behaviour |
@@ -119,6 +120,7 @@ the new Hard is not play-tested yet.
   ready in 9 s. No real match or account sign-in has been tried through production on 0.11.0.
 
 ### Still to do after 0.11.0
+- [ ] Play-test the 25% fewer blocks, above all early catches on Hard stage 2 and Normal stage 3, before releasing them.
 - [ ] A match on a Windows PC; Linux, a weaker graphics card and a gamepad where possible.
 - [ ] Put the six new pictures, the cover and the new text from `docs/store/` on the itch.io page.
 - [ ] A friends test of a real Discord and Google sign-in.
