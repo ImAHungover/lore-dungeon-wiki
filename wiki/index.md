@@ -17,7 +17,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[lore-online]] — shared online repo and plan for the three sessions; Step 1 S1–S8 done, room service deployed
 - [[multiplayer-engine]] — shared online backend: Cloudflare room service + Godot game servers on Edgegap; room service deployed, Bomber online co-op built
 - [[lore-chess]] — released 1.11.0: chess vs Stockfish, 2D/3D fights, puzzles; roadmap to Steam and online
-- [[lore-bomber]] — released 0.6.0: classic bomber game in 3D, single player + couch co-op and Battle; online co-op built, not released
+- [[lore-bomber]] — released 0.11.0: classic bomber game in 3D, single player, couch co-op and Battle, online co-op and 1v1
 - [[witchcraft-game]] — Magicka-like witchcraft game or minimalistic RPG (idea)
 - [[lore-dungeon-toy-shop]] — toys/games webshop (no details yet)
 - [[lore-dungeon-book-shop]] — books/eBooks webshop: psychology, software, AI; HU + EN
