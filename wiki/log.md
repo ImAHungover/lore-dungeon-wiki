@@ -186,3 +186,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Bomber tries seven explosion versions (Lore Bomber session)
 - From Binbun's Stylized Explosion FX (CC0), behind `--explosion`; view only, classic stays the default until one is picked. Not released.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Bomber's explosion picked: Fire and smoke (Lore Bomber session)
+- Default on Forward+ (2454780); the other trial versions and `--explosion` removed; OpenGL keeps the older flames. Not released.
+- Updated: [[lore-bomber]].
