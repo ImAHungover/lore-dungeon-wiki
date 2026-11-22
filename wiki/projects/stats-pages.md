@@ -43,9 +43,9 @@ forever** (small, anonymous); raw match rows follow the privacy policy.
   computed from these.
 - Result reports already carry co-op **stagesCleared**, **livesLeft**, per-player **deaths** and
   skeletons blasted; 1v1 **roundsWon** and deaths. Whether the **map** of each match is stored is to check.
-- New: per-day counts for **country**, **game version**, **returning players** and **upgrades**; an
-  **email sender** for alerts (a Cloudflare email binding or a mail service) — to be decided by the
-  Lore Online session.
+- New: per-day counts for **country**, **game version**, **returning players** and **upgrades**.
+- Alert email: **Cloudflare Email Routing** with a `send_email` binding locked to my verified address,
+  free on every plan ([[admin-alert-email]]).
 
 ## Player stats page (for each player)
 - Only for **signed-in players** (Discord or Google accounts, available since add-on 0.3.0).
@@ -64,7 +64,7 @@ forever** (small, anonymous); raw match rows follow the privacy policy.
 - Where the page lives: the own domain `loredungeon.com` (room service on `online.loredungeon.com`).
 
 ## Open questions
-- Admin stats: which email service for alerts; what counts as "near a limit" (e.g. 80%).
+- Admin stats: what counts as "near a limit" (80% proposed).
 - Which step: alongside Step 3 (Lore Chess online) or later?
 - Only online matches, or also offline games uploaded from the player's computer?
 - Do guests see anything, or only accounts? (the note says after login)

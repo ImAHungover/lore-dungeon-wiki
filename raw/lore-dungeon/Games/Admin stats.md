@@ -20,3 +20,7 @@ Admin stats — Q&A 2026-11-22
 | Country storage | Country only, counted per day; nothing kept per player |
 | Retention | Daily totals kept forever; raw match rows follow the privacy policy |
 | Where to open it | Desktop and phone |
+
+Alert email — decided 2026-11-22
+- Try Cloudflare first: Email Routing on loredungeon.com, the Worker's send_email binding locked to my own verified address. Free on every plan.
+- Later, if players ever need email: Cloudflare Email Sending (Workers Paid, beta) or Resend (free 3,000 a month, 100 a day).

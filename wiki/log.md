@@ -261,3 +261,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] refine | Admin stats Q&A (knowledge session)
 - Q&A recorded in `raw/lore-dungeon/Games/Admin stats.md`.
 - Updated: [[stats-pages]] (admin section: health at a glance, players, matches, time, costs with banner + email alerts, versions and countries, data rules, what the data already covers), [[admin-stats-note]].
+
+## [2026-11-22] decision | Admin alert email (knowledge session)
+- Recorded in `raw/lore-dungeon/Games/Admin stats.md`.
+- Decision created: [[admin-alert-email]] — Cloudflare Email Routing + Worker `send_email` binding to my verified address; player email later (Cloudflare Email Sending or Resend).
+- Updated: [[stats-pages]], [[index]].
