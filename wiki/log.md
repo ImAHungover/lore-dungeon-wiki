@@ -194,3 +194,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Bomber's Deep Forest picked: KayKit Forest Nature (Lore Bomber session, Deep Forest)
 - Approved by the user after a side-by-side trial; the code-drawn forest is removed (23b43f6 on claude/determined-northcutt-1f06ca). View only. Not merged or released yet.
 - Updated: [[lore-bomber]], [[kaykit]].
+
+## [2026-11-22] update | Bomber's KayKit Deep Forest merged (Lore Bomber session, Deep Forest)
+- Local main fast-forwarded to 23b43f6 at the user's word; not pushed or released yet.
+- Updated: [[lore-bomber]].
