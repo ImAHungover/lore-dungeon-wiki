@@ -223,3 +223,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-22] update | Lore Bomber: skeleton deaths on trial
 - Lore Bomber session (skeleton deaths): skeletons killed by a blast fall apart or fly apart, built from their own models; both on trial behind Settings > Skeleton deaths on branch `skeleton-death` (f42b39f), not merged, waiting for the pick. Project page unchanged until then.
+
+## [2026-11-22] update | Lore Bomber: Flies apart picked for skeleton deaths
+- Lore Bomber session (skeleton deaths): the user picked Flies apart; the trial is cleaned up on branch `skeleton-death` (729df6f). Not merged or pushed, waiting for the user's word.
+- Updated: [[lore-bomber]].
