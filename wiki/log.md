@@ -220,3 +220,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-22] update | Bomber's map rework pushed (Lore Bomber session, maps rework)
 - main bc5723a is on GitHub, at the user's word. Not released.
+
+## [2026-11-22] update | Lore Bomber: skeleton deaths on trial
+- Lore Bomber session (skeleton deaths): skeletons killed by a blast fall apart or fly apart, built from their own models; both on trial behind Settings > Skeleton deaths on branch `skeleton-death` (f42b39f), not merged, waiting for the pick. Project page unchanged until then.
