@@ -122,6 +122,10 @@ the new Hard is not play-tested yet.
   ready in 9 s. No real match or account sign-in has been tried through production on 0.11.0.
 
 ### Still to do after 0.11.0
+- [ ] [[stats-pages]], Bomber's part (plan approved 2026-11-22, five steps in the repo's roadmap 2c): deaths
+  counted right and recorded with cause and tile are built, not committed or released; result fields,
+  offline uploads and the panel link wait for Lore Online. Games played signed out are not uploaded;
+  games that are quit count as "left".
 - [ ] Play-test the 25% fewer blocks, above all early catches on Hard stage 2 and Normal stage 3, before releasing them.
 - [ ] A match on a Windows PC; Linux, a weaker graphics card and a gamepad where possible.
 - [ ] Put the six new pictures, the cover and the new text from `docs/store/` on the itch.io page.
@@ -134,6 +138,8 @@ the new Hard is not play-tested yet.
 - Two shader-leak errors at exit and 24 `draw_passes` errors during export, from the explosion pack.
 - Cost of the new maps on an M4 Pro (High, 1080p): forest 188 → 174 fps, dungeon 165 → 161 fps.
 - Old Library's orange book piles might pass for the Fire power-up (to watch in play-tests).
+- Online 1v1 since 0.9.0 counts deaths that happen after a round is decided, so reported death totals are
+  too high (found 2026-11-22; fixed in the working tree, not released). Winner and round wins are right.
 - An invited player who never joins a match keeps the other waiting until the deadline.
 - One online match at a time (Edgegap free plan).
 

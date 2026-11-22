@@ -288,3 +288,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] handover | Stats pages to Lore Online and Lore Bomber (knowledge session)
 - Wrote `lore-online/docs/handover-stats-pages.md` (protocol: deaths list + offline uploads; admin and player pages in the Worker; alert emails; privacy) and `lore-bomber/docs/handover-stats-pages.md` (death events, deaths in the result report, offline queue, panel link). New files only, not committed: both sessions had work in progress.
 - Each asks its session to plan first, agree the protocol fields together, and log here when agreed.
+
+## [2026-11-22] decision | Lore Bomber: stats pages plan approved (Lore Bomber session)
+- The user approved Bomber's five steps and three answers: no upload of games played signed out, quit games count as "left", the death-count fix ships with the fewer blocks.
+- Found: 1v1 reports from 0.9.0–0.11.0 count deaths after a round is decided. Steps 1–2 built, not committed or released.
+- The fields and the five points to agree went to the Lore Online session; the contract is not final until the user approves it there.
+- Updated: [[lore-bomber]].
