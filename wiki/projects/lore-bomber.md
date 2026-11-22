@@ -28,7 +28,7 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18) |
 | 1.75 | Couch multiplayer on one screen | **done**: co-op (0.5.0), Battle (0.6.0) |
 | 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **released as 0.7.0** (2026-11-19): game server, prediction, rejoin, Lore Online door, online screens, Edgegap image `bomber-0.7.0-96825b9`, online leaderboard on the Scores page. Left: friends beta. Room service deployed by [[lore-online]] (S8) |
-| 2b | Online **1v1** (skeletons as a room setting) | 1v1 released in 0.9.0 (2026-11-21); tested online with friends the same day, works well; accounts next |
+| 2b | Online **1v1** (skeletons as a room setting) | 1v1 released in 0.9.0 (2026-11-21); tested online with friends the same day, works well; accounts: add-on 0.3.0 taken in (2026-11-22), release next |
 | 3 | Four players online (battle) | planned |
 | 4 | Steam | after online |
 | Later | Public rooms / quick match, couch pair online, "A pinch of RPG", more power-ups, curse | ideas |

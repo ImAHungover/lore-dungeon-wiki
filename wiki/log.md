@@ -178,3 +178,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-21] update | Bomber 0.9.0 tested online with friends (Lore Bomber session)
 - The user played a real 0.9.0 match in the cloud and reports it works well.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Bomber takes in Lore Online add-on 0.3.0 (Lore Bomber session)
+- Account sign-in (Discord, Google) and the panel's 1v1 lobby; Bomber's duel workaround removed. Tests and local co-op and 1v1 matches pass. Not released yet.
+- Updated: [[lore-bomber]].
