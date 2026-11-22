@@ -276,3 +276,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Recorded in `raw/lore-dungeon/Games/Individual stats.md`.
 - Decided: both stats pages now, before Lore Chess online; served by the room-service Worker; small chart library; offline couch games count for the signed-in player only; admin alerts at 70% (warning) and 90% (urgent).
 - Updated: [[stats-pages]], [[admin-alert-email]], [[lore-online]].
+
+## [2026-11-22] update | Prompts folder (knowledge session)
+- Added `raw/lore-dungeon/Games/promts/` with a README and eight reusable prompts: check for updates, ingest a raw note, refine a topic step by step, record a decision, start a session on a wiki page, the stats-pages kickoffs for Lore Online and Lore Bomber, and export to a spreadsheet.
+- Spreadsheet made from the stats-pages decisions and next steps: [Stats pages — decisions and next steps](https://claude.ai/artifact/YC6mcaES1SPy3wau6NhxHE).
