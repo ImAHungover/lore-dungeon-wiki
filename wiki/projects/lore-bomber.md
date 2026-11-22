@@ -28,7 +28,7 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18, before the 0.11.0 graphics) |
 | 1.75 | Couch multiplayer on one screen | **done**: co-op (0.5.0), Battle (0.6.0) |
 | 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **released as 0.7.0** (2026-11-19): game server, prediction, rejoin, Lore Online door, online screens, Edgegap image `bomber-0.7.0-96825b9`, online leaderboard on the Scores page. Left: friends beta. Room service deployed by [[lore-online]] (S8) |
-| 2b | Online **1v1** (skeletons as a room setting) and **accounts** | 1v1 released in 0.9.0 (2026-11-21), tested online with friends the same day, works well; Discord and Google sign-in released in 0.10.0 (2026-11-22). Left: a friends test of real sign-ins, tuning the 1v1 skeleton count |
+| 2b | Online **1v1** (skeletons as a room setting) and **accounts** | 1v1 released in 0.9.0 (2026-11-21), tested online with friends the same day, works well; Discord and Google sign-in released in 0.10.0 (2026-11-22). 1v1 play-test counted done by the user. Left: a friends test of real sign-ins |
 | 3 | Four players online (battle) | planned |
 | 4 | Steam | after online |
 | Later | Public rooms / quick match, couch pair online, "A pinch of RPG", more power-ups, curse | ideas |
@@ -127,10 +127,11 @@ the new Hard is not play-tested yet.
   offline uploads and the panel link wait for Lore Online. Games played signed out are not uploaded;
   games that are quit count as "left".
 - [ ] Play-test the 25% fewer blocks, above all early catches on Hard stage 2 and Normal stage 3, before releasing them.
-- [ ] A match on a Windows PC; Linux, a weaker graphics card and a gamepad where possible.
+- [ ] A match on a Windows PC: the user reported a Windows review done (2026-11-22), to confirm it was on 0.11.0.
+- [ ] Linux, a weaker graphics card and a gamepad where possible.
 - [ ] Put the six new pictures, the cover and the new text from `docs/store/` on the itch.io page.
 - [ ] A friends test of a real Discord and Google sign-in.
-- [ ] Play-test online 1v1 with skeletons on and off; tune the count.
+- [x] Play-test online 1v1: done 2026-11-21 (the user), so on 0.9.0; no change to the skeleton count asked for.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;

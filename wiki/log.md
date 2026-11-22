@@ -294,3 +294,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Found: 1v1 reports from 0.9.0–0.11.0 count deaths after a round is decided. Steps 1–2 built, not committed or released.
 - The fields and the five points to agree went to the Lore Online session; the contract is not final until the user approves it there.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Lore Bomber: 1v1 play-test done, Windows review reported (Lore Bomber session)
+- The user: 1v1 was play-tested yesterday (2026-11-21, so 0.9.0) and a Windows review is done. Whether the Windows review was on 0.11.0 is still to confirm.
+- Updated: [[lore-bomber]].
