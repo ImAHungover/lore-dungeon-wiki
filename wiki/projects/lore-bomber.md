@@ -102,6 +102,8 @@ the new Hard is not play-tested yet.
   ([[lore-bomber-repo-docs]]).
 - Lore Online add-on copied into `addons/lore_online` (server helpers and client panel).
 - Headless rules tests, network, prediction and Lore Online door tests; screenshot and icon tools.
+- How sessions work is in the repo's skills (`.claude/skills/`, 2026-11-22): `bomber-code`, `bomber-review`
+  (independent reviewer, Opus at high effort), `bomber-release`, `bomber-docs`.
 - Released through the [[lore-dungeon-release-pipeline]]. The server image is pushed from here;
   Edgegap and the switch are Lore Online's ([[edgegap-operated-by-lore-online]]).
 - `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a

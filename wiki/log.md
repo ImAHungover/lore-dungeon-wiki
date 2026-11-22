@@ -280,3 +280,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Prompts folder (knowledge session)
 - Added `raw/lore-dungeon/Games/promts/` with a README and eight reusable prompts: check for updates, ingest a raw note, refine a topic step by step, record a decision, start a session on a wiki page, the stats-pages kickoffs for Lore Online and Lore Bomber, and export to a spreadsheet.
 - Spreadsheet made from the stats-pages decisions and next steps: [Stats pages — decisions and next steps](https://claude.ai/artifact/YC6mcaES1SPy3wau6NhxHE).
+
+## [2026-11-22] update | Lore Bomber: workflow skills written (Lore Bomber session)
+- At the user's word, coding, review (Opus, high effort), releasing and documentation are captured as project skills in the Bomber repo, not committed there yet.
+- Updated: [[lore-bomber]].
