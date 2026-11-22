@@ -231,3 +231,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Lore Bomber: skeletons flying apart merged and pushed
 - Lore Bomber session (skeleton deaths): main 729df6f is on GitHub, at the user's word ("Merge and push"). Not released.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Lore Bomber: next release prepared, not published (Lore Bomber session)
+- main 6c0e1a7 pushed: store pictures retaken, the release script requires all 397 checks, How to Play fits. Test builds made for Mac, Windows and Linux; notes drafted for 0.11.0. Version still 0.10.0.
+- Updated: [[lore-bomber]].

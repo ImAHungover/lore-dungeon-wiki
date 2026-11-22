@@ -83,6 +83,7 @@ the new Hard is not play-tested yet.
 - Fonts: Uncial Antiqua (titles), Alegreya SC (text) — shared with [[lore-chess]].
 - Blasts: Fire and smoke from Binbun's Stylized Explosion FX pack (CC0), picked 2026-11-22, not released yet. Forward+ only; OpenGL draws the older flames.
 - Skeletons killed by a blast fly apart into their own bones (picked and merged 2026-11-22, not released yet).
+- Next release (proposed 0.11.0) prepared 2026-11-22, not released: main 6c0e1a7 has the retaken store pictures, page text and a release check that needs every test. Test builds are in `builds/test-6c0e1a7/`, the notes draft in `builds/release-notes-0.11.0.md`. Left: a Windows match, then the release and the server switch.
 - Fire shader for the OpenGL fallback's blasts; Normal and High graphics (High adds SSAO, SSIL, SDFGI on strong cards).
 - Sound and music generated in code: layered effects, nu skool breakbeat music.
 - App icon: the Lore Dungeon maze with a rune orb where the brain sits.
