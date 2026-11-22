@@ -6,7 +6,7 @@ tags: [games, real-time, released]
 status: stable
 lang: en
 created: 2026-11-04
-updated: 2026-11-21
+updated: 2026-11-22
 version: 0.9.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
@@ -81,6 +81,7 @@ the new Hard is not play-tested yet.
 ## Look and sound
 - 3D low-poly dungeon from [[kaykit]] packs; Old Library and Deep Forest drawn in code.
 - Fonts: Uncial Antiqua (titles), Alegreya SC (text) — shared with [[lore-chess]].
+- On trial, not picked yet (2026-11-22): seven blast versions from Binbun's Stylized Explosion FX pack (CC0), behind `--explosion` (keys 1-8). Forward+ only; OpenGL keeps the classic blast.
 - Fire shader for blasts; Normal and High graphics (High adds SSAO, SSIL, SDFGI on strong cards).
 - Sound and music generated in code: layered effects, nu skool breakbeat music.
 - App icon: the Lore Dungeon maze with a rune orb where the brain sits.
