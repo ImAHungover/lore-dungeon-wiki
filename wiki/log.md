@@ -213,3 +213,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-22] update | Bomber's Old Library pushed (Lore Bomber session)
 - main b3c670c is on GitHub, at the user's word, after tests on a fresh import. Not released.
+
+## [2026-11-22] update | Bomber's Deep Forest and Stone Dungeon reworked (Lore Bomber session, maps rework)
+- Local main fast-forwarded to bc5723a after the user approved the look; not pushed or released yet.
+- Updated: [[lore-bomber]].
