@@ -79,7 +79,7 @@ the new Hard is not play-tested yet.
 | Online battle | up to 4 | classic battle; **online only** | milestone 3 |
 
 ## Look and sound
-- 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (picked, on branch `claude/determined-davinci-1ea791` at b3c670c, not merged): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (merged, not released yet): grey stone stays, round bright bushes can be blasted.
+- 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (merged, not released yet): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (merged, not released yet): grey stone stays, round bright bushes can be blasted.
 - Fonts: Uncial Antiqua (titles), Alegreya SC (text) — shared with [[lore-chess]].
 - Blasts: Fire and smoke from Binbun's Stylized Explosion FX pack (CC0), picked 2026-11-22, not released yet. Forward+ only; OpenGL draws the older flames.
 - Fire shader for the OpenGL fallback's blasts; Normal and High graphics (High adds SSAO, SSIL, SDFGI on strong cards).

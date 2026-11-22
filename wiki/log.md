@@ -206,3 +206,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - The user picked the library built from Dungeon 1.1 pieces; the code-drawn one is removed on
   claude/determined-davinci-1ea791 (b3c670c). Not merged, pushed or released.
 - Updated: [[lore-bomber]], [[kaykit]].
+
+## [2026-11-22] update | Bomber's KayKit Old Library merged (Lore Bomber session, Old Library)
+- Local main fast-forwarded to b3c670c at the user's word; not pushed or released yet.
+- Updated: [[lore-bomber]].
