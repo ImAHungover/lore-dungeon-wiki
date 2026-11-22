@@ -79,7 +79,7 @@ the new Hard is not play-tested yet.
 | Online battle | up to 4 | classic battle; **online only** | milestone 3 |
 
 ## Look and sound
-- 3D low-poly dungeon from [[kaykit]] packs; Old Library and Deep Forest drawn in code.
+- 3D low-poly dungeon and forest from [[kaykit]] packs; Old Library drawn in code. Deep Forest is built from Forest Nature pieces since 2026-11-22 (on a branch, not merged or released yet): grey stone stays, round bright bushes can be blasted.
 - Fonts: Uncial Antiqua (titles), Alegreya SC (text) — shared with [[lore-chess]].
 - Blasts: Fire and smoke from Binbun's Stylized Explosion FX pack (CC0), picked 2026-11-22, not released yet. Forward+ only; OpenGL draws the older flames.
 - Fire shader for the OpenGL fallback's blasts; Normal and High graphics (High adds SSAO, SSIL, SDFGI on strong cards).

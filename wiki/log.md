@@ -190,3 +190,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Bomber's explosion picked: Fire and smoke (Lore Bomber session)
 - Default on Forward+ (2454780); the other trial versions and `--explosion` removed; OpenGL keeps the older flames. Not released.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Bomber's Deep Forest picked: KayKit Forest Nature (Lore Bomber session, Deep Forest)
+- Approved by the user after a side-by-side trial; the code-drawn forest is removed (23b43f6 on claude/determined-northcutt-1f06ca). View only. Not merged or released yet.
+- Updated: [[lore-bomber]], [[kaykit]].
