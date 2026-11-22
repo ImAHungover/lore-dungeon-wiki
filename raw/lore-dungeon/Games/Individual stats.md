@@ -7,3 +7,19 @@ Need a webpage for individual players to check stats
 	- scores/rank
 	- accessible post login/registration
 	- spent time
+
+Player stats — Q&A 2026-11-22
+| Question | Answer |
+|---|---|
+| Where | Web page on loredungeon.com + a link from the game's Lore Online panel |
+| Which games count | Online matches + offline games uploaded from the game |
+| Offline results | Stats only (marked offline), not on leaderboards |
+| Death stats | Per map and stage; what killed you; death heat map on the arena |
+| Rank | Leaderboard position; best scores; 1v1 record |
+| Who can see it | Only the player, after sign-in |
+| Time spent | Per mode (solo, co-op, 1v1, Battle) |
+| History | All time as totals; match-by-match list for the last 90 days |
+| Offline upload | Automatically when signed in; kept and sent later when offline |
+| Languages | English + Hungarian |
+| Lore Chess later | Same page, one tab per game |
+| Extras | Nothing more for now |

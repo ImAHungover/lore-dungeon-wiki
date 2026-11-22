@@ -266,3 +266,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Recorded in `raw/lore-dungeon/Games/Admin stats.md`.
 - Decision created: [[admin-alert-email]] — Cloudflare Email Routing + Worker `send_email` binding to my verified address; player email later (Cloudflare Email Sending or Resend).
 - Updated: [[stats-pages]], [[index]].
+
+## [2026-11-22] refine | Player stats Q&A (knowledge session)
+- Q&A recorded in `raw/lore-dungeon/Games/Individual stats.md`.
+- Updated: [[stats-pages]] (player page: where, matches incl. offline uploads, deaths with cause and heat map, rank, time per mode, history; what it needs; open questions), [[individual-stats-note]].
+- Needs: a deaths list in the result report and an offline-upload endpoint (Lore Online protocol), death events in Lore Bomber, web sign-in, privacy policy update.

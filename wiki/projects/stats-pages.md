@@ -17,7 +17,7 @@ part_of: ["[[lore-online]]"]
 
 Two web pages planned on top of the [[lore-online]] room service: richer stats with diagrams on the
 **admin page** ([[admin-stats-note]]) and a **personal stats page** for each signed-in player
-([[individual-stats-note]]). Admin stats refined 2026-11-22; the player page is next. Not scheduled in a step yet.
+([[individual-stats-note]]). Both refined 2026-11-22. Not scheduled in a step yet.
 
 ## Admin stats (for me) — refined 2026-11-22
 Builds on the existing admin page (reports with context, mute/ban/delete, close room, daily usage),
@@ -47,26 +47,39 @@ forever** (small, anonymous); raw match rows follow the privacy policy.
 - Alert email: **Cloudflare Email Routing** with a `send_email` binding locked to my verified address,
   free on every plan ([[admin-alert-email]]).
 
-## Player stats page (for each player)
-- Only for **signed-in players** (Discord or Google accounts, available since add-on 0.3.0).
-- Played matches.
-- **Death stats: which map and which stage.**
-- Scores and rank.
-- Time spent.
+## Player stats page (for each player) — refined 2026-11-22
+([[individual-stats-note]], Q&A 2026-11-22)
+
+**Where and who:** a web page on `loredungeon.com`, opened from a link in the game's Lore Online panel;
+**only the player** sees it, after Discord or Google sign-in. **English and Hungarian.** Lore Chess joins
+later as **a tab per game** on the same page.
+
+| Section | What it shows |
+|---|---|
+| Matches | Played matches: **online** and **offline** (offline marked as such); match list for the **last 90 days**, totals for all time |
+| Deaths | **Per map and stage**; **what killed you** (own orb, partner's orb, opponent, skeleton kind, closing walls); a **heat map** of the arena tiles where you die |
+| Rank | **Leaderboard position** (co-op score, 1v1 wins); **best scores**; **1v1 record** (wins, losses, win rate) |
+| Time | Time played **per mode**: solo, co-op, 1v1, Battle |
+
+**Offline games** are uploaded **automatically when signed in** (queued on the computer and sent later
+if offline). The server cannot check them, so they count in **personal stats only, never on leaderboards**.
 
 ## What it needs (my reading of the current setup)
-- The room service already stores players, matches and results in D1 (leaderboards: co-op score,
-  1v1 wins), so matches, scores and ranks can come from data that exists.
-- **Death stats per map and stage** and **time spent** are not sent to the server today: Lore Bomber
-  keeps lives lost and other lifetime stats only on the player's computer. They need new fields in
-  the **result report** — a protocol change owned by the Lore Online session.
-- Personal stats are personal data: the privacy policy and **Delete my data** must cover them.
-- Where the page lives: the own domain `loredungeon.com` (room service on `online.loredungeon.com`).
+- **Already there:** players, matches and results in D1; co-op score and 1v1 wins leaderboards; result
+  reports with stages cleared, lives left, deaths, skeletons blasted and rounds won; match start and end
+  times (for online time per mode).
+- **Death details** (map, stage, cause, tile) are not reported today: Lore Bomber's rules would record
+  each death as an event, and the result report gets a **deaths list** — a protocol change owned by the
+  Lore Online session; the game's part is owned by the Lore Bomber session.
+- **Offline upload** is new: a signed-in endpoint for offline game summaries, rate-limited and marked
+  unverified; Lore Bomber keeps a local queue. Couch games are one computer and one signed-in player —
+  which player do they count for?
+- **Web sign-in** with Discord and Google on the page itself (the add-on's sign-in flow may be reusable).
+- **Privacy:** offline uploads and death positions are new personal data — the privacy policy, the
+  90-day match list and **Delete my data** must cover them; daily totals stay as in the admin rules.
 
 ## Open questions
 - Admin stats: what counts as "near a limit" (80% proposed).
 - Which step: alongside Step 3 (Lore Chess online) or later?
-- Only online matches, or also offline games uploaded from the player's computer?
-- Do guests see anything, or only accounts? (the note says after login)
+- Couch games uploaded offline: counted for the signed-in player only?
 - Chart library and how the pages are built (served by the Worker, or a separate static site).
-- Lore Chess stats later on the same page?
