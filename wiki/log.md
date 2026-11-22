@@ -198,3 +198,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Bomber's KayKit Deep Forest merged (Lore Bomber session, Deep Forest)
 - Local main fast-forwarded to 23b43f6 at the user's word; not pushed or released yet.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Bomber's OpenGL blast fix merged (Lore Bomber session)
+- ea01a7b on main: the fallback blast no longer overflows in long chains, and the screenshot tool captures a blast again. Not released.
