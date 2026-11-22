@@ -82,7 +82,7 @@ the new Hard is not play-tested yet.
 - 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (merged, not released yet): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (merged, not released yet): grey stone stays, many kinds of green tree and bush can be blasted. Stone Dungeon is built from Dungeon 1.1 pieces since 2026-11-22 (merged, not released yet): many kinds of grey stone pillar and wall stay, brown wooden stores can be blasted. On both, gold, red and teal are kept for power-ups, gate and orbs.
 - Fonts: Uncial Antiqua (titles), Alegreya SC (text) — shared with [[lore-chess]].
 - Blasts: Fire and smoke from Binbun's Stylized Explosion FX pack (CC0), picked 2026-11-22, not released yet. Forward+ only; OpenGL draws the older flames.
-- Skeletons killed by a blast fly apart into their own bones (picked 2026-11-22; on branch `skeleton-death`, not merged or released yet).
+- Skeletons killed by a blast fly apart into their own bones (picked and merged 2026-11-22, not released yet).
 - Fire shader for the OpenGL fallback's blasts; Normal and High graphics (High adds SSAO, SSIL, SDFGI on strong cards).
 - Sound and music generated in code: layered effects, nu skool breakbeat music.
 - App icon: the Lore Dungeon maze with a rune orb where the brain sits.

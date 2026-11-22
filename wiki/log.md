@@ -227,3 +227,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Lore Bomber: Flies apart picked for skeleton deaths
 - Lore Bomber session (skeleton deaths): the user picked Flies apart; the trial is cleaned up on branch `skeleton-death` (729df6f). Not merged or pushed, waiting for the user's word.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Lore Bomber: skeletons flying apart merged and pushed
+- Lore Bomber session (skeleton deaths): main 729df6f is on GitHub, at the user's word ("Merge and push"). Not released.
+- Updated: [[lore-bomber]].
