@@ -284,3 +284,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Lore Bomber: workflow skills written (Lore Bomber session)
 - At the user's word, coding, review (Opus, high effort), releasing and documentation are captured as project skills in the Bomber repo, not committed there yet.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] handover | Stats pages to Lore Online and Lore Bomber (knowledge session)
+- Wrote `lore-online/docs/handover-stats-pages.md` (protocol: deaths list + offline uploads; admin and player pages in the Worker; alert emails; privacy) and `lore-bomber/docs/handover-stats-pages.md` (death events, deaths in the result report, offline queue, panel link). New files only, not committed: both sessions had work in progress.
+- Each asks its session to plan first, agree the protocol fields together, and log here when agreed.

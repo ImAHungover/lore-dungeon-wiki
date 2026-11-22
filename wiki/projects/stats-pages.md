@@ -87,6 +87,9 @@ if offline). The server cannot check them, so they count in **personal stats onl
 | Offline couch games | Counted for the **signed-in player only**, marked as couch; player 2 stays anonymous |
 | Admin alerts | **Two levels: 70% warning, 90% urgent** (banner and email, [[admin-alert-email]]) |
 
+## Handover (2026-11-22)
+Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `lore-bomber`.
+
 ## Open questions
 - None left from the Q&A. The Lore Online and Lore Bomber sessions plan the build (protocol changes for
   the deaths list and offline uploads, the pages, the privacy policy update).
