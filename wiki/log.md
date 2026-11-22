@@ -257,3 +257,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Updated: [[lore-online]] (planned web pages), [[index]].
 - Noted: death stats per map/stage and time spent are not reported to the server today; they need new result-report fields (Lore Online protocol). Personal stats must be covered by the privacy policy and Delete my data.
 - Health check after the sessions' 27 commits since 2026-11-19: no broken links, every page in the index, all pages have frontmatter.
+
+## [2026-11-22] refine | Admin stats Q&A (knowledge session)
+- Q&A recorded in `raw/lore-dungeon/Games/Admin stats.md`.
+- Updated: [[stats-pages]] (admin section: health at a glance, players, matches, time, costs with banner + email alerts, versions and countries, data rules, what the data already covers), [[admin-stats-note]].
