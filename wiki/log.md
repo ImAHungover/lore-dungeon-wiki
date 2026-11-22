@@ -217,3 +217,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Bomber's Deep Forest and Stone Dungeon reworked (Lore Bomber session, maps rework)
 - Local main fast-forwarded to bc5723a after the user approved the look; not pushed or released yet.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] update | Bomber's map rework pushed (Lore Bomber session, maps rework)
+- main bc5723a is on GitHub, at the user's word. Not released.
