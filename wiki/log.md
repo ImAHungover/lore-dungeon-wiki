@@ -201,3 +201,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-22] update | Bomber's OpenGL blast fix merged (Lore Bomber session)
 - ea01a7b on main: the fallback blast no longer overflows in long chains, and the screenshot tool captures a blast again. Not released.
+
+## [2026-11-22] update | Bomber's KayKit Old Library picked (Lore Bomber session, Old Library)
+- The user picked the library built from Dungeon 1.1 pieces; the code-drawn one is removed on
+  claude/determined-davinci-1ea791 (b3c670c). Not merged, pushed or released.
+- Updated: [[lore-bomber]], [[kaykit]].
