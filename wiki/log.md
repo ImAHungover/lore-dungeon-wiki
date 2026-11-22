@@ -250,3 +250,10 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Lore Bomber: 25% fewer blocks, not released (Lore Bomber session)
 - At the user's word Normal and Hard get 25% fewer blocks; made in the repo's working tree, not committed, play-tested or released. Tests pass; a simulation shows earlier catches for a mage standing still.
 - Updated: [[lore-bomber]].
+
+## [2026-11-22] ingest | Admin stats and Individual stats notes (knowledge session)
+- Sources created: [[admin-stats-note]], [[individual-stats-note]].
+- Created: [[stats-pages]] — admin stats with diagrams; personal stats page for signed-in players.
+- Updated: [[lore-online]] (planned web pages), [[index]].
+- Noted: death stats per map/stage and time spent are not reported to the server today; they need new result-report fields (Lore Online protocol). Personal stats must be covered by the privacy policy and Delete my data.
+- Health check after the sessions' 27 commits since 2026-11-19: no broken links, every page in the index, all pages have frontmatter.

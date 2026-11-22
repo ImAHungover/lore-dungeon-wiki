@@ -14,6 +14,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[freelance-portfolio]] — my hobby/freelance projects and why I build them
 - [[lore-dungeon]] — knowledge brand with games, a toy shop and a book shop
 - [[lore-dungeon-games]] — the games area: single-player and multiplayer
+- [[stats-pages]] — planned admin stats with diagrams and a personal stats page for signed-in players
 - [[lore-online]] — shared online repo and plan for the three sessions; Step 1 done, Step 2 (accounts, domain, 1v1) waits for the friends test
 - [[multiplayer-engine]] — shared online backend: Cloudflare room service + Godot game servers on Edgegap; live for Bomber co-op, 1v1 and accounts
 - [[lore-chess]] — released 1.11.0: chess vs Stockfish, 2D/3D fights, puzzles; roadmap to Steam and online
@@ -60,6 +61,8 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[lore-bomber-refinement]] — Lore Bomber vision, rules, modes, milestones, decisions
 - [[chess-note]] — Lore Chess plan: local part done, online M1 room with player 2, M2 tournaments/playoffs
 - [[lore-bomber-repo-docs]] — Lore Bomber repo docs at v0.6.0 plus the online work (2a, not released then; a snapshot of 2026-11-18)
+- [[admin-stats-note]] — admin page stats with diagrams: players, reports, matches, usage, time
+- [[individual-stats-note]] — personal stats page after login: matches, deaths per map/stage, scores, rank, time
 - [[lore-online-repo-docs]] — Lore Online repo docs: protocol v1, free-tier check, Step 1 at S8 (deployed)
 - [[lore-chess-repo-docs]] — Lore Chess repo docs at v1.11.0
 - [[resultlab-logo-concepts]] — Resultlab logo sheets and 3D render

@@ -156,6 +156,10 @@ friends test of accounts.
 - Both games: **Steam** (achievements, cloud saves, Steam sign-in and friends).
 - Public rooms and quick match, with **room chat for accounts** (word filter, rate limit, block); slow chess; playoffs.
 
+## Planned web pages
+- [[stats-pages]]: admin stats with diagrams, and a personal stats page for signed-in players
+  (from my notes of 2026-11-22). Not in a step yet.
+
 ## Open points
 - With chat off for guests and accounts only in step 2, step 1 has **fixed messages only**.
 - No chat age limit: chat is accounts-only and room-only, and rooms are friends-only at first.
