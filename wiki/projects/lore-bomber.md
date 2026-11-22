@@ -25,10 +25,10 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | Milestone | What | State |
 |---|---|---|
 | 1 | Single player, five stages | **done** |
-| 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18) |
+| 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18, before the 0.11.0 graphics) |
 | 1.75 | Couch multiplayer on one screen | **done**: co-op (0.5.0), Battle (0.6.0) |
 | 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **released as 0.7.0** (2026-11-19): game server, prediction, rejoin, Lore Online door, online screens, Edgegap image `bomber-0.7.0-96825b9`, online leaderboard on the Scores page. Left: friends beta. Room service deployed by [[lore-online]] (S8) |
-| 2b | Online **1v1** (skeletons as a room setting) | 1v1 released in 0.9.0 (2026-11-21); tested online with friends the same day, works well; accounts: add-on 0.3.0 taken in (2026-11-22), release next |
+| 2b | Online **1v1** (skeletons as a room setting) and **accounts** | 1v1 released in 0.9.0 (2026-11-21), tested online with friends the same day, works well; Discord and Google sign-in released in 0.10.0 (2026-11-22). Left: a friends test of real sign-ins, tuning the 1v1 skeleton count |
 | 3 | Four players online (battle) | planned |
 | 4 | Steam | after online |
 | Later | Public rooms / quick match, couch pair online, "A pinch of RPG", more power-ups, curse | ideas |
@@ -46,6 +46,9 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.6.0 | Couch Battle for two: best of three, closing walls, draws played again, battle stats |
 | 0.7.0 | Online co-op by invite code (Lore Online + Edgegap), online leaderboard, Rejoin after a lost connection, menus with the mouse |
 | 0.8.0 | New Hard built around enemies, Easy dropped (Normal and Hard only), mouse on the whole menu row, a working sign while online games start |
+| 0.9.0 | Online 1v1 (best of three, skeletons on or off, forfeit after a minute away), the 1v1 wins leaderboard, the room service's own domain |
+| 0.10.0 | Discord and Google sign-in (Lore Online add-on 0.3.0), the panel's own 1v1 lobby |
+| 0.11.0 | Graphics: the three maps rebuilt, new explosions, skeletons that fly apart; How to Play fits its screen; OpenGL long-chain blast fix |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -75,15 +78,15 @@ the new Hard is not play-tested yet.
 | Couch co-op | 2 on one screen | keyboard + gamepad; **5 shared lives**; fallen mage returns with a shield; one extra skeleton per stage; own score list | done (0.5.0) |
 | Couch Battle | 2 on one screen | each other only, no skeletons; best of three; 3-min rounds; stone walls close in for the last minute; draws replayed | done (0.6.0) |
 | Online co-op | 2 | same stages; **5 shared lives** like couch co-op, friendly fire on; a short drop does not pause | built, played online through the deployed room service and Edgegap (2026-11-19, first leaderboard score 225); released in 0.7.0 |
-| Online 1v1 | 2 | best of three; 3-min rounds; sudden death; **skeletons on/off as a room setting** | milestone 2b |
+| Online 1v1 | 2 | best of three; 3-min rounds; sudden death; **skeletons on/off as a room setting**; the match waits for a dropped player, who loses after a minute away | released in 0.9.0 |
 | Online battle | up to 4 | classic battle; **online only** | milestone 3 |
 
 ## Look and sound
 - 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (released in 0.11.0): grey stone stays, many kinds of green tree and bush can be blasted. Stone Dungeon is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): many kinds of grey stone pillar and wall stay, brown wooden stores can be blasted. On both, gold, red and teal are kept for power-ups, gate and orbs.
 - Fonts: Uncial Antiqua (titles), Alegreya SC (text) — shared with [[lore-chess]].
-- Blasts: Fire and smoke from Binbun's Stylized Explosion FX pack (CC0), picked 2026-11-22, released in 0.11.0. Forward+ only; OpenGL draws the older flames.
+- Blasts: Fire and smoke from Binbun's [[stylized-explosion-fx|Stylized Explosion FX]] pack (CC0), picked 2026-11-22, released in 0.11.0. Forward+ only; OpenGL draws the older flames.
 - Skeletons killed by a blast fly apart into their own bones (picked 2026-11-22, released in 0.11.0).
-- 0.11.0 released 2026-11-22 (tag at d2e02ed): the graphics work above. Server image `bomber-0.11.0-d2e02ed` pushed. Left: the Edgegap and minimum-client switch ([[lore-online]]; 0.11.0 cannot play online until then), the itch page's pictures and text, and a Windows test (released without one).
+- How to keep a map readable (what stays against what can be blasted, colours kept off the board) is in the repo's `README.md`; any new piece is picked by the view from the tile, never from the rules' random numbers.
 - Fire shader for the OpenGL fallback's blasts; Normal and High graphics (High adds SSAO, SSIL, SDFGI on strong cards).
 - Sound and music generated in code: layered effects, nu skool breakbeat music.
 - App icon: the Lore Dungeon maze with a rune orb where the brain sits.
@@ -98,7 +101,37 @@ the new Hard is not play-tested yet.
   ([[lore-bomber-repo-docs]]).
 - Lore Online add-on copied into `addons/lore_online` (server helpers and client panel).
 - Headless rules tests, network, prediction and Lore Online door tests; screenshot and icon tools.
-- Released through the [[lore-dungeon-release-pipeline]].
+- Released through the [[lore-dungeon-release-pipeline]]. The server image is pushed from here;
+  Edgegap and the switch are Lore Online's ([[edgegap-operated-by-lore-online]]).
+- `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a
+  broken font import ran only 386 and still reported 0 failures. Import again when that happens.
+
+## Release 0.11.0 (2026-11-22)
+- Released at the user's word before a Windows test: tag `v0.11.0` at `d2e02ed`; GitHub, Homebrew,
+  Scoop and itch.io uploads checked. No change to rules, network code or add-on.
+- Work, with final commits: explosions `2454780`, OpenGL blast fix `ea01a7b`, Old Library `b3c670c`,
+  Deep Forest and Stone Dungeon `bc5723a`, skeletons `729df6f`, release preparation `6c0e1a7`.
+- The trials' branches, worktrees and switches are removed; `main` is the only branch.
+- Server image `bomber-0.11.0-d2e02ed` (digest `sha256:c569ab0f738695ff1ed07fd64d13f4b24082f273fb1066b4d6433525349878f2`);
+  the container starts, and local online 1v1 and co-op matches passed.
+- Edgegap: 0.10.0's version deleted and 0.11.0's created at 15:35 CET, reference kept; online play was
+  down from then until Lore Online switched production (committed 15:38): clients 0.11.0+, test start
+  ready in 9 s. No real match or account sign-in has been tried through production on 0.11.0.
+
+### Still to do after 0.11.0
+- [ ] A match on a Windows PC; Linux, a weaker graphics card and a gamepad where possible.
+- [ ] Put the six new pictures, the cover and the new text from `docs/store/` on the itch.io page.
+- [ ] A friends test of a real Discord and Google sign-in.
+- [ ] Play-test online 1v1 with skeletons on and off; tune the count.
+
+### Known issues
+- OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;
+  the first blast after launch hitches once (36–143 ms).
+- Two shader-leak errors at exit and 24 `draw_passes` errors during export, from the explosion pack.
+- Cost of the new maps on an M4 Pro (High, 1080p): forest 188 → 174 fps, dungeon 165 → 161 fps.
+- Old Library's orange book piles might pass for the Fire power-up (to watch in play-tests).
+- An invited player who never joins a match keeps the other waiting until the deadline.
+- One online match at a time (Edgegap free plan).
 
 ## Online plan
 Headless Godot server running `BomberRun` at 30 ticks/s on **Edgegap** (EU first), started per
@@ -114,12 +147,10 @@ online screens → room and invite code → Bomber server started by Lore Online
 result accepted ([[lore-bomber-repo-docs]]).
 
 ## Open questions
-- The repo `README.md` status still says "latest release 0.3.0"; the roadmap's sign-in row still says
-  "for example an email link" (decision: Google / Apple / Discord).
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
   abandoned rule before reporting (a Lore Online rule; matters once servers cost money).
 - Curse power-up: effects and modes.
 - Tuning the new Hard (0.8.0, not play-tested yet).
 - Battle balance (blocks, power-ups, wall speed) after one play-test; may change.
 - "A pinch of RPG": which classes and advantages.
-- The itch.io description still says "chiptune spirit"; new text (breakbeat, co-op, Battle) is in `docs/store/itch-page.md`, waiting to be pasted on itch.io.
+- The itch.io page: the user updated it for 0.9.0 and 0.10.0; the 0.11.0 pictures and text are still to upload.

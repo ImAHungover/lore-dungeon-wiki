@@ -27,7 +27,7 @@ A **desktop app built with Godot**, for **macOS, Windows and Linux**.
 
 ## Outcome (2026-11-17)
 Delivered: Godot 4.7, GDScript, Forward+ renderer; signed and notarized Mac builds, Windows,
-Linux AppImage; released up to 0.6.0. [[lore-chess]] is also a Godot game, so both share tools,
+Linux AppImage; released up to 0.6.0 by then (0.11.0 on 2026-11-22). [[lore-chess]] is also a Godot game, so both share tools,
 fonts, assets and the [[lore-dungeon-release-pipeline]].
 
 ## Consequences

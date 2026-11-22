@@ -239,3 +239,10 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Lore Bomber 0.11.0 released (Lore Bomber session)
 - Graphics release on GitHub, Homebrew, Scoop and itch.io, at the user's word ("Release now"), before a Windows test. Server image bomber-0.11.0-d2e02ed pushed; the production switch is not done yet.
 - Updated: [[lore-bomber]], index.
+
+## [2026-11-22] update | Bomber 0.11.0 live online; Edgegap is Lore Online's alone (Lore Bomber session)
+- At the user's word the Lore Bomber session used Edgegap's API with Lore Online's token: a first plan to delete `reference-0.1.0` was stopped by the user after reads only; then, as asked, `bomber-0.10.0-057cb2d` was deleted and `bomber-0.11.0-d2e02ed` created (15:35 CET), reference untouched. The user saved the registry login.
+- Lore Online switched production (committed 15:38, d4d6823; test start ready in 9 s). Online play was down in between. No real match or sign-in tested on 0.11.0.
+- User's decision afterwards: all Edgegap work is done strictly by Lore Online; the reference version stays.
+- Catch-up of the day: 0.9.0–0.11.0 in the version table, open tests and known issues, the stricter release check, stale 0.6.0 mentions fixed. Sign-in providers on [[multiplayer-engine]] now Discord and Google (Apple dropped 2026-11-21, superseding the 2026-11-17 plan).
+- Created: [[edgegap-operated-by-lore-online]], [[stylized-explosion-fx]]. Updated: [[lore-bomber]], [[lore-online]], [[multiplayer-engine]], [[lore-dungeon-release-pipeline]], [[kaykit]], [[lore-dungeon-games]], [[lore-dungeon]], [[lore-bomber-godot]], overview, index.

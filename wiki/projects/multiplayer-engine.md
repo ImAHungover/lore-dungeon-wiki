@@ -6,7 +6,7 @@ tags: [games, platform, backend]
 status: draft
 lang: en
 created: 2026-11-04
-updated: 2026-11-18
+updated: 2026-11-22
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-bomber-repo-docs]]", "[[lore-chess-repo-docs]]", "[[chess-note]]", "[[lore-bomber-refinement]]"]
 related: ["[[multiplayer-engine-design]]", "[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
 uses: ["[[godot]]"]
@@ -15,7 +15,7 @@ part_of: ["[[lore-dungeon-games]]"]
 ---
 # Multiplayer Engine
 
-The shared online backend for the [[lore-dungeon-games]]. **Being built** in [[lore-online]]
+The shared online backend for the [[lore-dungeon-games]]. **Live for [[lore-bomber]]** (co-op since 0.7.0, 1v1 since 0.9.0, accounts since 0.10.0), built in [[lore-online]]
 (contract v1 approved 2026-11-18; room service Step 1 slices S1–S8 done and **deployed**, Lore
 Bomber's game server and online screens built, [[lore-online-repo-docs]]); it comes before
 Steam for both games. Design decided 2026-11-17: [[multiplayer-engine-design]]. Delivery steps and the three
@@ -33,7 +33,7 @@ short-lived **signed join token**; the server checks the token and **reports the
 signed call. Details and diagram: [[multiplayer-engine-design]].
 
 ## Players
-- **Guest first** (device ID + chosen name); accounts later with **Google / Apple / Discord**;
+- **Guest first** (device ID + chosen name); accounts with **Discord / Google** since 2026-11-22 (first planned with Apple too, dropped 2026-11-21);
   Steam sign-in when the games reach Steam. Leaderboards include guests.
 - **One shared profile** across games (name, avatar, friends); stats and **leaderboards per game**.
 - Rooms are **friends-only with invite codes** first; public rooms and quick match later.
@@ -54,6 +54,7 @@ about 3 days per game, timeout = invalid or draw; round-robin and playoff tourna
 configurable room durations with a default configuration per game type.
 
 ## Constraints
+- Edgegap is operated by the Lore Online session only ([[edgegap-operated-by-lore-online]]).
 - **Free tiers only** at the start; servers stop when rooms are empty.
 - **Europe first**; more regions when players come.
 

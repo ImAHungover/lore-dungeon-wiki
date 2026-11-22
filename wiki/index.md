@@ -1,7 +1,7 @@
 ---
 type: index
 title: Index
-updated: 2026-11-18
+updated: 2026-11-22
 ---
 # Index
 
@@ -14,8 +14,8 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[freelance-portfolio]] — my hobby/freelance projects and why I build them
 - [[lore-dungeon]] — knowledge brand with games, a toy shop and a book shop
 - [[lore-dungeon-games]] — the games area: single-player and multiplayer
-- [[lore-online]] — shared online repo and plan for the three sessions; Step 1 S1–S8 done, room service deployed
-- [[multiplayer-engine]] — shared online backend: Cloudflare room service + Godot game servers on Edgegap; room service deployed, Bomber online co-op built
+- [[lore-online]] — shared online repo and plan for the three sessions; Step 1 done, Step 2 (accounts, domain, 1v1) waits for the friends test
+- [[multiplayer-engine]] — shared online backend: Cloudflare room service + Godot game servers on Edgegap; live for Bomber co-op, 1v1 and accounts
 - [[lore-chess]] — released 1.11.0: chess vs Stockfish, 2D/3D fights, puzzles; roadmap to Steam and online
 - [[lore-bomber]] — released 0.11.0: classic bomber game in 3D, single player, couch co-op and Battle, online co-op and 1v1
 - [[witchcraft-game]] — Magicka-like witchcraft game or minimalistic RPG (idea)
@@ -32,6 +32,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[lore-chess-online-plan]] — chess online: engine before Steam, live games first, Arena first
 - [[lore-bomber-online-plan]] — Bomber online: co-op then 1v1, shared rooms, invite codes, Edgegap; inputs + checksums, own-mage prediction, no pause on drops
 - [[lore-bomber-godot]] — Lore Bomber as a Godot desktop app for macOS, Windows, Linux
+- [[edgegap-operated-by-lore-online]] — only Lore Online touches Edgegap; who does what at a release; the reference version stays
 - [[multi-language-approach]] — one canonical language, generated translations per file
 
 ## Concepts
@@ -47,6 +48,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[godot]] — game engine used for both games
 - [[stockfish]] — chess engine, Lore Chess opponent
 - [[kaykit]] — CC0 low-poly 3D asset packs used by both games
+- [[stylized-explosion-fx]] — Binbun3D's CC0 explosion pack, Lore Bomber's blasts
 - [[itch-io]] — indie store hosting both games
 
 ## Sources
@@ -57,7 +59,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[game-ideas-note]] — first three game ideas
 - [[lore-bomber-refinement]] — Lore Bomber vision, rules, modes, milestones, decisions
 - [[chess-note]] — Lore Chess plan: local part done, online M1 room with player 2, M2 tournaments/playoffs
-- [[lore-bomber-repo-docs]] — Lore Bomber repo docs at v0.6.0 plus the online work (2a, not released)
+- [[lore-bomber-repo-docs]] — Lore Bomber repo docs at v0.6.0 plus the online work (2a, not released then; a snapshot of 2026-11-18)
 - [[lore-online-repo-docs]] — Lore Online repo docs: protocol v1, free-tier check, Step 1 at S8 (deployed)
 - [[lore-chess-repo-docs]] — Lore Chess repo docs at v1.11.0
 - [[resultlab-logo-concepts]] — Resultlab logo sheets and 3D render

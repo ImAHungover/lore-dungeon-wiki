@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-11-21
+updated: 2026-11-22
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -20,7 +20,7 @@ The shared online part of the [[multiplayer-engine]]: its own repository and Cla
 next to the two game sessions. Steps and actions for all three sessions are below
 ([[multiplayer-note]], Q&A 2026-11-17).
 
-## Status (2026-11-21)
+## Status (2026-11-22)
 - **Step 0 done** for Lore Online: the contract (**protocol v1**) was approved on 2026-11-18;
   free-tier check and privacy policy draft written ([[lore-online-repo-docs]]).
 - **Step 1 nearly done** for Lore Online: slices S1–S8 done — room service, Edgegap check with the
@@ -28,7 +28,7 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   (S5), admin and privacy pages (S6), and the **production deploy** on workers.dev with a cloud
   end-to-end match (S8). **Cloudflare Access on `/admin` is done** (commit `63355e8`)
   ([[lore-online-repo-docs]]). Room service language: [[room-service-typescript]].
-- **Lore Bomber's side of S9 is built** (not released): game server behind the Lore Online door,
+- **Lore Bomber's side of S9 is built** (released in 0.7.0 on 2026-11-19): game server behind the Lore Online door,
   prediction, rejoin, "Play online" with the add-on's panel. A whole match was played on one Mac
   against the local room service, with Lore Online's launcher starting Bomber servers
   ([[lore-bomber-repo-docs]]).
@@ -52,6 +52,16 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   builds. Next: **S4** Discord and Google apps (owner's dashboard steps).
 - **Production on Bomber 0.9.0 (2026-11-21):** Edgegap version `bomber-0.9.0-e3468af` plays co-op and
   **1v1**; clients need 0.9.0+ (0.8.0 gets "update the game"). 0.9.0 uses `online.loredungeon.com`.
+- **Step 2 S4–S8 done:** Discord and Google apps, account sign-in, link and sign out, add-on 0.3.0
+  (code entry, 1v1 lobby), privacy policy for accounts.
+- **Production on Bomber 0.10.0 (2026-11-22):** Edgegap `bomber-0.10.0-057cb2d`, clients 0.10.0+.
+  A real online match and sign-in from 0.10.0 were not tried.
+- **Bomber 0.11.0 (2026-11-22):** Edgegap now has `bomber-0.11.0-d2e02ed` and `reference-0.1.0`
+  (0.10.0's version deleted). **Production switched the same day** (commit `d4d6823`): clients
+  0.11.0+, 0.10.0 gets "update the game", test start ready in 9 s. Not tried: a real match or sign-in.
+- **Edgegap is this session's alone** from now on, and the reference version is kept
+  ([[edgegap-operated-by-lore-online]]).
+- The cloud test's clients send `bomber/0.11.0` since the switch (they must follow the minimum); not run since.
 - **Architecture docs:** C4 diagrams (context, containers, components, deployment), room states and
   data model in the repo's `docs/architecture.md`; deploy and server-version runbook in `docs/operations.md`.
 
@@ -130,8 +140,8 @@ went well.
 
 ### Step 2 — accounts, own domain, Bomber 1v1 (milestone 2b)
 Plan approved 2026-11-21 (`docs/step-2-plan.md`, slices T0, S1–S9). **T0, S1, S2, S3 done** (2026-11-21);
-S4–S9 open. Bomber's 1v1 works against the local room service and waits for its 0.9.0 release and
-server image (S9).
+S4–S8 done by 2026-11-22. Bomber released 1v1 in 0.9.0 and accounts in 0.10.0; S9 waits for the
+friends test of accounts.
 - Lore Online: **Discord / Google** sign-in (Apple dropped 2026-11-21; Steam sign-in in Step 4); guest →
   account upgrade; own domain `loredungeon.com`. Room chat moved to Step 4 (decided 2026-11-21).
 - Lore Bomber: online 1v1 (skeletons on/off), 1v1 leaderboards.

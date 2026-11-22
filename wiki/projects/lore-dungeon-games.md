@@ -6,7 +6,7 @@ tags: [games]
 status: draft
 lang: en
 created: 2026-11-04
-updated: 2026-11-17
+updated: 2026-11-22
 sources: ["[[lore-dungeon-note]]", "[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-chess-repo-docs]]"]
 related: []
 uses: ["[[multiplayer-engine]]"]
@@ -22,7 +22,7 @@ more complex part ([[lore-dungeon-note]]).
 | Game | State | Version | Repo |
 |---|---|---|---|
 | [[lore-chess]] | released: vs Stockfish, local 2-player, 2D/3D, puzzles | 1.11.0 | `~/Projects/lore-dungeon/chess` |
-| [[lore-bomber]] | released: single player, couch co-op and Battle | 0.6.0 | `~/Projects/lore-dungeon/lore-bomber` |
+| [[lore-bomber]] | released: single player, couch co-op and Battle, online co-op and 1v1 | 0.11.0 | `~/Projects/lore-dungeon/lore-bomber` |
 | [[witchcraft-game]] | idea | — | — |
 
 Both released games are [[godot]] desktop apps for macOS, Windows and Linux, share fonts,
