@@ -158,7 +158,7 @@ friends test of accounts.
 
 ## Planned web pages
 - [[stats-pages]]: admin stats with diagrams, and a personal stats page for signed-in players
-  (from my notes of 2026-11-22). Not in a step yet.
+  (from my notes of 2026-11-22). **To build now, before Step 3**, served by the room-service Worker.
 
 ## Open points
 - With chat off for guests and accounts only in step 2, step 1 has **fixed messages only**.

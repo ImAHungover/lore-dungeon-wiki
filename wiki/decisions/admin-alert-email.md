@@ -35,4 +35,4 @@ The daily job sends the near-limit alert through it.
 - It can only send to verified addresses, never to players. Player email (if ever needed) is a later
   choice between Cloudflare Email Sending and Resend.
 - Hand step for me: enable Email Routing and click the verification link.
-- Open: the "near a limit" threshold (80% proposed).
+- Threshold decided: **70% warning, 90% urgent**.

@@ -17,7 +17,7 @@ part_of: ["[[lore-online]]"]
 
 Two web pages planned on top of the [[lore-online]] room service: richer stats with diagrams on the
 **admin page** ([[admin-stats-note]]) and a **personal stats page** for each signed-in player
-([[individual-stats-note]]). Both refined 2026-11-22. Not scheduled in a step yet.
+([[individual-stats-note]]). Both refined 2026-11-22. **Built now, before Lore Chess online** (decided 2026-11-22).
 
 ## Admin stats (for me) — refined 2026-11-22
 Builds on the existing admin page (reports with context, mute/ban/delete, close room, daily usage),
@@ -78,8 +78,15 @@ if offline). The server cannot check them, so they count in **personal stats onl
 - **Privacy:** offline uploads and death positions are new personal data — the privacy policy, the
   90-day match list and **Delete my data** must cover them; daily totals stay as in the admin rules.
 
+## Decisions on the remaining questions (2026-11-22)
+| Question | Decision |
+|---|---|
+| When | **Both pages now**, before Lore Chess online (Step 3) |
+| How | **Served by the room-service Worker**, like `/admin` and `/privacy`: same data and sign-in, no new hosting |
+| Charts | A **small chart library** (e.g. uPlot or Chart.js) bundled with the pages |
+| Offline couch games | Counted for the **signed-in player only**, marked as couch; player 2 stays anonymous |
+| Admin alerts | **Two levels: 70% warning, 90% urgent** (banner and email, [[admin-alert-email]]) |
+
 ## Open questions
-- Admin stats: what counts as "near a limit" (80% proposed).
-- Which step: alongside Step 3 (Lore Chess online) or later?
-- Couch games uploaded offline: counted for the signed-in player only?
-- Chart library and how the pages are built (served by the Worker, or a separate static site).
+- None left from the Q&A. The Lore Online and Lore Bomber sessions plan the build (protocol changes for
+  the deaths list and offline uploads, the pages, the privacy policy update).

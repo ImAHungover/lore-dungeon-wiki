@@ -23,3 +23,12 @@ Player stats — Q&A 2026-11-22
 | Languages | English + Hungarian |
 | Lore Chess later | Same page, one tab per game |
 | Extras | Nothing more for now |
+
+Remaining questions — Q&A 2026-11-22
+| Question | Answer |
+|---|---|
+| Offline couch games | Counted for the signed-in player only, marked as couch; player 2 stays anonymous |
+| Which step | Both stats pages now, before Lore Chess online |
+| How the pages are built | Served by the room-service Worker (like /admin and /privacy) |
+| Admin alert threshold | Two levels: 70% warning, 90% urgent |
+| Charts | A small chart library (e.g. uPlot or Chart.js) bundled with the pages |

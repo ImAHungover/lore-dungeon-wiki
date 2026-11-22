@@ -271,3 +271,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Q&A recorded in `raw/lore-dungeon/Games/Individual stats.md`.
 - Updated: [[stats-pages]] (player page: where, matches incl. offline uploads, deaths with cause and heat map, rank, time per mode, history; what it needs; open questions), [[individual-stats-note]].
 - Needs: a deaths list in the result report and an offline-upload endpoint (Lore Online protocol), death events in Lore Bomber, web sign-in, privacy policy update.
+
+## [2026-11-22] refine | Stats pages: remaining questions (knowledge session)
+- Recorded in `raw/lore-dungeon/Games/Individual stats.md`.
+- Decided: both stats pages now, before Lore Chess online; served by the room-service Worker; small chart library; offline couch games count for the signed-in player only; admin alerts at 70% (warning) and 90% (urgent).
+- Updated: [[stats-pages]], [[admin-alert-email]], [[lore-online]].
