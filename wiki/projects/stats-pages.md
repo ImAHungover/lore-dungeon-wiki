@@ -6,7 +6,7 @@ tags: [online, web, stats]
 status: draft
 lang: en
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-11-23
 sources: ["[[admin-stats-note]]", "[[individual-stats-note]]"]
 related: ["[[multiplayer-engine]]"]
 uses: []
@@ -89,6 +89,18 @@ if offline). The server cannot check them, so they count in **personal stats onl
 
 ## Handover (2026-11-22)
 Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `lore-bomber`.
+
+## Build status (2026-11-23, Lore Online session)
+- **Built and reviewed, not live yet:** contract v1.2 (owner-approved), daily totals and match facts, the admin
+  stats page (`/admin/stats`, uPlot), free-tier use from Cloudflare's analytics with banner and alert email
+  (70% / 90%), player stats data (online and offline, 90-day game list, totals, death counts; Delete my data removes
+  them), the player page (`/stats`, own Discord/Google sign-in, 7-day page cookie, EN + HU, SVG heat map) and add-on
+  0.4.0 (My stats, "Upload offline games" switch, one-time explanation, offline queue and uploads). Each slice had an
+  independent Opus review.
+- **Release plan** (`docs/stats-pages-plan.md` "ST8" in `lore-online`, waiting for the owner): Lore Bomber's next
+  release with add-on 0.4.0 first (the privacy notice needs add-on 0.3.1+), then the room service deploy
+  (migrations 0005–0007, privacy policy 2026-11-23), then the owner's Email Routing and analytics token, then Bomber
+  turns its v1.2 report fields on, then a live test.
 
 ## Open questions
 - None left from the Q&A. The Lore Online and Lore Bomber sessions plan the build (protocol changes for

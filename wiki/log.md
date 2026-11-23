@@ -318,3 +318,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-23] update | Lore Bomber: stats result fields built, switched off (Lore Bomber session)
 - Step 3 committed as `8b9dd66`; sent only after Lore Online reports v1.2 live. Contract §7.4 deaths wording fixed by Lore Online to match.
 - Updated: [[lore-bomber]].
+
+## [2026-11-23] update | Stats pages built, release planned (Lore Online session)
+- ST0–ST7 built and reviewed in `lore-online` (admin stats, alerts, player stats data, `/stats` page, add-on 0.4.0); not deployed. Production: Bomber 0.12.0 switch only.
+- Release order: Bomber release with add-on 0.4.0 → Edgegap switch → room service deploy → owner email/token setup → Bomber v1.2 fields on → live test.
+- Updated: [[stats-pages]], [[lore-online]].
