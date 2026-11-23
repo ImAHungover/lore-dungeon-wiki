@@ -138,9 +138,12 @@ the new Hard is not play-tested yet.
 
 ### Still to do after 0.11.0
 - [ ] [[stats-pages]], Bomber's part (plan approved 2026-11-22, five steps in the repo's roadmap 2c): deaths
-  counted right and recorded with cause and tile are released in 0.12.0. Result fields (map, play time, first 64 deaths of the match)
-  are built and committed (`8b9dd66`, 2026-11-23), switched off by `BomberServer.SEND_STATS` until Lore
-  Online says its v1.2 room service is live. Offline uploads and the panel link wait for Lore Online. Games played signed out are not uploaded;
+  counted right and recorded with cause and tile are released in 0.12.0. For 0.13.0 (built 2026-11-23, not committed or released): the result
+  fields (map, play time, first 64 deaths of the match), sent only when the room service passes
+  `LORE_PROTOCOL_VERSION` 1.2+ (the user approved this in Lore Online's session); add-on 0.4.0 (Lore
+  Online `6f0b272`) with "My stats", the one-time explanation and the upload switch; offline games
+  queued for the signed-in account and uploaded. The review found the clients would upload before
+  Lore Online's v1.2 deploy, so the proposed order is server image, switch, deploy, then clients. Games played signed out are not uploaded;
   games that are quit count as "left".
 - [x] Play-test the 25% fewer blocks: done offline 2026-11-23 (the user), test build of `9b10f9d`; no change asked for.
 - [x] A match on a Windows PC: done 2026-11-23 (the user), test build of `9b10f9d`, which has 0.11.0's maps and effects plus the fewer blocks; no problems reported.

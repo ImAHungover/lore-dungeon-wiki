@@ -327,3 +327,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-23] update | Stats pages status and tracker (knowledge session)
 - Tracker updated: [Stats pages — decisions and next steps](https://claude.ai/artifact/YC6mcaES1SPy3wau6NhxHE) — statuses, a "Where it stands" column, and three new rows (analytics token, live test, ST8 release).
 - [[admin-alert-email]]: noted the ST4 change (address as the secret `ALERT_EMAIL_TO`, binding not locked).
+
+## [2026-11-23] update | Lore Bomber: 0.13.0 stats work built (Lore Bomber session)
+- Add-on 0.4.0, offline uploads, protocol-gated result fields; clients to be published only after Lore Online's v1.2 deploy (proposal).
+- Updated: [[lore-bomber]].
