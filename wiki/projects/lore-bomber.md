@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-22
-version: 0.11.0
+version: 0.12.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.11.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.12.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -49,6 +49,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.9.0 | Online 1v1 (best of three, skeletons on or off, forfeit after a minute away), the 1v1 wins leaderboard, the room service's own domain |
 | 0.10.0 | Discord and Google sign-in (Lore Online add-on 0.3.0), the panel's own 1v1 lobby |
 | 0.11.0 | Graphics: the three maps rebuilt, new explosions, skeletons that fly apart; How to Play fits its screen; OpenGL long-chain blast fix |
+| 0.12.0 | 25% fewer blocks on Normal and Hard; a fall after a battle round is decided no longer counts; deaths recorded with cause and tile for the stats pages |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -57,7 +58,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 - **Stages:** five; blast every skeleton, find the gate under a block. Blasting the gate releases
   three more enemies; when time runs out, hunters arrive. 3 lives; score; high scores and lifetime stats.
 - **Difficulty:** Normal and Hard (Easy dropped in 0.8.0). Normal is the stage list as built; Hard brings each enemy kind a stage earlier with about two more per stage (5, 6, 7, 9, 11), 20 s less, tougher gate penalties, 6 hunters at time up, three quarters of the blocks; full score against Normal's three quarters.
-- **Blocks, next version (not released):** 25% fewer on both, asked for 2026-11-22: 23–26 a stage on Normal (30–35 in 0.11.0), 28–33 on Hard (38–44). The same power-ups; 1v1 unchanged. Less cover: in a simulation a mage standing still is caught sooner on nearly every stage.
+- **Blocks, since 0.12.0 (2026-11-23):** 25% fewer on both, asked for 2026-11-22: 23–26 a stage on Normal (30–35 in 0.11.0), 28–33 on Hard (38–44). The same power-ups; 1v1 unchanged. Less cover: in a simulation a mage standing still is caught sooner on nearly every stage.
 - **Maps** (look only): Stone Dungeon, Old Library, Deep Forest.
 
 | Enemy | Behaviour |
@@ -109,6 +110,18 @@ the new Hard is not play-tested yet.
 - `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
 
+## Release 0.12.0 (2026-11-23)
+- Released at the user's word: tag `v0.12.0` at `585c5b1`; GitHub, Homebrew, Scoop, itch.io and the
+  notarized Mac app all verified. Rules changed (blocks, death recording); network code, contract and
+  add-on unchanged; no stats fields sent online yet.
+- Tested before release: the fewer blocks offline and a Windows match (the user, test build `9b10f9d`).
+  Review (Opus, high): ready with minors; a test now pins the block counts (438 checks).
+- Server image `bomber-0.12.0-585c5b1` (digest `sha256:2e260aa85f06f2dc930f17fbff7beca5474e134430f37fffbfc29e438c7595ae`),
+  container smoke-tested, handed to Lore Online for the switch. Online play is down for 0.12.0
+  players until Lore Online reports it done. First version with 1v1 deaths counted right: 0.12.0.
+- Open: whether the online co-op leaderboard should keep 0.12.0 scores (fewer blocks) apart from
+  older ones; the user's call.
+
 ## Release 0.11.0 (2026-11-22)
 - Released at the user's word before a Windows test: tag `v0.11.0` at `d2e02ed`; GitHub, Homebrew,
   Scoop and itch.io uploads checked. No change to rules, network code or add-on.
@@ -123,7 +136,7 @@ the new Hard is not play-tested yet.
 
 ### Still to do after 0.11.0
 - [ ] [[stats-pages]], Bomber's part (plan approved 2026-11-22, five steps in the repo's roadmap 2c): deaths
-  counted right and recorded with cause and tile are pushed (`9b10f9d`), not released; result fields,
+  counted right and recorded with cause and tile are released in 0.12.0; result fields,
   offline uploads and the panel link wait for Lore Online. Games played signed out are not uploaded;
   games that are quit count as "left".
 - [x] Play-test the 25% fewer blocks: done offline 2026-11-23 (the user), test build of `9b10f9d`; no change asked for.
