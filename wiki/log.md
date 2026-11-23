@@ -323,3 +323,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - ST0–ST7 built and reviewed in `lore-online` (admin stats, alerts, player stats data, `/stats` page, add-on 0.4.0); not deployed. Production: Bomber 0.12.0 switch only.
 - Release order: Bomber release with add-on 0.4.0 → Edgegap switch → room service deploy → owner email/token setup → Bomber v1.2 fields on → live test.
 - Updated: [[stats-pages]], [[lore-online]].
+
+## [2026-11-23] update | Stats pages status and tracker (knowledge session)
+- Tracker updated: [Stats pages — decisions and next steps](https://claude.ai/artifact/YC6mcaES1SPy3wau6NhxHE) — statuses, a "Where it stands" column, and three new rows (analytics token, live test, ST8 release).
+- [[admin-alert-email]]: noted the ST4 change (address as the secret `ALERT_EMAIL_TO`, binding not locked).

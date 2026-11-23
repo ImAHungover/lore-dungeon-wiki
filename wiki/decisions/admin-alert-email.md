@@ -36,3 +36,6 @@ The daily job sends the near-limit alert through it.
   choice between Cloudflare Email Sending and Resend.
 - Hand step for me: enable Email Routing and click the verification link.
 - Threshold decided: **70% warning, 90% urgent**.
+- Built differently in one detail (Lore Online ST4, 2026-11-23): the binding is **not** locked with
+  `destination_address`, so the owner's address stays out of git; the address is the secret
+  `ALERT_EMAIL_TO`, and Email Routing still delivers only to verified addresses.
