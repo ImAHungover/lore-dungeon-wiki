@@ -331,3 +331,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-23] update | Lore Bomber: 0.13.0 stats work built (Lore Bomber session)
 - Add-on 0.4.0, offline uploads, protocol-gated result fields; clients to be published only after Lore Online's v1.2 deploy (proposal).
 - Updated: [[lore-bomber]].
+
+## [2026-11-23] update | Lore Bomber: 0.13.0 prepared (Lore Bomber session)
+- Release review ready with minors; split release order recorded; offline play-test done.
+- Updated: [[lore-bomber]].
