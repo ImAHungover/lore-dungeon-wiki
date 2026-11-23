@@ -310,3 +310,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-23] update | Lore Bomber: 0.12.0 released (Lore Bomber session)
 - Fewer blocks and death recording released; server image `bomber-0.12.0-585c5b1` handed to Lore Online, switch pending.
 - Updated: [[lore-bomber]].
+
+## [2026-11-23] update | Lore Bomber: production on 0.12.0 (Lore Bomber session)
+- Lore Online reported the switch to `bomber-0.12.0-585c5b1` done; clients 0.12.0+. No real match yet.
+- Updated: [[lore-bomber]].

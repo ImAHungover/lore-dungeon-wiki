@@ -117,8 +117,10 @@ the new Hard is not play-tested yet.
 - Tested before release: the fewer blocks offline and a Windows match (the user, test build `9b10f9d`).
   Review (Opus, high): ready with minors; a test now pins the block counts (438 checks).
 - Server image `bomber-0.12.0-585c5b1` (digest `sha256:2e260aa85f06f2dc930f17fbff7beca5474e134430f37fffbfc29e438c7595ae`),
-  container smoke-tested, handed to Lore Online for the switch. Online play is down for 0.12.0
-  players until Lore Online reports it done. First version with 1v1 deaths counted right: 0.12.0.
+  container smoke-tested, handed to Lore Online. Lore Online switched production the same day
+  (clients 0.12.0+, test start ready in 9 s); no real match on 0.12.0 yet. The live room service is
+  still on contract v1.1: no stats fields until Lore Online says v1.2 is live. First version with
+  1v1 deaths counted right: 0.12.0.
 - Open: whether the online co-op leaderboard should keep 0.12.0 scores (fewer blocks) apart from
   older ones; the user's call.
 
