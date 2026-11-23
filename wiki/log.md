@@ -335,3 +335,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-23] update | Lore Bomber: 0.13.0 prepared (Lore Bomber session)
 - Release review ready with minors; split release order recorded; offline play-test done.
 - Updated: [[lore-bomber]].
+
+## [2026-11-23] update | Lore Bomber: 0.13.0 released (Lore Bomber session)
+- Stats pages out: image first, Lore Online's swap and deploy, then clients; all channels verified. Live test pending.
+- Updated: [[lore-bomber]].

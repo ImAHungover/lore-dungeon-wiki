@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-22
-version: 0.12.0
+version: 0.13.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.12.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.13.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -50,6 +50,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.10.0 | Discord and Google sign-in (Lore Online add-on 0.3.0), the panel's own 1v1 lobby |
 | 0.11.0 | Graphics: the three maps rebuilt, new explosions, skeletons that fly apart; How to Play fits its screen; OpenGL long-chain blast fix |
 | 0.12.0 | 25% fewer blocks on Normal and Hard; a fall after a battle round is decided no longer counts; deaths recorded with cause and tile for the stats pages |
+| 0.13.0 | Lore Online's stats page: My stats, offline games uploaded for accounts (add-on 0.4.0), map, play time and falls in online results from protocol 1.2 |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -110,6 +111,15 @@ the new Hard is not play-tested yet.
 - `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
 
+## Release 0.13.0 (2026-11-23)
+- Released at the user's word in a split order: version commit `52d233a`; server image
+  `bomber-0.13.0-52d233a` (digest `sha256:de2348ee10ab028efa600022740d00940b889a4306ec3519da72fa22ba76f4fe`)
+  pushed first; Lore Online swapped Edgegap and deployed its v1.2 room service in one go; then
+  `tools/release.sh` (with `IMAGE_COMMIT`) published GitHub, Homebrew, Scoop and itch.io, all
+  verified; tag `v0.13.0` on the image's commit.
+- Review: ready with minors, fixed; client export and notarization rehearsed before the hand-over.
+- Not yet seen: a live match with the stats fields and an offline upload (the live test).
+
 ## Release 0.12.0 (2026-11-23)
 - Released at the user's word: tag `v0.12.0` at `585c5b1`; GitHub, Homebrew, Scoop, itch.io and the
   notarized Mac app all verified. Rules changed (blocks, death recording); network code, contract and
@@ -138,7 +148,7 @@ the new Hard is not play-tested yet.
 
 ### Still to do after 0.11.0
 - [ ] [[stats-pages]], Bomber's part (plan approved 2026-11-22, five steps in the repo's roadmap 2c): deaths
-  counted right and recorded with cause and tile are released in 0.12.0. For 0.13.0 (committed `8622ebf` 2026-11-23, play-tested offline, not released): the result
+  counted right and recorded with cause and tile are released in 0.12.0. Released in 0.13.0 (2026-11-23; live test pending): the result
   fields (map, play time, first 64 deaths of the match), sent only when the room service passes
   `LORE_PROTOCOL_VERSION` 1.2+ (the user approved this in Lore Online's session); add-on 0.4.0 (Lore
   Online `6f0b272`) with "My stats", the one-time explanation and the upload switch; offline games
