@@ -25,7 +25,7 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | Milestone | What | State |
 |---|---|---|
 | 1 | Single player, five stages | **done** |
-| 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested 2026-11-18, before the 0.11.0 graphics) |
+| 1.5 | Polish and first builds | mostly done (play-testing Normal/Hard, real Linux and pad tests left; Windows tested again 2026-11-23 with the 0.11.0 graphics, test build `9b10f9d`) |
 | 1.75 | Couch multiplayer on one screen | **done**: co-op (0.5.0), Battle (0.6.0) |
 | 2a | Online foundation + **co-op** (invite codes, shared room service, managed hosting, leaderboards) | **released as 0.7.0** (2026-11-19): game server, prediction, rejoin, Lore Online door, online screens, Edgegap image `bomber-0.7.0-96825b9`, online leaderboard on the Scores page. Left: friends beta. Room service deployed by [[lore-online]] (S8) |
 | 2b | Online **1v1** (skeletons as a room setting) and **accounts** | 1v1 released in 0.9.0 (2026-11-21), tested online with friends the same day, works well; Discord and Google sign-in released in 0.10.0 (2026-11-22). 1v1 play-test counted done by the user. Left: a friends test of real sign-ins |
@@ -123,11 +123,11 @@ the new Hard is not play-tested yet.
 
 ### Still to do after 0.11.0
 - [ ] [[stats-pages]], Bomber's part (plan approved 2026-11-22, five steps in the repo's roadmap 2c): deaths
-  counted right and recorded with cause and tile are built, not committed or released; result fields,
+  counted right and recorded with cause and tile are pushed (`9b10f9d`), not released; result fields,
   offline uploads and the panel link wait for Lore Online. Games played signed out are not uploaded;
   games that are quit count as "left".
-- [ ] Play-test the 25% fewer blocks, above all early catches on Hard stage 2 and Normal stage 3, before releasing them.
-- [ ] A match on a Windows PC on 0.11.0: the Windows review the user reported on 2026-11-22 was on an earlier version (confirmed 2026-11-23), so the new maps and effects are untested there.
+- [x] Play-test the 25% fewer blocks: done offline 2026-11-23 (the user), test build of `9b10f9d`; no change asked for.
+- [x] A match on a Windows PC: done 2026-11-23 (the user), test build of `9b10f9d`, which has 0.11.0's maps and effects plus the fewer blocks; no problems reported.
 - [ ] Linux, a weaker graphics card and a gamepad where possible.
 - [ ] Put the six new pictures, the cover and the new text from `docs/store/` on the itch.io page.
 - [ ] A friends test of a real Discord and Google sign-in.

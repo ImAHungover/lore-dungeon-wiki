@@ -302,3 +302,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-23] update | Lore Bomber: Windows review was before 0.11.0 (Lore Bomber session)
 - The user confirmed the Windows review was on an earlier version, so 0.11.0's graphics are still untested on Windows.
 - Updated: [[lore-bomber]].
+
+## [2026-11-23] update | Lore Bomber: fewer blocks and Windows tested (Lore Bomber session)
+- The user play-tested the fewer blocks offline and played a match on Windows, both with the test build of `9b10f9d`; no changes asked for. Stats steps 1–2 pushed as `9b10f9d`.
+- Updated: [[lore-bomber]].
