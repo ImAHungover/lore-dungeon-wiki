@@ -127,7 +127,7 @@ the new Hard is not play-tested yet.
   offline uploads and the panel link wait for Lore Online. Games played signed out are not uploaded;
   games that are quit count as "left".
 - [ ] Play-test the 25% fewer blocks, above all early catches on Hard stage 2 and Normal stage 3, before releasing them.
-- [ ] A match on a Windows PC: the user reported a Windows review done (2026-11-22), to confirm it was on 0.11.0.
+- [ ] A match on a Windows PC on 0.11.0: the Windows review the user reported on 2026-11-22 was on an earlier version (confirmed 2026-11-23), so the new maps and effects are untested there.
 - [ ] Linux, a weaker graphics card and a gamepad where possible.
 - [ ] Put the six new pictures, the cover and the new text from `docs/store/` on the itch.io page.
 - [ ] A friends test of a real Discord and Google sign-in.

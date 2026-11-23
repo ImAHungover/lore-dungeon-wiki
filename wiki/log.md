@@ -298,3 +298,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-22] update | Lore Bomber: 1v1 play-test done, Windows review reported (Lore Bomber session)
 - The user: 1v1 was play-tested yesterday (2026-11-21, so 0.9.0) and a Windows review is done. Whether the Windows review was on 0.11.0 is still to confirm.
 - Updated: [[lore-bomber]].
+
+## [2026-11-23] update | Lore Bomber: Windows review was before 0.11.0 (Lore Bomber session)
+- The user confirmed the Windows review was on an earlier version, so 0.11.0's graphics are still untested on Windows.
+- Updated: [[lore-bomber]].
