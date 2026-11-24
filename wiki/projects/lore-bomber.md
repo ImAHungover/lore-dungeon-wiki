@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.0** (online waits for Lore Online's switch)
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -116,7 +116,8 @@ the new Hard is not play-tested yet.
 - Released at the user's word ("Release it"): version commit `b3ace23`, tag `v0.14.0`; GitHub, Homebrew,
   Scoop and itch.io all verified. Server image `bomber-0.14.0-b3ace23` (digest
   `sha256:ec2eb04c0b4ddca399a30327ea192a88384bd8b6014b6057b5761974202f3f43`) smoke-tested, pushed after the
-  clients, and handed to Lore Online; online play is down until its switch (not yet reported).
+  clients, and handed to Lore Online, which switched production the same day (Worker `b20a0f86`, test start ready
+  in 13 s, 0.13.0 clients refused). No real 0.14.0 match seen yet; watch `disconnected` on a 1v1.
 - Release review (Opus, high): ready; its two minors (a sign-out racing the Scores page's resume, a stale
   README line) fixed in the version commit.
 - Not yet tried live: a real Google or Discord sign-in, linking, sign-out, Play again, a 1v1, the online
@@ -196,6 +197,8 @@ the new Hard is not play-tested yet.
   too high (found 2026-11-22; fixed in the working tree, not released). Winner and round wins are right.
 - An invited player who never joins a match keeps the other waiting until the deadline.
 - One online match at a time (Edgegap free plan).
+- A second `/servers/ready` (409) about 3 s after each result: Edgegap restarts the server after its
+  planned exit (restart policy "always"); a policy change is Lore Online's setting and the user's call.
 - The online result marks every player `disconnected: true` after a normal end: the clients leave
   on their last tick and the report is built 2 s later (seen 2026-11-23 by Lore Online on 0.13.0;
   present since the Lore Online door). No result recorded wrong: the room service uses it only to
