@@ -383,3 +383,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-24] update | Lore Bomber: seven stages built (Lore Bomber session)
 - Seven stages with one more skeleton each, measured before and after; waits for Lore Online's protocol 1.3. Not committed.
+
+## [2026-11-24] update | Lore Bomber: 0.15.0 released (seven stages); image handed to Lore Online (Lore Bomber session)
+- 0.15.0 (`1a314e2`) published and verified; image `bomber-0.15.0-1a314e2` handed over; online waits for the switch.

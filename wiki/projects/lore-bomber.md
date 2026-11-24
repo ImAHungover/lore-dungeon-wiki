@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-24
-version: 0.14.1
+version: 0.15.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.1**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.15.0** (online waits for Lore Online's switch)
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -53,6 +53,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.13.0 | Lore Online's stats page: My stats, offline games uploaded for accounts (add-on 0.4.0), map, play time and falls in online results from protocol 1.2 |
 | 0.14.0 | Player badge, online home with a Create button per mode, Play again, Scores and stats with charts and online rank pages, the disconnected flag fixed (add-on 0.6.0) |
 | 0.14.1 | Deeper, darker music (E minor with a Phrygian turn, slower, tolling bell, cavern reverb) |
+| 0.15.0 | Seven stages instead of five, one more skeleton each (needs Lore Online contract v1.3) |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -112,6 +113,12 @@ the new Hard is not play-tested yet.
   Edgegap and the switch are Lore Online's ([[edgegap-operated-by-lore-online]]).
 - `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
+
+## Release 0.15.0 (2026-11-24)
+- Seven stages, released at the user's word ("Release it") after Lore Online deployed contract v1.3 (stages up
+  to 20): version commit `1a314e2`, tag `v0.15.0`; GitHub, Homebrew, Scoop and itch.io verified. Image
+  `bomber-0.15.0-1a314e2` (digest `sha256:046f83771bd18f35f3efcc4ad5787d6adbf0c3530e837f585568dd47da8222a3`)
+  smoke-tested, pushed and handed to Lore Online for its switch. Not play-tested; no real stage 6 or 7 data yet.
 
 ## Release 0.14.1 (2026-11-24)
 - The darker music (built in its own session, reviewed Opus high) brought onto main as `61a8f58` and released
@@ -195,13 +202,12 @@ the new Hard is not play-tested yet.
   by side, bar charts. Online co-op and 1v1 pages in the same look (rank tiles, bars, dates, All time / This week;
   the page resumes a saved player once per session, never creates one). Released in 0.14.0
   (2026-11-24); online pages not yet tried against the live room service.
-- [ ] Seven stages instead of five (the user, 2026-11-24). Data from 400 seeded arenas per stage: the old stage 4
+- [x] Seven stages instead of five (the user, 2026-11-24). Data from 400 seeded arenas per stage: the old stage 4
   took the skeletons that come for you (chasers, ghosts, brutes) from 2 to 5 and brought ghosts and a brute at
   once, while blocks barely changed (23 to 25). Now one more skeleton a stage, hunters 0, 0, 1, 2, 3, 5, 7 on
   Normal, Hard +2 skeletons and 20 s less a stage. Still steepest: the first ghost on stage 5 (standing still,
-  caught within 20 s in 68% of stage 4 arenas, 95% of stage 5). Built and reviewed, not committed or released.
-  Needs Lore Online's protocol 1.3 (stages up to 7) deployed first; `tools/release.sh` refuses until its schema
-  allows 7. Not play-tested.
+  caught within 20 s in 68% of stage 4 arenas, 95% of stage 5). Released in 0.15.0 (2026-11-24) after Lore
+  Online's contract v1.3; `tools/release.sh` refuses while the contract allows fewer stages. Not play-tested.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;
