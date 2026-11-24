@@ -176,7 +176,8 @@ the new Hard is not play-tested yet.
 - One online match at a time (Edgegap free plan).
 - The online result marks every player `disconnected: true` after a normal end: the clients leave
   on their last tick and the report is built 2 s later (seen 2026-11-23 by Lore Online on 0.13.0;
-  present since the Lore Online door). Harmless in co-op; a 1v1 reads it as a forfeit. Not fixed.
+  present since the Lore Online door). No result recorded wrong: the room service uses it only to
+  skip its 1v1 round-wins check (Lore Online, 2026-11-24). Fix planned for the next release.
 
 ## Online plan
 Headless Godot server running `BomberRun` at 30 ticks/s on **Edgegap** (EU first), started per
