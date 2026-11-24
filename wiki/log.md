@@ -380,3 +380,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-24] update | Lore Bomber: production switched to 0.14.1 (Lore Bomber session)
 - Lore Online reports `bomber-0.14.1-4d579ce` live (restart policy "never", minimum client 0.14.1); no real match on it yet.
+
+## [2026-11-24] update | Lore Bomber: seven stages built (Lore Bomber session)
+- Seven stages with one more skeleton each, measured before and after; waits for Lore Online's protocol 1.3. Not committed.

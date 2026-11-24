@@ -195,6 +195,13 @@ the new Hard is not play-tested yet.
   by side, bar charts. Online co-op and 1v1 pages in the same look (rank tiles, bars, dates, All time / This week;
   the page resumes a saved player once per session, never creates one). Released in 0.14.0
   (2026-11-24); online pages not yet tried against the live room service.
+- [ ] Seven stages instead of five (the user, 2026-11-24). Data from 400 seeded arenas per stage: the old stage 4
+  took the skeletons that come for you (chasers, ghosts, brutes) from 2 to 5 and brought ghosts and a brute at
+  once, while blocks barely changed (23 to 25). Now one more skeleton a stage, hunters 0, 0, 1, 2, 3, 5, 7 on
+  Normal, Hard +2 skeletons and 20 s less a stage. Still steepest: the first ghost on stage 5 (standing still,
+  caught within 20 s in 68% of stage 4 arenas, 95% of stage 5). Built and reviewed, not committed or released.
+  Needs Lore Online's protocol 1.3 (stages up to 7) deployed first; `tools/release.sh` refuses until its schema
+  allows 7. Not play-tested.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;
