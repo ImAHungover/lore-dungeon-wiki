@@ -386,3 +386,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-24] update | Lore Bomber: 0.15.0 released (seven stages); image handed to Lore Online (Lore Bomber session)
 - 0.15.0 (`1a314e2`) published and verified; image `bomber-0.15.0-1a314e2` handed over; online waits for the switch.
+
+## [2026-11-24] update | Lore Bomber: production switched to 0.15.0 (Lore Bomber session)
+- Lore Online reports `bomber-0.15.0-1a314e2` live, minimum client 0.15.0; no real seven-stage match yet.

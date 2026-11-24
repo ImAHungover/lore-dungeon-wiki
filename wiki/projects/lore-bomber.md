@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.15.0** (online waits for Lore Online's switch)
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.15.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -118,7 +118,8 @@ the new Hard is not play-tested yet.
 - Seven stages, released at the user's word ("Release it") after Lore Online deployed contract v1.3 (stages up
   to 20): version commit `1a314e2`, tag `v0.15.0`; GitHub, Homebrew, Scoop and itch.io verified. Image
   `bomber-0.15.0-1a314e2` (digest `sha256:046f83771bd18f35f3efcc4ad5787d6adbf0c3530e837f585568dd47da8222a3`)
-  smoke-tested, pushed and handed to Lore Online for its switch. Not play-tested; no real stage 6 or 7 data yet.
+  smoke-tested, pushed and handed to Lore Online, which switched production the same day (Worker `334c5b0b`,
+  restart policy "never", 0.14.1 clients refused). Not play-tested; no real stage 6 or 7 data yet.
 
 ## Release 0.14.1 (2026-11-24)
 - The darker music (built in its own session, reviewed Opus high) brought onto main as `61a8f58` and released
