@@ -6,7 +6,7 @@ tags: [games, real-time, released]
 status: stable
 lang: en
 created: 2026-11-04
-updated: 2026-11-22
+updated: 2026-11-24
 version: 0.13.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
@@ -118,7 +118,8 @@ the new Hard is not play-tested yet.
   `tools/release.sh` (with `IMAGE_COMMIT`) published GitHub, Homebrew, Scoop and itch.io, all
   verified; tag `v0.13.0` on the image's commit.
 - Review: ready with minors, fixed; client export and notarization rehearsed before the hand-over.
-- Not yet seen: a live match with the stats fields and an offline upload (the live test).
+- Live co-op test 2026-11-23 (the user, two players): 6 matches, all 6 reports accepted with map,
+  playSeconds and deaths. Not yet seen: a live 1v1 and an offline upload.
 
 ## Release 0.12.0 (2026-11-23)
 - Released at the user's word: tag `v0.12.0` at `585c5b1`; GitHub, Homebrew, Scoop, itch.io and the
@@ -148,7 +149,7 @@ the new Hard is not play-tested yet.
 
 ### Still to do after 0.11.0
 - [ ] [[stats-pages]], Bomber's part (plan approved 2026-11-22, five steps in the repo's roadmap 2c): deaths
-  counted right and recorded with cause and tile are released in 0.12.0. Released in 0.13.0 (2026-11-23; live test pending): the result
+  counted right and recorded with cause and tile are released in 0.12.0. Released in 0.13.0 (2026-11-23; live co-op test passed, 1v1 and an offline upload not yet seen): the result
   fields (map, play time, first 64 deaths of the match), sent only when the room service passes
   `LORE_PROTOCOL_VERSION` 1.2+ (the user approved this in Lore Online's session); add-on 0.4.0 (Lore
   Online `6f0b272`) with "My stats", the one-time explanation and the upload switch; offline games
@@ -173,6 +174,9 @@ the new Hard is not play-tested yet.
   too high (found 2026-11-22; fixed in the working tree, not released). Winner and round wins are right.
 - An invited player who never joins a match keeps the other waiting until the deadline.
 - One online match at a time (Edgegap free plan).
+- The online result marks every player `disconnected: true` after a normal end: the clients leave
+  on their last tick and the report is built 2 s later (seen 2026-11-23 by Lore Online on 0.13.0;
+  present since the Lore Online door). Harmless in co-op; a 1v1 reads it as a forfeit. Not fixed.
 
 ## Online plan
 Headless Godot server running `BomberRun` at 30 ticks/s on **Edgegap** (EU first), started per

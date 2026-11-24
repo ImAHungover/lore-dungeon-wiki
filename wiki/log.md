@@ -339,3 +339,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-23] update | Lore Bomber: 0.13.0 released (Lore Bomber session)
 - Stats pages out: image first, Lore Online's swap and deploy, then clients; all channels verified. Live test pending.
 - Updated: [[lore-bomber]].
+
+## [2026-11-24] update | Lore Bomber: live co-op test of 0.13.0 (Lore Bomber session)
+- 6 co-op matches on 2026-11-23, stats fields right; 1v1 and offline upload not yet seen; known issue: disconnected flag after a normal end.
+- Updated: [[lore-bomber]].
