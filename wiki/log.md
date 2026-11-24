@@ -347,3 +347,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-24] update | Stats pages done (Lore Online session)
 - Stats pages live since 2026-11-23; live co-op test passed; closed by the owner. 1v1 and offline upload still to see live.
 - Updated: [[stats-pages]], [[lore-online]].
+
+## [2026-11-24] update | Lore Bomber: 0.14.0 plan, simpler sign-in and online menus (Lore Bomber session)
+- User badge, no mode screen, Play again, flag fix in one release; add-on entry point asked of Lore Online.
+- Updated: [[lore-bomber]].

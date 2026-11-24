@@ -164,6 +164,11 @@ the new Hard is not play-tested yet.
 - [ ] A friends test of a real Discord and Google sign-in.
 - [x] Play-test online 1v1: done 2026-11-21 (the user), so on 0.9.0; no change to the skeleton count asked for.
 
+- [ ] 0.14.0 plan (the user, 2026-11-24): a user badge top right on title and online screens (name or
+  "Sign in"; sign in, guest, My stats, Profile, sign out; Up from the top row), Play online straight
+  to Create co-op / Create 1v1 / Join, Play again after a match, and the disconnected-flag fix, in one
+  release. The badge waits for a panel sign-in entry point asked of Lore Online.
+
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;
   the first blast after launch hitches once (36–143 ms).
