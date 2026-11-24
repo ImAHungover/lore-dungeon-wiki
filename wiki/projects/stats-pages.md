@@ -3,10 +3,10 @@ type: project
 title: Stats pages
 aliases: [admin stats, player stats page, individual stats]
 tags: [online, web, stats]
-status: draft
+status: done
 lang: en
 created: 2026-11-22
-updated: 2026-11-23
+updated: 2026-11-24
 sources: ["[[admin-stats-note]]", "[[individual-stats-note]]"]
 related: ["[[multiplayer-engine]]"]
 uses: []
@@ -101,6 +101,12 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
   release with add-on 0.4.0 first (the privacy notice needs add-on 0.3.1+), then the room service deploy
   (migrations 0005–0007, privacy policy 2026-11-23), then the owner's Email Routing and analytics token, then Bomber
   turns its v1.2 report fields on, then a live test.
+
+## Live (2026-11-24, Lore Online session)
+- **Done and live since 2026-11-23** (room service with Bomber 0.13.0, add-on 0.4.0; the test alert email arrived;
+  free-tier reads hourly). Live test 2026-11-23: 6 co-op matches between two players, every result with map, play
+  time and deaths, the games on `/stats`. Closed by the owner 2026-11-24; a live 1v1 and an offline upload are still
+  to see (covered by tests). Known Bomber issue: `disconnected` set for both players at a normal end (harmless so far).
 
 ## Open questions
 - None left from the Q&A. The Lore Online and Lore Bomber sessions plan the build (protocol changes for

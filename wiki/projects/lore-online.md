@@ -157,7 +157,7 @@ friends test of accounts.
 - Public rooms and quick match, with **room chat for accounts** (word filter, rate limit, block); slow chess; playoffs.
 
 ## Planned web pages
-- [[stats-pages]]: admin stats with diagrams, and a personal stats page for signed-in players. Built and reviewed (ST0–ST7); release planned 2026-11-23, not live yet
+- [[stats-pages]]: admin stats with diagrams, and a personal stats page for signed-in players. live since 2026-11-23, done 2026-11-24 (live co-op test passed)
   (from my notes of 2026-11-22). **To build now, before Step 3**, served by the room-service Worker.
 
 ## Open points

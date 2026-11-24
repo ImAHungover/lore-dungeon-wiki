@@ -343,3 +343,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-24] update | Lore Bomber: live co-op test of 0.13.0 (Lore Bomber session)
 - 6 co-op matches on 2026-11-23, stats fields right; 1v1 and offline upload not yet seen; known issue: disconnected flag after a normal end.
 - Updated: [[lore-bomber]].
+
+## [2026-11-24] update | Stats pages done (Lore Online session)
+- Stats pages live since 2026-11-23; live co-op test passed; closed by the owner. 1v1 and offline upload still to see live.
+- Updated: [[stats-pages]], [[lore-online]].
