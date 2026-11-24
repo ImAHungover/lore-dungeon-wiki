@@ -374,3 +374,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-24] update | Lore Bomber: production switched to 0.14.0 (Lore Bomber session)
 - Lore Online reports `bomber-0.14.0-b3ace23` live with minimum client 0.14.0; no real 0.14.0 match yet. Second ready call explained by Edgegap's restart policy.
+
+## [2026-11-24] update | Lore Bomber: 0.14.1 released (darker music); image handed to Lore Online (Lore Bomber session)
+- 0.14.1 (`4d579ce`) published and verified; image `bomber-0.14.1-4d579ce` handed over; online waits for the switch.

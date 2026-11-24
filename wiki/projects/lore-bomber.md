@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-24
-version: 0.14.0
+version: 0.14.1
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.1** (online waits for Lore Online's switch)
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -52,6 +52,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.12.0 | 25% fewer blocks on Normal and Hard; a fall after a battle round is decided no longer counts; deaths recorded with cause and tile for the stats pages |
 | 0.13.0 | Lore Online's stats page: My stats, offline games uploaded for accounts (add-on 0.4.0), map, play time and falls in online results from protocol 1.2 |
 | 0.14.0 | Player badge, online home with a Create button per mode, Play again, Scores and stats with charts and online rank pages, the disconnected flag fixed (add-on 0.6.0) |
+| 0.14.1 | Deeper, darker music (E minor with a Phrygian turn, slower, tolling bell, cavern reverb) |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -111,6 +112,13 @@ the new Hard is not play-tested yet.
   Edgegap and the switch are Lore Online's ([[edgegap-operated-by-lore-online]]).
 - `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
+
+## Release 0.14.1 (2026-11-24)
+- The darker music (built in its own session, reviewed Opus high) brought onto main as `61a8f58` and released
+  at the user's word ("merge the darker music and release it"): version commit `4d579ce`, tag `v0.14.1`;
+  GitHub, Homebrew, Scoop and itch.io verified. Image `bomber-0.14.1-4d579ce` (digest
+  `sha256:f0d1bd69e3b9b483a11adb71b8f26bd00294c13d9c12b6f1d7cb055143c6bd19`) smoke-tested, pushed and handed to
+  Lore Online for its switch (restart policy "never"). Rules unchanged. The music is not play-tested much yet.
 
 ## Release 0.14.0 (2026-11-24)
 - Released at the user's word ("Release it"): version commit `b3ace23`, tag `v0.14.0`; GitHub, Homebrew,
