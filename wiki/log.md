@@ -368,3 +368,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-24] update | Lore Bomber: online Scores and stats pages redesigned (Lore Bomber session)
 - Online co-op and 1v1 pages now have rank tiles, bars, dates and an All time / This week switch, using only protocol §5.4 fields. Built and reviewed, not committed.
+
+## [2026-11-24] update | Lore Bomber: 0.14.0 released; image handed to Lore Online (Lore Bomber session)
+- 0.14.0 (`b3ace23`) published and verified on every channel; server image `bomber-0.14.0-b3ace23` pushed and handed over; online waits for Lore Online's switch.

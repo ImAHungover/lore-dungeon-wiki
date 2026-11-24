@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-24
-version: 0.13.0
+version: 0.14.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.13.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.0** (online waits for Lore Online's switch)
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -51,6 +51,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.11.0 | Graphics: the three maps rebuilt, new explosions, skeletons that fly apart; How to Play fits its screen; OpenGL long-chain blast fix |
 | 0.12.0 | 25% fewer blocks on Normal and Hard; a fall after a battle round is decided no longer counts; deaths recorded with cause and tile for the stats pages |
 | 0.13.0 | Lore Online's stats page: My stats, offline games uploaded for accounts (add-on 0.4.0), map, play time and falls in online results from protocol 1.2 |
+| 0.14.0 | Player badge, online home with a Create button per mode, Play again, Scores and stats with charts and online rank pages, the disconnected flag fixed (add-on 0.6.0) |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -111,6 +112,16 @@ the new Hard is not play-tested yet.
 - `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
 
+## Release 0.14.0 (2026-11-24)
+- Released at the user's word ("Release it"): version commit `b3ace23`, tag `v0.14.0`; GitHub, Homebrew,
+  Scoop and itch.io all verified. Server image `bomber-0.14.0-b3ace23` (digest
+  `sha256:ec2eb04c0b4ddca399a30327ea192a88384bd8b6014b6057b5761974202f3f43`) smoke-tested, pushed after the
+  clients, and handed to Lore Online; online play is down until its switch (not yet reported).
+- Release review (Opus, high): ready; its two minors (a sign-out racing the Scores page's resume, a stale
+  README line) fixed in the version commit.
+- Not yet tried live: a real Google or Discord sign-in, linking, sign-out, Play again, a 1v1, the online
+  Scores pages, an offline upload, Windows and Linux on this version.
+
 ## Release 0.13.0 (2026-11-23)
 - Released at the user's word in a split order: version commit `52d233a`; server image
   `bomber-0.13.0-52d233a` (digest `sha256:de2348ee10ab028efa600022740d00940b889a4306ec3519da72fa22ba76f4fe`)
@@ -164,16 +175,16 @@ the new Hard is not play-tested yet.
 - [ ] A friends test of a real Discord and Google sign-in.
 - [x] Play-test online 1v1: done 2026-11-21 (the user), so on 0.9.0; no change to the skeleton count asked for.
 
-- [ ] 0.14.0 plan (the user, 2026-11-24): a user badge top right on title and online screens (name or
+- [x] 0.14.0 plan (the user, 2026-11-24): a user badge top right on title and online screens (name or
   "Sign in"; sign in, guest, My stats, Profile, sign out; Up from the top row), Play online straight
   to Create co-op / Create 1v1 / Join, Play again after a match, and the disconnected-flag fix, in one
   release. Built 2026-11-24, not committed or released: all four, with add-on 0.6.0 (Lore Online's sign-in
   entry points from 0.5 and a Create button per mode); guests get no sign out (§4). Review (Opus, high):
-  ready after three rounds. Committed and pushed as eae0951. Not yet tried: a real sign-in, linking, sign-out, a live Play again.
-- [ ] Scores and stats redesigned after a UX review (2026-11-24): tabs, headline tiles, solo and co-op runs side
+  ready after three rounds. Released in 0.14.0 (2026-11-24). Not yet tried: a real sign-in, linking, sign-out, a live Play again.
+- [x] Scores and stats redesigned after a UX review (2026-11-24): tabs, headline tiles, solo and co-op runs side
   by side, bar charts. Online co-op and 1v1 pages in the same look (rank tiles, bars, dates, All time / This week;
-  the page resumes a saved player once per session, never creates one). Built and reviewed, not committed or
-  released; online pages not yet tried against the live room service.
+  the page resumes a saved player once per session, never creates one). Released in 0.14.0
+  (2026-11-24); online pages not yet tried against the live room service.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;
@@ -188,7 +199,7 @@ the new Hard is not play-tested yet.
 - The online result marks every player `disconnected: true` after a normal end: the clients leave
   on their last tick and the report is built 2 s later (seen 2026-11-23 by Lore Online on 0.13.0;
   present since the Lore Online door). No result recorded wrong: the room service uses it only to
-  skip its 1v1 round-wins check (Lore Online, 2026-11-24). Fix planned for the next release.
+  skip its 1v1 round-wins check (Lore Online, 2026-11-24). Fixed in 0.14.0; live once Lore Online switches.
 
 ## Online plan
 Headless Godot server running `BomberRun` at 30 ticks/s on **Edgegap** (EU first), started per
