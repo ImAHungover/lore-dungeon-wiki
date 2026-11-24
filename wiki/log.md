@@ -351,3 +351,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-24] update | Lore Bomber: 0.14.0 plan, simpler sign-in and online menus (Lore Bomber session)
 - User badge, no mode screen, Play again, flag fix in one release; add-on entry point asked of Lore Online.
 - Updated: [[lore-bomber]].
+
+## [2026-11-24] update | Stats pages tracker refreshed (knowledge session)
+- Tracker updated from the repos and the sessions' log entries: all build and release rows done (live since 2026-11-23); the live test is in progress (co-op seen; a 1v1, an offline upload and Discord/Google sign-in on `/stats` still to see); new rows for Bomber's "disconnected" flag fix (0.14.0) and the Edgegap observations from the live test.
