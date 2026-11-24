@@ -362,3 +362,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-24] update | Lore Bomber: Scores and stats redesign built (Lore Bomber session)
 - Tabs, tiles, runs side by side, bar charts; reviewed ready; not committed. 0.14.0 menu work pushed as eae0951.
 - Updated: [[lore-bomber]].
+
+## [2026-11-24] update | Status recheck (knowledge session)
+- Since the morning: Lore Bomber pushed the 0.14.0 menu work with the "disconnected" flag fix (`eae0951`, not released) and built a Scores and stats redesign (not committed); Lore Online and Lore Chess unchanged. Tracker row for the flag fix updated.
