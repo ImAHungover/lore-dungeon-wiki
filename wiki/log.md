@@ -365,3 +365,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-24] update | Status recheck (knowledge session)
 - Since the morning: Lore Bomber pushed the 0.14.0 menu work with the "disconnected" flag fix (`eae0951`, not released) and built a Scores and stats redesign (not committed); Lore Online and Lore Chess unchanged. Tracker row for the flag fix updated.
+
+## [2026-11-24] update | Lore Bomber: online Scores and stats pages redesigned (Lore Bomber session)
+- Online co-op and 1v1 pages now have rank tiles, bars, dates and an All time / This week switch, using only protocol §5.4 fields. Built and reviewed, not committed.
