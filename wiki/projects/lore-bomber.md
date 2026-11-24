@@ -167,7 +167,9 @@ the new Hard is not play-tested yet.
 - [ ] 0.14.0 plan (the user, 2026-11-24): a user badge top right on title and online screens (name or
   "Sign in"; sign in, guest, My stats, Profile, sign out; Up from the top row), Play online straight
   to Create co-op / Create 1v1 / Join, Play again after a match, and the disconnected-flag fix, in one
-  release. The badge waits for a panel sign-in entry point asked of Lore Online.
+  release. Built 2026-11-24, not committed or released: all four, with add-on 0.6.0 (Lore Online's sign-in
+  entry points from 0.5 and a Create button per mode); guests get no sign out (§4). Review (Opus, high):
+  ready after three rounds. Not yet tried: a real sign-in, linking, sign-out, a live Play again.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;
