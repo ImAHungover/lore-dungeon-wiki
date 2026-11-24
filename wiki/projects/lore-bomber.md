@@ -169,7 +169,9 @@ the new Hard is not play-tested yet.
   to Create co-op / Create 1v1 / Join, Play again after a match, and the disconnected-flag fix, in one
   release. Built 2026-11-24, not committed or released: all four, with add-on 0.6.0 (Lore Online's sign-in
   entry points from 0.5 and a Create button per mode); guests get no sign out (§4). Review (Opus, high):
-  ready after three rounds. Not yet tried: a real sign-in, linking, sign-out, a live Play again.
+  ready after three rounds. Committed and pushed as eae0951. Not yet tried: a real sign-in, linking, sign-out, a live Play again.
+- [ ] Scores and stats redesigned after a UX review (2026-11-24): tabs, headline tiles, solo and co-op runs side
+  by side, bar charts; online leaderboards as tables. Built and reviewed (ready), not committed or released.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;

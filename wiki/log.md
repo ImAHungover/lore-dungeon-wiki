@@ -358,3 +358,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-24] update | Lore Bomber: 0.14.0 menus built (Lore Bomber session)
 - User badge, online home without a mode screen (add-on 0.6.0), Play again, disconnected-flag fix; reviewed, not committed.
 - Updated: [[lore-bomber]].
+
+## [2026-11-24] update | Lore Bomber: Scores and stats redesign built (Lore Bomber session)
+- Tabs, tiles, runs side by side, bar charts; reviewed ready; not committed. 0.14.0 menu work pushed as eae0951.
+- Updated: [[lore-bomber]].
