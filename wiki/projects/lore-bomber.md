@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.1** (online waits for Lore Online's switch)
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.14.1**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -118,7 +118,8 @@ the new Hard is not play-tested yet.
   at the user's word ("merge the darker music and release it"): version commit `4d579ce`, tag `v0.14.1`;
   GitHub, Homebrew, Scoop and itch.io verified. Image `bomber-0.14.1-4d579ce` (digest
   `sha256:f0d1bd69e3b9b483a11adb71b8f26bd00294c13d9c12b6f1d7cb055143c6bd19`) smoke-tested, pushed and handed to
-  Lore Online for its switch (restart policy "never"). Rules unchanged. The music is not play-tested much yet.
+  Lore Online, which switched production the same day (Worker `0ecf1c63`, restart policy "never", test start
+  ready in 9 s, 0.14.0 clients refused; 0.14.0's image deleted). Rules unchanged. The music is not play-tested much yet.
 
 ## Release 0.14.0 (2026-11-24)
 - Released at the user's word ("Release it"): version commit `b3ace23`, tag `v0.14.0`; GitHub, Homebrew,
@@ -206,7 +207,8 @@ the new Hard is not play-tested yet.
 - An invited player who never joins a match keeps the other waiting until the deadline.
 - One online match at a time (Edgegap free plan).
 - A second `/servers/ready` (409) about 3 s after each result: Edgegap restarts the server after its
-  planned exit (restart policy "always"); a policy change is Lore Online's setting and the user's call.
+  planned exit (restart policy "always"). The user chose "never"; 0.14.1's version has it, so the next
+  live match should show no second ready call (not yet seen).
 - The online result marks every player `disconnected: true` after a normal end: the clients leave
   on their last tick and the report is built 2 s later (seen 2026-11-23 by Lore Online on 0.13.0;
   present since the Lore Online door). No result recorded wrong: the room service uses it only to
