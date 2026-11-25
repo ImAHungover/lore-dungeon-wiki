@@ -6,9 +6,9 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-11-22
+updated: 2026-11-25
 repo: "~/Projects/lore-dungeon/lore-online"
-sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]"]
+sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-online-repo-docs-2026-11-24]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
 uses: ["[[godot]]"]
 depends_on: []
@@ -64,6 +64,10 @@ next to the two game sessions. Steps and actions for all three sessions are belo
 - The cloud test's clients send `bomber/0.11.0` since the switch (they must follow the minimum); not run since.
 - **Architecture docs:** C4 diagrams (context, containers, components, deployment), room states and
   data model in the repo's `docs/architecture.md`; deploy and server-version runbook in `docs/operations.md`.
+- **2026-11-24:** add-on 0.5.0/0.6.0 (sign-in entry points, Create per mode); Edgegap restart policy `never`;
+  production switched to Bomber 0.14.0, 0.14.1 and **0.15.0** (`bomber-0.15.0-1a314e2`, clients 0.15.0+); **contract
+  v1.3** (stages up to 20) deployed; [[stats-pages]] UX redesign UX1–UX3 deployed; privacy policy 2026-11-24
+  ([[lore-online-repo-docs-2026-11-24]]).
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |

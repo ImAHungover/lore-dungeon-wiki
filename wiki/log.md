@@ -389,3 +389,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-24] update | Lore Bomber: production switched to 0.15.0 (Lore Bomber session)
 - Lore Online reports `bomber-0.15.0-1a314e2` live, minimum client 0.15.0; no real seven-stage match yet.
+
+## [2026-11-25] ingest | Lore Online repo, 2026-11-24 (Morning status session)
+- The Lore Online session had not logged its 2026-11-24 work: add-on 0.5.0/0.6.0, Edgegap restart `never`, stats UX redesign UX1–UX3 deployed (Worker `3d87ac03`; signed-in pages not yet seen by the owner), privacy policy 2026-11-24 ("stages cleared"), contract v1.3 (stages up to 20), switches to Bomber 0.14.0/0.14.1/0.15.0.
+- Created: [[lore-online-repo-docs-2026-11-24]]. Updated: [[stats-pages]], [[lore-online]], [[index]].
+- Lore Bomber's own entries already cover 0.14.0–0.15.0; Lore Chess unchanged (1.11.0, no commits). No new raw notes.
