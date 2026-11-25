@@ -119,10 +119,9 @@ the new Hard is not play-tested yet.
   to 20): version commit `1a314e2`, tag `v0.15.0`; GitHub, Homebrew, Scoop and itch.io verified. Image
   `bomber-0.15.0-1a314e2` (digest `sha256:046f83771bd18f35f3efcc4ad5787d6adbf0c3530e837f585568dd47da8222a3`)
   smoke-tested, pushed and handed to Lore Online, which switched production the same day (Worker `334c5b0b`,
-  restart policy "never", 0.14.1 clients refused). The user reported 2026-11-25 playing the seven stages
-  "online", worked well; but Lore Online saw no match and no stage 6+ data that day (its check at 09:59 UTC:
-  only three 1v1 matches on 0.15.0, 2026-11-24, no refused reports). So the run was most likely couch or local,
-  not production; asked the user. Real stage 6 or 7 data still not seen.
+  restart policy "never", 0.14.1 clients refused). The user played the seven stages in couch co-op
+  2026-11-25: "worked well", no change asked for. Lore Online saw no stage 6+ data (its check at 09:59 UTC:
+  only three 1v1 matches on 0.15.0, 2026-11-24, no refused reports). Real stage 6 or 7 data still not seen online.
 
 ## Release 0.14.1 (2026-11-24)
 - The darker music (built in its own session, reviewed Opus high) brought onto main as `61a8f58` and released
@@ -211,8 +210,8 @@ the new Hard is not play-tested yet.
   once, while blocks barely changed (23 to 25). Now one more skeleton a stage, hunters 0, 0, 1, 2, 3, 5, 7 on
   Normal, Hard +2 skeletons and 20 s less a stage. Still steepest: the first ghost on stage 5 (standing still,
   caught within 20 s in 68% of stage 4 arenas, 95% of stage 5). Released in 0.15.0 (2026-11-24) after Lore
-  Online's contract v1.3; `tools/release.sh` refuses while the contract allows fewer stages. Played online
-  2026-11-25, worked well (the user); Normal and Hard alone not yet judged.
+  Online's contract v1.3; `tools/release.sh` refuses while the contract allows fewer stages. Played in couch
+  co-op 2026-11-25, worked well (the user); Normal and Hard alone not yet judged.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;

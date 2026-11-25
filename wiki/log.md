@@ -410,3 +410,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Lore Bomber: Lore Online saw no stage 6-7 data; second ready call gone (Lore Bomber session)
 - Lore Online (read-only check, 09:59 UTC): no match reached production on 2026-11-25, no death with stage > 5, no refused report since the switch; the 0.15.0 1v1 matches of 2026-11-24 had no second /servers/ready, so restart policy "never" fixed it. The user's seven-stage run that day was likely couch or local; asking.
+
+## [2026-11-25] update | Lore Bomber: seven-stage run was couch co-op, not online (Lore Bomber session)
+- The user confirmed the 2026-11-25 run was couch co-op; the earlier "online" wording is corrected. No online seven-stage data yet.
