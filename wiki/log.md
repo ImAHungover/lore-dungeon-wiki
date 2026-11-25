@@ -419,3 +419,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Lore Online: first stage 7 data in production (Lore Online session)
 - An offline solo Normal game reached stage 7 (stagesCleared 6, two stage 7 deaths); protocol v1.3's range works end to end. Updated: [[stats-pages]].
+
+## [2026-11-25] update | Lore Bomber: first stage 7 game, own orbs still the main death (Lore Bomber session)
+- Lore Online's data on the play-test: stage 7 reached, 4 of 5 deaths own orbs (stages 4, 4, 5, 7), 1 ghost. Proposed fewer late power-ups; not decided.

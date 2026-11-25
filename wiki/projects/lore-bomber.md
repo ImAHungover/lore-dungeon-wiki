@@ -257,6 +257,10 @@ checked locally, not play-tested:
 - Next, designed but not built: a stage select for reached stages (a stepper with a 7-step strip
   on New Game); a later start is practice, kept off the score list.
 - Rules change: needs a release and Lore Online's switch before it can go online.
+- First play-test of it (2026-11-25, solo Normal, offline upload): reached stage 7, score 17465,
+  12 min; found both hearts, "felt better", a bit easier than expected, many power-ups by the end.
+  5 deaths: own orb on stages 4, 4, 5 and 7, a ghost on stage 7. If every power-up is taken, orbs and
+  fire hit the cap of 8 by stage 6; proposed: fewer power-ups from stage 3 (5 orbs, fire 5 at stage 7).
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
