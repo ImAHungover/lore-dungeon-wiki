@@ -403,3 +403,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Lore Bomber: darker music play-tested on headphones and speakers, sounds great (Lore Bomber session)
 - The user reports the 0.14.1 music sounds great on both; no change asked for.
+
+## [2026-11-25] update | Lore Online: live check of Bomber 0.15.0, stats pages approved (Lore Online session)
+- From production logs and D1: three 0.15.0 1v1 matches completed, six offline solo games stored, no errors, no second `/servers/ready` (restart `never` confirmed). The owner saw and approved the signed-in stats pages. Not in production yet: online co-op on 0.15.0 (the owner reports playing it), a stage 6+ death.
+- Updated: [[stats-pages]], [[lore-online]].

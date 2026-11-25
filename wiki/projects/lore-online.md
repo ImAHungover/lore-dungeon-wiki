@@ -68,6 +68,10 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   production switched to Bomber 0.14.0, 0.14.1 and **0.15.0** (`bomber-0.15.0-1a314e2`, clients 0.15.0+); **contract
   v1.3** (stages up to 20) deployed; [[stats-pages]] UX redesign UX1–UX3 deployed; privacy policy 2026-11-24
   ([[lore-online-repo-docs-2026-11-24]]).
+- **Live check 2026-11-24/25:** on 0.15.0, three 1v1 matches and six offline games stored cleanly, and the second
+  `/servers/ready` is gone (restart `never` confirmed). The owner saw and approved the new [[stats-pages]] on 2026-11-25.
+  Not seen yet in production: online co-op on 0.15.0, a stage 6+ death. Repo docs (README, architecture, plans)
+  brought up to date the same day.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |

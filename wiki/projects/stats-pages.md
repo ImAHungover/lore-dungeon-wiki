@@ -112,7 +112,12 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
 - **UX1–UX3 built, reviewed and deployed 2026-11-24** (Worker `3d87ac03`): admin charts by meaning, KPI tiles with
   sparklines and 70%/90% levels, outcome bars; the player page with hero tiles, rank first, weekly activity, per-mode
   cards, score trend, stage grid and heat map v2 ([[lore-online-repo-docs-2026-11-24]]).
-- **Waiting for the owner:** look at the signed-in `/stats` and `/admin/stats` pages live (only the sign-in page was seen).
+- **Seen by the owner 2026-11-25:** the signed-in `/stats` and `/admin/stats` live, approved ("looks amazing").
+- **Live check (2026-11-24, Bomber 0.15.0; production logs and D1, Lore Online session):** three online 1v1 matches
+  `completed` (server ready in 3–10 s; results, rounds won and deaths stored for both players; no one flagged
+  `disconnected`), six offline solo games stored, no errors. **No second `/v1/servers/ready`** after any result: Edgegap's
+  restart `always` was the cause and `never` fixed it. Not seen yet in production: online co-op on 0.15.0 (the owner
+  reports playing it; the last stored co-op matches are 2026-11-23 on 0.13.0), offline couch co-op, and a stage 6+ death.
 - Privacy policy 2026-11-24 now names "stages cleared"; contract v1.3 allows stages up to 20 (Bomber 0.15.0's seven stages).
 - Bomber 0.14.0 (2026-11-24) fixed the `disconnected` flag and redesigned its in-game Scores and stats pages ([[lore-bomber]]).
 
