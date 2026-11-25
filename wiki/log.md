@@ -416,3 +416,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Lore Bomber: life power-up on stages 3 and 5, stage select designed (Lore Bomber session)
 - Local, uncommitted build: lives 3/5 plus a heart power-up on stages 3 and 5 (once a game), calmer early stages, runners at 60. Stage select for reached stages designed, not built.
+
+## [2026-11-25] update | Lore Online: first stage 7 data in production (Lore Online session)
+- An offline solo Normal game reached stage 7 (stagesCleared 6, two stage 7 deaths); protocol v1.3's range works end to end. Updated: [[stats-pages]].
