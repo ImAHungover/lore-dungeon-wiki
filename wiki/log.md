@@ -413,3 +413,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Lore Bomber: seven-stage run was couch co-op, not online (Lore Bomber session)
 - The user confirmed the 2026-11-25 run was couch co-op; the earlier "online" wording is corrected. No online seven-stage data yet.
+
+## [2026-11-25] update | Lore Bomber: life power-up on stages 3 and 5, stage select designed (Lore Bomber session)
+- Local, uncommitted build: lives 3/5 plus a heart power-up on stages 3 and 5 (once a game), calmer early stages, runners at 60. Stage select for reached stages designed, not built.

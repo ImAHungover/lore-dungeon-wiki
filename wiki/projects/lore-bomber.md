@@ -245,6 +245,19 @@ and result); "Play online" with the Lore Online panel. A whole match was played 
 online screens → room and invite code → Bomber server started by Lore Online's local launcher →
 result accepted ([[lore-bomber-repo-docs]]).
 
+## Balance after 0.15.0 (local only, not committed, 2026-11-25)
+Why solo Normal felt hard at stages 3-4 (Lore Online's death data, 12 games): own orbs 43% of deaths,
+runners next, and every loss used all 3 lives, so stage 3 was reached on a last life. Built and
+checked locally, not play-tested:
+- Calmer early stages (one new thing per stage), 18-20 blocks on Normal, 4 power-ups a stage.
+- Runners at speed 60 (was 72; the player starts at 90).
+- Lives 3 alone, 5 in co-op on both difficulties, plus a **Life power-up (rose heart)** hidden on
+  stages 3 and 5: found once a game, a retried stage keeps that block empty. The user picked this
+  over a flat 5 lives and over a life per stage cleared (2026-11-25).
+- Next, designed but not built: a stage select for reached stages (a stepper with a 7-step strip
+  on New Game); a later start is practice, kept off the score list.
+- Rules change: needs a release and Lore Online's switch before it can go online.
+
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
   abandoned rule before reporting (a Lore Online rule; matters once servers cost money).
