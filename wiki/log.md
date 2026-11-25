@@ -397,3 +397,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Stats pages tracker refreshed (Morning status session)
 - Tracker: the "disconnected" fix and the Edgegap second-ready row marked done (0.14.0; restart policy `never`); new rows for the UX redesign (done), the owner's look at the signed-in pages (to do), contract v1.3 (done) and Bomber's in-game stats redesign (done). The owner's live test row stays in progress.
+
+## [2026-11-25] update | Lore Bomber: seven stages played online on 0.15.0, worked well (Lore Bomber session)
+- The user played the seven stages online and reports they worked well; no change asked for. Difficulty, and stage 6 or 7 data on Lore Online's side, not reported.

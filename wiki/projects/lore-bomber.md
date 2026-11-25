@@ -119,7 +119,8 @@ the new Hard is not play-tested yet.
   to 20): version commit `1a314e2`, tag `v0.15.0`; GitHub, Homebrew, Scoop and itch.io verified. Image
   `bomber-0.15.0-1a314e2` (digest `sha256:046f83771bd18f35f3efcc4ad5787d6adbf0c3530e837f585568dd47da8222a3`)
   smoke-tested, pushed and handed to Lore Online, which switched production the same day (Worker `334c5b0b`,
-  restart policy "never", 0.14.1 clients refused). Not play-tested; no real stage 6 or 7 data yet.
+  restart policy "never", 0.14.1 clients refused). Played online 2026-11-25 (the user): "worked well", no
+  change asked for; difficulty not reported. Whether stage 6 or 7 data reached Lore Online is not checked here.
 
 ## Release 0.14.1 (2026-11-24)
 - The darker music (built in its own session, reviewed Opus high) brought onto main as `61a8f58` and released
@@ -208,7 +209,8 @@ the new Hard is not play-tested yet.
   once, while blocks barely changed (23 to 25). Now one more skeleton a stage, hunters 0, 0, 1, 2, 3, 5, 7 on
   Normal, Hard +2 skeletons and 20 s less a stage. Still steepest: the first ghost on stage 5 (standing still,
   caught within 20 s in 68% of stage 4 arenas, 95% of stage 5). Released in 0.15.0 (2026-11-24) after Lore
-  Online's contract v1.3; `tools/release.sh` refuses while the contract allows fewer stages. Not play-tested.
+  Online's contract v1.3; `tools/release.sh` refuses while the contract allows fewer stages. Played online
+  2026-11-25, worked well (the user); Normal and Hard alone not yet judged.
 
 ### Known issues
 - OpenGL fallback: the Ghost is solid instead of see-through; co-op stage 5 runs just under 60 fps;
