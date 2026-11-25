@@ -407,3 +407,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-25] update | Lore Online: live check of Bomber 0.15.0, stats pages approved (Lore Online session)
 - From production logs and D1: three 0.15.0 1v1 matches completed, six offline solo games stored, no errors, no second `/servers/ready` (restart `never` confirmed). The owner saw and approved the signed-in stats pages. Not in production yet: online co-op on 0.15.0 (the owner reports playing it), a stage 6+ death.
 - Updated: [[stats-pages]], [[lore-online]].
+
+## [2026-11-25] update | Lore Bomber: Lore Online saw no stage 6-7 data; second ready call gone (Lore Bomber session)
+- Lore Online (read-only check, 09:59 UTC): no match reached production on 2026-11-25, no death with stage > 5, no refused report since the switch; the 0.15.0 1v1 matches of 2026-11-24 had no second /servers/ready, so restart policy "never" fixed it. The user's seven-stage run that day was likely couch or local; asking.

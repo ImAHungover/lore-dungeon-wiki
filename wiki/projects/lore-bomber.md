@@ -119,8 +119,10 @@ the new Hard is not play-tested yet.
   to 20): version commit `1a314e2`, tag `v0.15.0`; GitHub, Homebrew, Scoop and itch.io verified. Image
   `bomber-0.15.0-1a314e2` (digest `sha256:046f83771bd18f35f3efcc4ad5787d6adbf0c3530e837f585568dd47da8222a3`)
   smoke-tested, pushed and handed to Lore Online, which switched production the same day (Worker `334c5b0b`,
-  restart policy "never", 0.14.1 clients refused). Played online 2026-11-25 (the user): "worked well", no
-  change asked for; difficulty not reported. Whether stage 6 or 7 data reached Lore Online is not checked here.
+  restart policy "never", 0.14.1 clients refused). The user reported 2026-11-25 playing the seven stages
+  "online", worked well; but Lore Online saw no match and no stage 6+ data that day (its check at 09:59 UTC:
+  only three 1v1 matches on 0.15.0, 2026-11-24, no refused reports). So the run was most likely couch or local,
+  not production; asked the user. Real stage 6 or 7 data still not seen.
 
 ## Release 0.14.1 (2026-11-24)
 - The darker music (built in its own session, reviewed Opus high) brought onto main as `61a8f58` and released
@@ -224,7 +226,8 @@ the new Hard is not play-tested yet.
 - One online match at a time (Edgegap free plan).
 - A second `/servers/ready` (409) about 3 s after each result: Edgegap restarts the server after its
   planned exit (restart policy "always"). The user chose "never"; 0.14.1's version has it, so the next
-  live match should show no second ready call (not yet seen).
+  live match should show no second ready call. Confirmed by Lore Online 2026-11-25: the three 0.15.0 1v1
+  matches (2026-11-24) had none. Fixed.
 - The online result marks every player `disconnected: true` after a normal end: the clients leave
   on their last tick and the report is built 2 s later (seen 2026-11-23 by Lore Online on 0.13.0;
   present since the Lore Online door). No result recorded wrong: the room service uses it only to
