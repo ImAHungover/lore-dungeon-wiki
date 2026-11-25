@@ -260,7 +260,9 @@ checked locally, not play-tested:
 - First play-test of it (2026-11-25, solo Normal, offline upload): reached stage 7, score 17465,
   12 min; found both hearts, "felt better", a bit easier than expected, many power-ups by the end.
   5 deaths: own orb on stages 4, 4, 5 and 7, a ghost on stage 7. If every power-up is taken, orbs and
-  fire hit the cap of 8 by stage 6; proposed: fewer power-ups from stage 3 (5 orbs, fire 5 at stage 7).
+  fire hit the cap of 8 by stage 6. The user chose fewer power-ups (built locally, same day):
+  3, 3, 2 + heart, 2, 1 + heart, 1, 2 a stage, so taking all of them reaches stage 7 with 5 orbs
+  and fire 5. Hard shares them. Not play-tested yet.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
