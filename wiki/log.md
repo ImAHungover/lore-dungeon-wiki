@@ -394,3 +394,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - The Lore Online session had not logged its 2026-11-24 work: add-on 0.5.0/0.6.0, Edgegap restart `never`, stats UX redesign UX1–UX3 deployed (Worker `3d87ac03`; signed-in pages not yet seen by the owner), privacy policy 2026-11-24 ("stages cleared"), contract v1.3 (stages up to 20), switches to Bomber 0.14.0/0.14.1/0.15.0.
 - Created: [[lore-online-repo-docs-2026-11-24]]. Updated: [[stats-pages]], [[lore-online]], [[index]].
 - Lore Bomber's own entries already cover 0.14.0–0.15.0; Lore Chess unchanged (1.11.0, no commits). No new raw notes.
+
+## [2026-11-25] update | Stats pages tracker refreshed (Morning status session)
+- Tracker: the "disconnected" fix and the Edgegap second-ready row marked done (0.14.0; restart policy `never`); new rows for the UX redesign (done), the owner's look at the signed-in pages (to do), contract v1.3 (done) and Bomber's in-game stats redesign (done). The owner's live test row stays in progress.
