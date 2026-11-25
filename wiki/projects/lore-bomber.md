@@ -128,7 +128,7 @@ the new Hard is not play-tested yet.
   GitHub, Homebrew, Scoop and itch.io verified. Image `bomber-0.14.1-4d579ce` (digest
   `sha256:f0d1bd69e3b9b483a11adb71b8f26bd00294c13d9c12b6f1d7cb055143c6bd19`) smoke-tested, pushed and handed to
   Lore Online, which switched production the same day (Worker `0ecf1c63`, restart policy "never", test start
-  ready in 9 s, 0.14.0 clients refused; 0.14.0's image deleted). Rules unchanged. The music is not play-tested much yet.
+  ready in 9 s, 0.14.0 clients refused; 0.14.0's image deleted). Rules unchanged. Music play-tested 2026-11-25 on headphones and speakers (the user): sounds great, no change asked for.
 
 ## Release 0.14.0 (2026-11-24)
 - Released at the user's word ("Release it"): version commit `b3ace23`, tag `v0.14.0`; GitHub, Homebrew,

@@ -400,3 +400,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Lore Bomber: seven stages played online on 0.15.0, worked well (Lore Bomber session)
 - The user played the seven stages online and reports they worked well; no change asked for. Difficulty, and stage 6 or 7 data on Lore Online's side, not reported.
+
+## [2026-11-25] update | Lore Bomber: darker music play-tested on headphones and speakers, sounds great (Lore Bomber session)
+- The user reports the 0.14.1 music sounds great on both; no change asked for.
