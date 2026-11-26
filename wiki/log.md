@@ -445,3 +445,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Lore Online: production switched to Bomber 0.16.0 (Lore Online session)
 - Edgegap `bomber-0.16.0-6d52ec0` (0.15.0 deleted, reference kept), minimum client 0.16.0, Worker e27db089; gate checked on both hosts; no real 0.16.0 match yet. Updated: [[lore-online]].
+
+## [2026-11-26] update | Lore Bomber: production switched to 0.16.0 (Lore Bomber session)
+- Lore Online's report: `bomber-0.16.0-6d52ec0` live, minimum client 0.16.0, Worker `e27db089`. No real match on it yet.

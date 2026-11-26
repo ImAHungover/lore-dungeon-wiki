@@ -122,7 +122,9 @@ the new Hard is not play-tested yet.
   and itch.io verified (itch.io Windows showed 0.16.0 once processing finished). Release review: ready, no
   blocker. Image `bomber-0.16.0-6d52ec0` (digest
   `sha256:6d97487931c0351a76afad30280e98ce3a176cb3e7d0d92e1782421cd6bcf10f`) smoke-tested, pushed and
-  handed to Lore Online; **online waits for its switch** (minimum client 0.16.0). Not tested: Hard,
+  handed to Lore Online, which switched production the same day (Worker `e27db089`, restart
+  policy "never", test start ready in 9 s, 0.15.0 clients refused, 0.15.0 image deleted). No real 0.16.0
+  online match seen yet. Not tested: Hard,
   co-op and online play with these rules, Windows.
 
 ## Release 0.15.0 (2026-11-24)
