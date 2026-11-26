@@ -73,6 +73,9 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   Not seen yet in production: online co-op on 0.15.0 (a stage 6+ death was seen 2026-11-25: an offline solo game
   reached stage 7, see [[stats-pages]]). Repo docs (README, architecture, plans)
   brought up to date the same day.
+- **Production on Bomber 0.16.0 (2026-11-26):** Edgegap `bomber-0.16.0-6d52ec0` (restart `never`, test start READY in
+  9 s), clients 0.16.0+ (0.15.0 gets "update the game"), Worker `e27db089`. 0.15.0's version deleted. Not tried: a real
+  0.16.0 online match.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |

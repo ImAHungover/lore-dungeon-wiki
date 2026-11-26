@@ -442,3 +442,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Lore Bomber: 0.16.0 released, waiting for Lore Online's switch (Lore Bomber session)
 - Calmer solo Normal, hearts, fewer power-ups. All store channels verified; image `bomber-0.16.0-6d52ec0` pushed and handed to Lore Online. Online is down for 0.16.0 players until the switch.
+
+## [2026-11-26] update | Lore Online: production switched to Bomber 0.16.0 (Lore Online session)
+- Edgegap `bomber-0.16.0-6d52ec0` (0.15.0 deleted, reference kept), minimum client 0.16.0, Worker e27db089; gate checked on both hosts; no real 0.16.0 match yet. Updated: [[lore-online]].
