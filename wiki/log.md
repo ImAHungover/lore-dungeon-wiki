@@ -453,3 +453,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - The owner reports online play with a Google account is done (2026-11-26, after the switch to Bomber 0.16.0). Mode, stages and production data not yet confirmed.
 - Asked both sessions with request notes (not committed): `lore-online/docs/request-2026-11-26-google-online-check.md` (production check: match, provider, fields, leaderboard, `/stats`, errors, which tracker rows close) and `lore-bomber/docs/request-2026-11-26-google-online-check.md` (what was played, first 0.16.0 online games, seven-stage online co-op).
 - Tracker: the live-test row notes Google done, Discord open; the online co-op row is in progress, awaiting confirmation.
+
+## [2026-11-26] update | Lore Bomber: add-on 0.7.0 copied in, HUD table pushed (Lore Bomber session)
+- `9bb5dbe` pushed: power-ups at the top right in a table; the online panel keeps the join line clear.
+- Lore Online's add-on 0.7.0 (its `5679d61`) copied into Bomber, not committed or released: keys and Esc on the online screens. Checks all pass; tried in Bomber on the name page only.

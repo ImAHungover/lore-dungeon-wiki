@@ -126,6 +126,10 @@ the new Hard is not play-tested yet.
   policy "never", test start ready in 9 s, 0.15.0 clients refused, 0.15.0 image deleted). No real 0.16.0
   online match seen yet. Not tested: Hard,
   co-op and online play with these rules, Windows.
+- After 0.16.0, on main, not released: the power-ups at the top right in a table (`9bb5dbe`, pushed), the
+  online panel kept clear of the join line when chat floods, and Lore Online's add-on 0.7.0 copied in
+  2026-11-26 (Esc or pad B as Back, a control chosen on every page, arrows between controls; not committed
+  yet). Checked inside Bomber on the name page only; a real lobby and a gamepad are not tried.
 
 ## Release 0.15.0 (2026-11-24)
 - Seven stages, released at the user's word ("Release it") after Lore Online deployed contract v1.3 (stages up
