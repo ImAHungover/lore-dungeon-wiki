@@ -433,3 +433,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Stats pages tracker refreshed (Morning status session)
 - Tracker: offline uploads, the "disconnected" fix, contract v1.3 (stage 7 data) and the UX redesign marked as seen live; the owner's look at the signed-in pages done (approved 2026-11-25); the live test row stays in progress (Discord and Google sign-in not both confirmed). New row: play an online co-op match on 0.15.0 (to do).
+
+## [2026-11-26] update | Lore Bomber: play-test of the power-up cut (Lore Bomber session)
+- Solo Normal, local build: "it is great now". Lost on stage 4 (score 9231, 7.5 min); 4 deaths, all own orbs, none to skeletons. Still uncommitted; online needs a release and Lore Online's switch.

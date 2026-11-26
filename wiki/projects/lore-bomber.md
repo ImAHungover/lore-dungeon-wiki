@@ -264,7 +264,11 @@ checked locally, not play-tested:
   5 deaths: own orb on stages 4, 4, 5 and 7, a ghost on stage 7. If every power-up is taken, orbs and
   fire hit the cap of 8 by stage 6. The user chose fewer power-ups (built locally, same day):
   3, 3, 2 + heart, 2, 1 + heart, 1, 2 a stage, so taking all of them reaches stage 7 with 5 orbs
-  and fire 5. Hard shares them. Not play-tested yet.
+  and fire 5. Hard shares them.
+- Play-test of the cut (2026-11-26, solo Normal, forest, offline upload): the user: "it is great
+  now". Score 9231, 3 stages cleared, lost on stage 4, 7 min 32 s. All 4 deaths were own orbs
+  (stages 3, 3, 4, 4), none to skeletons. Lore Online stores no game version, so both local-build
+  games sit in the offline solo Normal totals; only start times (from 2026-11-25 evening) tell them apart.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
