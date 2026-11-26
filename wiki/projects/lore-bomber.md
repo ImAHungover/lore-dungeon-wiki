@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-24
-version: 0.15.0
+version: 0.16.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.15.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.16.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -54,6 +54,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.14.0 | Player badge, online home with a Create button per mode, Play again, Scores and stats with charts and online rank pages, the disconnected flag fixed (add-on 0.6.0) |
 | 0.14.1 | Deeper, darker music (E minor with a Phrygian turn, slower, tolling bell, cavern reverb) |
 | 0.15.0 | Seven stages instead of five, one more skeleton each (needs Lore Online contract v1.3) |
+| 0.16.0 | Calmer solo Normal: kinds a stage later, runners at 60, a heart on stages 3 and 5, fewer power-ups |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -111,9 +112,18 @@ the new Hard is not play-tested yet.
   (independent reviewer, Opus at high effort), `bomber-release`, `bomber-docs`.
 - Released through the [[lore-dungeon-release-pipeline]]. The server image is pushed from here;
   Edgegap and the switch are Lore Online's ([[edgegap-operated-by-lore-online]]).
-- `tools/release.sh` requires every rules check (`expected_checks`: 563 at 0.15.0, 569 in the uncommitted 2026-11-25
-  build; change it with the tests): a
+- `tools/release.sh` requires every rules check (`expected_checks`: 563 at 0.15.0, 573 at 0.16.0;
+  change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
+
+## Release 0.16.0 (2026-11-26)
+- Calmer solo Normal, released at the user's word in this session ("Yes, release 0.16.0", after Lore Online
+  relayed their request). Version commit `6d52ec0`, tag `v0.16.0`; GitHub, Homebrew, Scoop, Mac notarization
+  and itch.io verified (itch.io Windows showed 0.16.0 once processing finished). Release review: ready, no
+  blocker. Image `bomber-0.16.0-6d52ec0` (digest
+  `sha256:6d97487931c0351a76afad30280e98ce3a176cb3e7d0d92e1782421cd6bcf10f`) smoke-tested, pushed and
+  handed to Lore Online; **online waits for its switch** (minimum client 0.16.0). Not tested: Hard,
+  co-op and online play with these rules, Windows.
 
 ## Release 0.15.0 (2026-11-24)
 - Seven stages, released at the user's word ("Release it") after Lore Online deployed contract v1.3 (stages up
@@ -247,7 +257,7 @@ and result); "Play online" with the Lore Online panel. A whole match was played 
 online screens → room and invite code → Bomber server started by Lore Online's local launcher →
 result accepted ([[lore-bomber-repo-docs]]).
 
-## Balance after 0.15.0 (local only, not committed, 2026-11-25)
+## Balance after 0.15.0 (built 2026-11-25, released in 0.16.0 on 2026-11-26)
 Why solo Normal felt hard at stages 3-4 (Lore Online's death data, 12 games): own orbs 43% of deaths,
 runners next, and every loss used all 3 lives, so stage 3 was reached on a last life. Built and
 checked locally, not play-tested:

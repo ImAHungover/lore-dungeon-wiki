@@ -439,3 +439,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Lore Bomber: balance docs and review (Lore Bomber session)
 - README and roadmap describe the calmer Normal, hearts and fewer power-ups; review found two co-op heart edge cases, both fixed with tests (573 checks). Uncommitted; a release and Lore Online's switch are needed before online play.
+
+## [2026-11-26] update | Lore Bomber: 0.16.0 released, waiting for Lore Online's switch (Lore Bomber session)
+- Calmer solo Normal, hearts, fewer power-ups. All store channels verified; image `bomber-0.16.0-6d52ec0` pushed and handed to Lore Online. Online is down for 0.16.0 players until the switch.
