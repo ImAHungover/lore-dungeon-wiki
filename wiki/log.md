@@ -425,3 +425,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-25] update | Lore Bomber: fewer late power-ups built locally (Lore Bomber session)
 - Power-ups thin out from 3 a stage to 1; full pickups give 5 orbs and fire 5 at stage 7 (was the caps of 8). Normal and Hard; uncommitted, not play-tested.
+
+## [2026-11-26] update | Morning check: stale lines fixed (Morning status session)
+- No new raw notes; Lore Chess unchanged (1.11.0). Lore Online's two doc commits and Lore Bomber's local work (life power-up, fewer late power-ups) were already logged by their sessions.
+- Fixed stale text: [[lore-online]] still listed "a stage 6+ death" as not seen; [[lore-bomber]] said no stage 6-7 data online and named 397 release checks (repo: 563, local build 569).
+- Flagged, not changed: Lore Bomber's committed docs (`a749d4b`) still say the seven stages were played "online"; the couch co-op correction sits uncommitted in its README and roadmap, alongside uncommitted gameplay code.

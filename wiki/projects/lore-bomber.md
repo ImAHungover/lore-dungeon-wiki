@@ -111,7 +111,8 @@ the new Hard is not play-tested yet.
   (independent reviewer, Opus at high effort), `bomber-release`, `bomber-docs`.
 - Released through the [[lore-dungeon-release-pipeline]]. The server image is pushed from here;
   Edgegap and the switch are Lore Online's ([[edgegap-operated-by-lore-online]]).
-- `tools/release.sh` requires all 397 rules checks (`expected_checks`, change it with the tests): a
+- `tools/release.sh` requires every rules check (`expected_checks`: 563 at 0.15.0, 569 in the uncommitted 2026-11-25
+  build; change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
 
 ## Release 0.15.0 (2026-11-24)
@@ -121,7 +122,8 @@ the new Hard is not play-tested yet.
   smoke-tested, pushed and handed to Lore Online, which switched production the same day (Worker `334c5b0b`,
   restart policy "never", 0.14.1 clients refused). The user played the seven stages in couch co-op
   2026-11-25: "worked well", no change asked for. Lore Online saw no stage 6+ data (its check at 09:59 UTC:
-  only three 1v1 matches on 0.15.0, 2026-11-24, no refused reports). Real stage 6 or 7 data still not seen online.
+  only three 1v1 matches on 0.15.0, 2026-11-24, no refused reports). First stage 7 data reached Lore Online later that day from an offline solo Normal game (two stage 7 deaths); no online
+  seven-stage match yet.
 
 ## Release 0.14.1 (2026-11-24)
 - The darker music (built in its own session, reviewed Opus high) brought onto main as `61a8f58` and released

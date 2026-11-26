@@ -70,7 +70,8 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   ([[lore-online-repo-docs-2026-11-24]]).
 - **Live check 2026-11-24/25:** on 0.15.0, three 1v1 matches and six offline games stored cleanly, and the second
   `/servers/ready` is gone (restart `never` confirmed). The owner saw and approved the new [[stats-pages]] on 2026-11-25.
-  Not seen yet in production: online co-op on 0.15.0, a stage 6+ death. Repo docs (README, architecture, plans)
+  Not seen yet in production: online co-op on 0.15.0 (a stage 6+ death was seen 2026-11-25: an offline solo game
+  reached stage 7, see [[stats-pages]]). Repo docs (README, architecture, plans)
   brought up to date the same day.
 
 ## Three Claude Code sessions
