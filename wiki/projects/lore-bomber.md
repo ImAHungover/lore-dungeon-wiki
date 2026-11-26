@@ -269,6 +269,11 @@ checked locally, not play-tested:
   now". Score 9231, 3 stages cleared, lost on stage 4, 7 min 32 s. All 4 deaths were own orbs
   (stages 3, 3, 4, 4), none to skeletons. Lore Online stores no game version, so both local-build
   games sit in the offline solo Normal totals; only start times (from 2026-11-25 evening) tell them apart.
+- Docs and independent review (Opus, high) done 2026-11-26. Fixed from it: in co-op a heart found
+  while a mage sat out with no lives now calls them back, and a heart taken while falling no longer
+  brings a mage back; the menu demo shows stage 7. 573 rules checks, all checks pass. Known flake:
+  "prediction under lag" failed once (a 180 step, server timing under test lag) and passed on reruns.
+  Still uncommitted.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute

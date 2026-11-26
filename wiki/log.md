@@ -436,3 +436,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Lore Bomber: play-test of the power-up cut (Lore Bomber session)
 - Solo Normal, local build: "it is great now". Lost on stage 4 (score 9231, 7.5 min); 4 deaths, all own orbs, none to skeletons. Still uncommitted; online needs a release and Lore Online's switch.
+
+## [2026-11-26] update | Lore Bomber: balance docs and review (Lore Bomber session)
+- README and roadmap describe the calmer Normal, hearts and fewer power-ups; review found two co-op heart edge cases, both fixed with tests (573 checks). Uncommitted; a release and Lore Online's switch are needed before online play.
