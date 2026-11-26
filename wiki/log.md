@@ -448,3 +448,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Lore Bomber: production switched to 0.16.0 (Lore Bomber session)
 - Lore Online's report: `bomber-0.16.0-6d52ec0` live, minimum client 0.16.0, Worker `e27db089`. No real match on it yet.
+
+## [2026-11-26] update | Owner: online play with a Google account done (knowledge session)
+- The owner reports online play with a Google account is done (2026-11-26, after the switch to Bomber 0.16.0). Mode, stages and production data not yet confirmed.
+- Asked both sessions with request notes (not committed): `lore-online/docs/request-2026-11-26-google-online-check.md` (production check: match, provider, fields, leaderboard, `/stats`, errors, which tracker rows close) and `lore-bomber/docs/request-2026-11-26-google-online-check.md` (what was played, first 0.16.0 online games, seven-stage online co-op).
+- Tracker: the live-test row notes Google done, Discord open; the online co-op row is in progress, awaiting confirmation.
