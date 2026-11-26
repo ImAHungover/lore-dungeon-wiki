@@ -457,3 +457,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-26] update | Lore Bomber: add-on 0.7.0 copied in, HUD table pushed (Lore Bomber session)
 - `9bb5dbe` pushed: power-ups at the top right in a table; the online panel keeps the join line clear.
 - Lore Online's add-on 0.7.0 (its `5679d61`) copied into Bomber, not committed or released: keys and Esc on the online screens. Checks all pass; tried in Bomber on the name page only.
+
+## [2026-11-26] update | Lore Bomber: 0.16.1 released, image waiting for Lore Online's switch (Lore Bomber session)
+- 0.16.1 (`1b0826c`): HUD power-up table, online keys (add-on 0.7.0), lobby keeps the join line clear; no rules change. All channels verified.
+- Release review blocker fixed before release: W and S could not be typed in the online text boxes. Add-on 0.7.1 to copy later.
+- Image `bomber-0.16.1-1b0826c` pushed and handed to Lore Online.

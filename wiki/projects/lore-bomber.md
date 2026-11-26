@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-24
-version: 0.16.0
+version: 0.16.1
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -55,6 +55,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.14.1 | Deeper, darker music (E minor with a Phrygian turn, slower, tolling bell, cavern reverb) |
 | 0.15.0 | Seven stages instead of five, one more skeleton each (needs Lore Online contract v1.3) |
 | 0.16.0 | Calmer solo Normal: kinds a stage later, runners at 60, a heart on stages 3 and 5, fewer power-ups |
+| 0.16.1 | Power-ups at the top in a table, keys and Esc on the online screens (add-on 0.7.0), a full lobby keeps the join line clear |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -116,6 +117,23 @@ the new Hard is not play-tested yet.
   change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
 
+## Release 0.16.1 (2026-11-26)
+- At the user's word ("release it please"). No rules or network change. In it: the power-ups at the top
+  right in a table, the online panel kept clear of the join line when chat floods, and Lore Online's add-on
+  0.7.0 (Esc or pad B as Back, a control chosen on every page, arrows between controls).
+- The release review (Opus, high) found a blocker: add-on 0.7.0 reads ui_up/ui_down as "leave the text
+  box", and Bomber puts W and S on them, so W and S could not be typed online (names, chat, codes). Fixed
+  in Bomber: W/A/S/D are off the menu moves while the online screens are open; new check
+  `tools/online_keys_test.gd`. Re-review: ready. Lore Online fixed it in the panel too (add-on 0.7.1,
+  pushed `cbc6d72`, with Esc and B in one frame as one Back): to copy in a later release.
+- Version commit `1b0826c`, tag `v0.16.1`; GitHub, Homebrew, Scoop, Mac notarization and itch.io all
+  verified. Image `bomber-0.16.1-1b0826c` (digest
+  `sha256:c779b031505091b478fe9db4aec47e572d5c935895aa1dd18c32d2be89854023`) smoke-tested, pushed and
+  handed to Lore Online; waiting for its switch. Not tested: the online keys in a real lobby, sign-in and
+  with a gamepad.
+- Open, minor and older than 0.16.1: pressing Back while a join retry asks for a new token can leave the
+  panel and a "Could not join" menu open together.
+
 ## Release 0.16.0 (2026-11-26)
 - Calmer solo Normal, released at the user's word in this session ("Yes, release 0.16.0", after Lore Online
   relayed their request). Version commit `6d52ec0`, tag `v0.16.0`; GitHub, Homebrew, Scoop, Mac notarization
@@ -126,10 +144,6 @@ the new Hard is not play-tested yet.
   policy "never", test start ready in 9 s, 0.15.0 clients refused, 0.15.0 image deleted). No real 0.16.0
   online match seen yet. Not tested: Hard,
   co-op and online play with these rules, Windows.
-- After 0.16.0, on main, not released: the power-ups at the top right in a table (`9bb5dbe`, pushed), the
-  online panel kept clear of the join line when chat floods, and Lore Online's add-on 0.7.0 copied in
-  2026-11-26 (Esc or pad B as Back, a control chosen on every page, arrows between controls; not committed
-  yet). Checked inside Bomber on the name page only; a real lobby and a gamepad are not tried.
 
 ## Release 0.15.0 (2026-11-24)
 - Seven stages, released at the user's word ("Release it") after Lore Online deployed contract v1.3 (stages up
