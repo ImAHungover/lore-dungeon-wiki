@@ -129,7 +129,9 @@ the new Hard is not play-tested yet.
 - Version commit `1b0826c`, tag `v0.16.1`; GitHub, Homebrew, Scoop, Mac notarization and itch.io all
   verified. Image `bomber-0.16.1-1b0826c` (digest
   `sha256:c779b031505091b478fe9db4aec47e572d5c935895aa1dd18c32d2be89854023`) smoke-tested, pushed and
-  handed to Lore Online; waiting for its switch. Not tested: the online keys in a real lobby, sign-in and
+  handed to Lore Online, which switched production the same day (Worker `9fb4bba3`, restart policy
+  "never", test start ready in 9 s, 0.16.0 clients refused and 0.16.1 passing on both hosts, 0.16.0 image
+  deleted). No real 0.16.1 online match seen yet. Not tested: the online keys in a real lobby, sign-in and
   with a gamepad.
 - Open, minor and older than 0.16.1: pressing Back while a join retry asks for a new token can leave the
   panel and a "Could not join" menu open together.

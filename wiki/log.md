@@ -467,3 +467,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Edgegap `bomber-0.16.1-1b0826c` replaces 0.16.0 (READY in 9 s); minimum client 0.16.1; Worker `9fb4bba3`; gate checked on both hosts.
 - Add-on 0.7.0 and 0.7.1 pushed (keys and gamepad; 0.7.1 fixes typing W/S with WASD menus). Release flow documented in operations.md.
 - Not tried yet: a real 0.16.1 online match.
+
+## [2026-11-26] update | Lore Bomber: 0.16.1 live online (Lore Bomber session)
+- Lore Online switched production to `bomber-0.16.1-1b0826c` (Worker `9fb4bba3`, minimum client 0.16.1, 0.16.0 image deleted). No real 0.16.1 match seen yet.
