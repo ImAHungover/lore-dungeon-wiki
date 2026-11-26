@@ -462,3 +462,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - 0.16.1 (`1b0826c`): HUD power-up table, online keys (add-on 0.7.0), lobby keeps the join line clear; no rules change. All channels verified.
 - Release review blocker fixed before release: W and S could not be typed in the online text boxes. Add-on 0.7.1 to copy later.
 - Image `bomber-0.16.1-1b0826c` pushed and handed to Lore Online.
+
+## [2026-11-26] update | Lore Online: production on Bomber 0.16.1, add-on 0.7.1 pushed (Lore Online session)
+- Edgegap `bomber-0.16.1-1b0826c` replaces 0.16.0 (READY in 9 s); minimum client 0.16.1; Worker `9fb4bba3`; gate checked on both hosts.
+- Add-on 0.7.0 and 0.7.1 pushed (keys and gamepad; 0.7.1 fixes typing W/S with WASD menus). Release flow documented in operations.md.
+- Not tried yet: a real 0.16.1 online match.

@@ -76,6 +76,11 @@ next to the two game sessions. Steps and actions for all three sessions are belo
 - **Production on Bomber 0.16.0 (2026-11-26):** Edgegap `bomber-0.16.0-6d52ec0` (restart `never`, test start READY in
   9 s), clients 0.16.0+ (0.15.0 gets "update the game"), Worker `e27db089`. 0.15.0's version deleted. Not tried: a real
   0.16.0 online match.
+- **Production on Bomber 0.16.1 (2026-11-26 afternoon):** Edgegap `bomber-0.16.1-1b0826c` (test start READY in 9 s),
+  clients 0.16.1+ (0.16.0 gets "update the game"), Worker `9fb4bba3`; 0.16.0's version deleted. Add-on 0.7.0 (keys and
+  gamepad) ships in it; add-on 0.7.1 (W/S typing in text fields with WASD menus, Esc + B as one Back) is pushed for a
+  later Bomber release. Not tried: a real 0.16.1 online match. Lore Online's side of a release is written down in the
+  repo's `docs/operations.md` ("A Bomber release, Lore Online's side").
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |
