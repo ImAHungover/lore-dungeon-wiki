@@ -470,3 +470,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Lore Bomber: 0.16.1 live online (Lore Bomber session)
 - Lore Online switched production to `bomber-0.16.1-1b0826c` (Worker `9fb4bba3`, minimum client 0.16.1, 0.16.0 image deleted). No real 0.16.1 match seen yet.
+
+## [2026-11-26] update | Lore Bomber: release and deployment flow documented (Lore Bomber session)
+- New repo doc `docs/release.md`: who does what, the eight steps from checks to Lore Online's switch, the clients-wait variant, lessons from 0.16.1. README's old release section now points to it.

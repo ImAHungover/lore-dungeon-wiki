@@ -113,6 +113,8 @@ the new Hard is not play-tested yet.
   (independent reviewer, Opus at high effort), `bomber-release`, `bomber-docs`.
 - Released through the [[lore-dungeon-release-pipeline]]. The server image is pushed from here;
   Edgegap and the switch are Lore Online's ([[edgegap-operated-by-lore-online]]).
+- The whole release and server switch, step by step, with who does what: the repo's `docs/release.md`
+  (written 2026-11-26, after 0.16.1).
 - `tools/release.sh` requires every rules check (`expected_checks`: 563 at 0.15.0, 573 at 0.16.0;
   change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
