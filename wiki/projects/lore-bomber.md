@@ -335,6 +335,11 @@ checked locally, not play-tested:
   about 7 orbs and fire 7, near the cap of 8. Solo unchanged; Normal and Hard.
 - 603 rules checks, all checks pass; reviewed (Opus, high), released in 0.17.0 (2026-11-27); not
   play-tested yet. Co-op scores rise and are not comparable with 0.16.x.
+- **Equal to solo (built 2026-11-27, not committed or released):** the user wanted balance and
+  equality ("needed to balance and make equality") and chose "each mage = solo": a co-op stage
+  now hides twice its own power-ups, hearts too (`COOP_ITEM_SHARE = 2`), so each mage gets 5 orbs,
+  fire 5, 3 speed-ups, a kick and 2 hearts over the game, as alone; 32 a game against 43 in
+  0.17.0. Checks pass (603); not play-tested. Needs a minor release, image and Lore Online's switch.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute

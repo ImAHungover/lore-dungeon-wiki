@@ -522,3 +522,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Stats pages tracker refreshed, afternoon (Morning status session)
 - Tracker: seven-stage online co-op row marked done (Lore Online closed it on 0.16.0/0.16.1; a full seven-stage run not confirmed); sign-in row notes the Google co-op match on `/stats`. New rows: online co-op on 0.17.0 (to do), friends test with a friend's match and an online 1v1 (in progress), Bomber's "please update the game" message release (in progress), Lore Bomber's answer to the 2026-11-26 request (to do).
+
+## [2026-11-27] update | Lore Bomber: co-op power-ups made equal to solo, built not released (Lore Bomber session)
+- Co-op hides twice each stage's own power-ups, hearts included, so each mage finds what one finds alone (32 a game, was 43 in 0.17.0). Checks pass; uncommitted, unreleased, not play-tested. See [[lore-bomber]] "Co-op power-ups".
