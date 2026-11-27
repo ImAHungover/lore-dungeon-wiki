@@ -499,3 +499,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Account `Lore1#1664`: created 2026-11-21, Google linked 2026-11-23 (an earlier upgrade, not new that day); a match doesn't record which provider signed in. Discord: linked to the same account 2026-11-26 13:13 UTC; a separate new Discord account was created 2026-11-26 21:07 UTC (no games yet).
 - No trouble: one match only on 0.16.0, ready once (10 s after deploy), no disconnects, no server left running. Worker logs from then are not kept, so refused requests can't be checked.
 - Tracker: "Sign in with Discord and Google" can close (both seen live); "online co-op on 0.15.0" can close as done on 0.16.0/0.16.1 (four more co-op matches on 0.16.1 2026-11-26 evening). Still not seen: online 1v1 on 0.16.x, and a friend (not the owner's two devices) playing online.
+
+## [2026-11-27] update | Lore Online: first friend account (Lore Online session)
+- The owner confirmed: the Discord account created 2026-11-26 21:07 UTC is a friend's, the first sign-in by someone other than the owner (S9 friends test under way). No games from it yet.
