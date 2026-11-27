@@ -339,7 +339,9 @@ checked locally, not play-tested:
   equality ("needed to balance and make equality") and chose "each mage = solo": a co-op stage
   now hides twice its own power-ups, hearts too (`COOP_ITEM_SHARE = 2`), so each mage gets 5 orbs,
   fire 5, 3 speed-ups, a kick and 2 hearts over the game, as alone; 32 a game against 43 in
-  0.17.0. Checks pass (603); not play-tested. Needs a minor release, image and Lore Online's switch.
+  0.17.0. The 4 hearts go to the shared lives (up to 9, was 7). A retried stage now empties only the
+  blocks of hearts taken (co-op stages hide two). Checks pass (605); reviewed (Opus, high), ready;
+  not play-tested. Needs a minor release, image and Lore Online's switch.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute

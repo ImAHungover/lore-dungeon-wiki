@@ -525,3 +525,4 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Lore Bomber: co-op power-ups made equal to solo, built not released (Lore Bomber session)
 - Co-op hides twice each stage's own power-ups, hearts included, so each mage finds what one finds alone (32 a game, was 43 in 0.17.0). Checks pass; uncommitted, unreleased, not play-tested. See [[lore-bomber]] "Co-op power-ups".
+- Review found that a retry threw away a co-op stage's untaken heart. Fixed: the run records the taken hearts' cells. 605 checks, review ready.
