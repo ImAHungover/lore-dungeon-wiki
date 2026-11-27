@@ -493,3 +493,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Lore Bomber: more power-ups in co-op, built, not released (Lore Bomber session)
 - Co-op stages hide the 0.15.0 power-up counts again (solo unchanged), after the user found online co-op hard on 0.16.1. Recorded in [[lore-bomber]].
+
+## [2026-11-27] answer | Lore Online: the owner's Google online check (request 2026-11-26) (Lore Online session)
+- Match `m_01M8BQE6BH0M47J6TD3ZH0S2QV`: online co-op, 2026-11-26 10:46–10:51 UTC, `completed`, bomber-server/0.16.0, stone-dungeon, normal, 231 s, loss 4075, 2 stages cleared; per-player deaths (6 and 1) stored. Leaderboard row (2026-W48) and the account's `/stats` row (map, duration, 6 deaths with causes) stored.
+- Account `Lore1#1664`: created 2026-11-21, Google linked 2026-11-23 (an earlier upgrade, not new that day); a match doesn't record which provider signed in. Discord: linked to the same account 2026-11-26 13:13 UTC; a separate new Discord account was created 2026-11-26 21:07 UTC (no games yet).
+- No trouble: one match only on 0.16.0, ready once (10 s after deploy), no disconnects, no server left running. Worker logs from then are not kept, so refused requests can't be checked.
+- Tracker: "Sign in with Discord and Google" can close (both seen live); "online co-op on 0.15.0" can close as done on 0.16.0/0.16.1 (four more co-op matches on 0.16.1 2026-11-26 evening). Still not seen: online 1v1 on 0.16.x, and a friend (not the owner's two devices) playing online.
