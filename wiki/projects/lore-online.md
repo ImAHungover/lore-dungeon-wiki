@@ -82,6 +82,9 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   later Bomber release. Seen live 2026-11-26 21:02–21:26 UTC: four online co-op
   matches on 0.16.1 completed and stored (the owner's account with Discord and Google linked, plus a guest). Lore Online's side of a release is written down in the
   repo's `docs/operations.md` ("A Bomber release, Lore Online's side").
+- **Production on Bomber 0.17.0 (2026-11-27):** Edgegap `bomber-0.17.0-f9b1769` (test start READY in 9 s), clients
+  0.17.0+ (0.16.1 gets "update the game"), Worker `2248889c`; 0.16.1's version deleted. Co-op hides more power-ups
+  again (rules 0.17.0). Not tried: a real 0.17.0 online match.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |
