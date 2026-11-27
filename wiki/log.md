@@ -514,3 +514,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Lore Bomber: "unreachable" after the 0.17.0 switch was an old 0.16.1 copy (Lore Bomber session)
 - Update message built for the badge and Scores page, not released. Recorded in [[lore-bomber]].
+
+## [2026-11-27] update | Afternoon check (Morning status session)
+- Since this morning's run the sessions logged: Lore Bomber 0.17.0 (more co-op power-ups) released and live, the "unreachable" update message built (`5bfe8e7`, not released); Lore Online's switch to 0.17.0, its answer to the Google online check and the first friend account. Lore Chess unchanged (1.11.0). No new raw notes.
+- Carried Lore Online's Google-check answer and the friend account (only in the log) into [[lore-online]] (frontmatter date fixed, was 2026-11-25) and [[stats-pages]]; noted the friend sign-in on Lore Bomber's friends-test checklist line in [[lore-bomber]].
+- Still open: Lore Bomber has not answered its 2026-11-26 request (request notes uncommitted in both repos); no real 0.17.0 online match, no online 1v1 on 0.16.x+, 0.17.0 co-op not play-tested.

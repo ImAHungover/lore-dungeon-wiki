@@ -121,6 +121,10 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
 - **First online co-op on Bomber 0.16.1 (2026-11-26, 21:02–21:26 UTC, Lore Online session):** four matches `completed`, scores
   and leaderboard rows stored, no disconnects. The owner's account has Discord (linked 2026-11-26) and Google; which provider
   signed in per match is not recorded ([[lore-online]]).
+- **Google online check answered (2026-11-27, Lore Online session):** the owner's Google-account co-op match on 0.16.0
+  (2026-11-26) is on the leaderboard and on `/stats` (map, duration, 6 deaths with causes). A friend's Discord account
+  signed in (no games yet). Production is on Bomber 0.17.0 since 2026-11-27 (more co-op power-ups, scores not comparable
+  with 0.16.x); no 0.17.0 online match, online 1v1 on 0.16.x+ or friend's match seen yet ([[lore-bomber]]).
 - Privacy policy 2026-11-24 now names "stages cleared"; contract v1.3 allows stages up to 20 (Bomber 0.15.0's seven stages).
 - Bomber 0.14.0 (2026-11-24) fixed the `disconnected` flag and redesigned its in-game Scores and stats pages ([[lore-bomber]]).
 

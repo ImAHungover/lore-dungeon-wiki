@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-11-25
+updated: 2026-11-27
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-online-repo-docs-2026-11-24]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -85,6 +85,10 @@ next to the two game sessions. Steps and actions for all three sessions are belo
 - **Production on Bomber 0.17.0 (2026-11-27):** Edgegap `bomber-0.17.0-f9b1769` (test start READY in 9 s), clients
   0.17.0+ (0.16.1 gets "update the game"), Worker `2248889c`; 0.16.1's version deleted. Co-op hides more power-ups
   again (rules 0.17.0). Not tried: a real 0.17.0 online match.
+- **The owner's Google online check (answered 2026-11-27):** online co-op match on 0.16.0 (2026-11-26 10:46 UTC,
+  `completed`, 2 stages cleared), leaderboard and `/stats` rows stored; account `Lore1#1664` has Google (linked
+  2026-11-23) and Discord (2026-11-26). **First friend account:** a friend's Discord account signed in 2026-11-26
+  21:07 UTC (S9 friends test under way), no games yet. Still not seen: online 1v1 on 0.16.x/0.17.0, a friend playing.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |

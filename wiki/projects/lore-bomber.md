@@ -246,7 +246,7 @@ the new Hard is not play-tested yet.
 - [x] A match on a Windows PC: done 2026-11-23 (the user), test build of `9b10f9d`, which has 0.11.0's maps and effects plus the fewer blocks; no problems reported.
 - [ ] Linux, a weaker graphics card and a gamepad where possible.
 - [ ] Put the six new pictures, the cover and the new text from `docs/store/` on the itch.io page.
-- [ ] A friends test of a real Discord and Google sign-in.
+- [ ] A friends test of a real Discord and Google sign-in. Under way: a friend's Discord account signed in 2026-11-26 (Lore Online, [[lore-online]]), no games yet.
 - [x] Play-test online 1v1: done 2026-11-21 (the user), so on 0.9.0; no change to the skeleton count asked for.
 
 - [x] 0.14.0 plan (the user, 2026-11-24): a user badge top right on title and online screens (name or
