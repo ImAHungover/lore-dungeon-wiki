@@ -526,3 +526,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-27] update | Lore Bomber: co-op power-ups made equal to solo, built not released (Lore Bomber session)
 - Co-op hides twice each stage's own power-ups, hearts included, so each mage finds what one finds alone (32 a game, was 43 in 0.17.0). Checks pass; uncommitted, unreleased, not play-tested. See [[lore-bomber]] "Co-op power-ups".
 - Review found that a retry threw away a co-op stage's untaken heart. Fixed: the run records the taken hearts' cells. 605 checks, review ready.
+
+## [2026-11-27] update | Lore Bomber: 0.18.0 released, image waiting for Lore Online's switch (Lore Bomber session)
+- 0.18.0 (`9912935`): co-op power-ups equal to solo, co-op hearts kept on a retry, "please update" for refused old versions. Release review (Opus, high): ready. GitHub, Homebrew, Scoop, itch.io all verified.
+- Image `bomber-0.18.0-9912935` (digest `sha256:b30e6494…dd0ff`) pushed and handed to Lore Online; production still on 0.17.0 until its switch, so 0.18.0 clients cannot play online yet. Not play-tested.

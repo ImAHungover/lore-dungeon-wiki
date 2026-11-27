@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-27
-version: 0.17.0
+version: 0.18.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -57,6 +57,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.16.0 | Calmer solo Normal: kinds a stage later, runners at 60, a heart on stages 3 and 5, fewer power-ups |
 | 0.16.1 | Power-ups at the top in a table, keys and Esc on the online screens (add-on 0.7.0), a full lobby keeps the join line clear |
 | 0.17.0 | More power-ups in co-op: the 0.15.0 counts again, solo unchanged |
+| 0.18.0 | Co-op power-ups equal to solo for each mage, hearts kept on a retry, "please update" for old versions |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -335,7 +336,7 @@ checked locally, not play-tested:
   about 7 orbs and fire 7, near the cap of 8. Solo unchanged; Normal and Hard.
 - 603 rules checks, all checks pass; reviewed (Opus, high), released in 0.17.0 (2026-11-27); not
   play-tested yet. Co-op scores rise and are not comparable with 0.16.x.
-- **Equal to solo (built 2026-11-27, not committed or released):** the user wanted balance and
+- **Equal to solo (released in 0.18.0, 2026-11-27, `9912935`; image `bomber-0.18.0-9912935` handed to Lore Online, waiting for its switch):** the user wanted balance and
   equality ("needed to balance and make equality") and chose "each mage = solo": a co-op stage
   now hides twice its own power-ups, hearts too (`COOP_ITEM_SHARE = 2`), so each mage gets 5 orbs,
   fire 5, 3 speed-ups, a kick and 2 hearts over the game, as alone; 32 a game against 43 in
