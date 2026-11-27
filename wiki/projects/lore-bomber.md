@@ -310,6 +310,15 @@ checked locally, not play-tested:
   "prediction under lag" failed once (a 180 step, server timing under test lag) and passed on reruns.
   Still uncommitted.
 
+## Co-op power-ups (built 2026-11-27, not released)
+- Online co-op on 0.16.1 felt harder, with few power-ups found (the user, 2026-11-27): the team
+  shared the solo counts (16 a game), so each mage had about 3 orbs and fire 3 by stage 7.
+- The user chose "restore" over doubling: a co-op stage hides the 0.15.0 counts (2 orbs, 2 fire,
+  a speed-up, kick from stage 2) plus the same hearts, 43 a game; each mage reaches stage 7 with
+  about 7 orbs and fire 7, near the cap of 8. Solo unchanged; Normal and Hard.
+- 603 rules checks, all checks pass; not reviewed, committed or play-tested yet. Rules change:
+  needs a release and Lore Online's switch. Co-op scores rise and are not comparable with 0.16.x.
+
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
   abandoned rule before reporting (a Lore Online rule; matters once servers cost money).

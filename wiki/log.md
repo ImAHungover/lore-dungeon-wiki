@@ -490,3 +490,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-27] update | Rerun after Lore Online's 0.16.1 report (Morning status session)
 - Carried Lore Online's first 0.16.1 online co-op (four matches, 2026-11-26 evening) into [[lore-bomber]] (replaced "No real 0.16.1 online match seen yet") and [[stats-pages]].
 - Tracker: Discord and Google sign-in row and the 0.16.1 online match row marked done; the seven-stage online co-op row stays in progress (stages reached not reported). Lore Bomber has not answered its 2026-11-26 request yet.
+
+## [2026-11-27] update | Lore Bomber: more power-ups in co-op, built, not released (Lore Bomber session)
+- Co-op stages hide the 0.15.0 power-up counts again (solo unchanged), after the user found online co-op hard on 0.16.1. Recorded in [[lore-bomber]].
