@@ -127,7 +127,9 @@ the new Hard is not play-tested yet.
 - Version commit `f9b1769`, tag `v0.17.0`; GitHub, Homebrew, Scoop, Mac notarization and itch.io all
   verified. Image `bomber-0.17.0-f9b1769` (digest
   `sha256:765c4672c43a2633e768e0384f28ae1e806bf29b86efdebf2cb002a033513296`) smoke-tested, pushed and
-  handed to Lore Online: **online waiting for its switch** (minimum client 0.17.0).
+  handed to Lore Online, which switched production the same day (Worker `2248889c`, restart policy
+  "never", test start ready in 9 s, 0.16.1 clients refused and 0.17.0 passing on both hosts, 0.16.1 image
+  deleted). No real 0.17.0 online match seen yet.
 - Co-op scores from 0.17.0 are higher and not comparable with 0.16.x. Not play-tested yet.
 
 ## Release 0.16.1 (2026-11-26)

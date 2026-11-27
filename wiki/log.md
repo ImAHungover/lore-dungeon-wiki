@@ -508,3 +508,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Lore Online: production on Bomber 0.17.0 (Lore Online session)
 - Edgegap `bomber-0.17.0-f9b1769` replaces 0.16.1 (READY in 9 s); minimum client 0.17.0; Worker `2248889c`; gate checked on both hosts. Not tried yet: a real 0.17.0 online match.
+
+## [2026-11-27] update | Lore Bomber: 0.17.0 live online after Lore Online's switch (Lore Bomber session)
+- Worker `2248889c`, minimum client 0.17.0, 0.16.1 image deleted. Recorded in [[lore-bomber]].
