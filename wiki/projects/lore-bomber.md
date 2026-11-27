@@ -60,7 +60,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
 - **Hero:** a mage (KayKit Mage). **Bombs:** rune orbs — 3 s fuse, cross blast, chain reactions, self-damage.
-- **Power-ups:** orb up, fire up, speed up, and **kick** from stage 2; carried to the next stage.
+- **Power-ups:** orb up, fire up, speed up, and **kick** from stage 2; carried to the next stage. Co-op hides more (see "Co-op power-ups", built 2026-11-27).
 - **Stages:** five; blast every skeleton, find the gate under a block. Blasting the gate releases
   three more enemies; when time runs out, hunters arrive. 3 lives; score; high scores and lifetime stats.
 - **Difficulty:** Normal and Hard (Easy dropped in 0.8.0). Normal is the stage list as built; Hard brings each enemy kind a stage earlier with about two more per stage (5, 6, 7, 9, 11), 20 s less, tougher gate penalties, 6 hunters at time up, three quarters of the blocks; full score against Normal's three quarters.
