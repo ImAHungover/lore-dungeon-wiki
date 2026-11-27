@@ -6,7 +6,7 @@ tags: [games, real-time, released]
 status: stable
 lang: en
 created: 2026-11-04
-updated: 2026-11-24
+updated: 2026-11-27
 version: 0.16.1
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.16.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.16.1**
 ([[lore-bomber-repo-docs]]).
 
 ## Status

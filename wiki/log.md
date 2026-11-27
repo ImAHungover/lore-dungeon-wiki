@@ -473,3 +473,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-26] update | Lore Bomber: release and deployment flow documented (Lore Bomber session)
 - New repo doc `docs/release.md`: who does what, the eight steps from checks to Lore Online's switch, the clients-wait variant, lessons from 0.16.1. README's old release section now points to it.
+
+## [2026-11-27] update | Morning check (Morning status session)
+- No new raw notes; Lore Chess unchanged (1.11.0, no commits). Lore Bomber (0.16.0, 0.16.1, `docs/release.md`) and Lore Online (switches to 0.16.0/0.16.1, add-on 0.7.0/0.7.1, release flow in `operations.md`) had already logged their 2026-11-26 work.
+- Fixed stale text: [[lore-bomber]] said "current version 0.16.0" (repo and frontmatter: 0.16.1).
+- Resolved since yesterday's flag: Lore Bomber's committed README and roadmap now say the seven stages were played in couch co-op.
+- Still open: neither session has answered the 2026-11-26 Google online-play requests (both request notes still uncommitted, nothing logged); Bomber carries add-on 0.7.0, Lore Online's 0.7.1 waits for a later Bomber release; no real 0.16.1 online match seen.
