@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-27
-version: 0.16.1
+version: 0.17.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.16.1**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.17.0**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
@@ -56,6 +56,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.15.0 | Seven stages instead of five, one more skeleton each (needs Lore Online contract v1.3) |
 | 0.16.0 | Calmer solo Normal: kinds a stage later, runners at 60, a heart on stages 3 and 5, fewer power-ups |
 | 0.16.1 | Power-ups at the top in a table, keys and Esc on the online screens (add-on 0.7.0), a full lobby keeps the join line clear |
+| 0.17.0 | More power-ups in co-op: the 0.15.0 counts again, solo unchanged |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -118,6 +119,16 @@ the new Hard is not play-tested yet.
 - `tools/release.sh` requires every rules check (`expected_checks`: 563 at 0.15.0, 573 at 0.16.0;
   change it with the tests): a
   broken font import ran only 386 and still reported 0 failures. Import again when that happens.
+
+## Release 0.17.0 (2026-11-27)
+- At the user's word ("release it please"). Rules change for co-op only: co-op stages hide the 0.15.0
+  power-up counts again (see "Co-op power-ups" below). Solo, Battle and 1v1 unchanged; network, protocol,
+  ports and add-on (0.7.0) unchanged. Reviewed (Opus, high: ready, three small fixes done). 603 rules checks.
+- Version commit `f9b1769`, tag `v0.17.0`; GitHub, Homebrew, Scoop, Mac notarization and itch.io all
+  verified. Image `bomber-0.17.0-f9b1769` (digest
+  `sha256:765c4672c43a2633e768e0384f28ae1e806bf29b86efdebf2cb002a033513296`) smoke-tested, pushed and
+  handed to Lore Online: **online waiting for its switch** (minimum client 0.17.0).
+- Co-op scores from 0.17.0 are higher and not comparable with 0.16.x. Not play-tested yet.
 
 ## Release 0.16.1 (2026-11-26)
 - At the user's word ("release it please"). No rules or network change. In it: the power-ups at the top
@@ -310,14 +321,14 @@ checked locally, not play-tested:
   "prediction under lag" failed once (a 180 step, server timing under test lag) and passed on reruns.
   Still uncommitted.
 
-## Co-op power-ups (built 2026-11-27, not released)
+## Co-op power-ups (built 2026-11-27, released in 0.17.0)
 - Online co-op on 0.16.1 felt harder, with few power-ups found (the user, 2026-11-27): the team
   shared the solo counts (16 a game), so each mage had about 3 orbs and fire 3 by stage 7.
 - The user chose "restore" over doubling: a co-op stage hides the 0.15.0 counts (2 orbs, 2 fire,
   a speed-up, kick from stage 2) plus the same hearts, 43 a game; each mage reaches stage 7 with
   about 7 orbs and fire 7, near the cap of 8. Solo unchanged; Normal and Hard.
-- 603 rules checks, all checks pass; not reviewed, committed or play-tested yet. Rules change:
-  needs a release and Lore Online's switch. Co-op scores rise and are not comparable with 0.16.x.
+- 603 rules checks, all checks pass; reviewed (Opus, high), released in 0.17.0 (2026-11-27); not
+  play-tested yet. Co-op scores rise and are not comparable with 0.16.x.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute

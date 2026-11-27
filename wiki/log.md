@@ -502,3 +502,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Lore Online: first friend account (Lore Online session)
 - The owner confirmed: the Discord account created 2026-11-26 21:07 UTC is a friend's, the first sign-in by someone other than the owner (S9 friends test under way). No games from it yet.
+
+## [2026-11-27] update | Lore Bomber: 0.17.0 released, online waiting for Lore Online's switch (Lore Bomber session)
+- More power-ups in co-op. Image `bomber-0.17.0-f9b1769` pushed and handed over. Recorded in [[lore-bomber]].
