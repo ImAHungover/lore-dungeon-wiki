@@ -85,6 +85,9 @@ next to the two game sessions. Steps and actions for all three sessions are belo
 - **Production on Bomber 0.17.0 (2026-11-27):** Edgegap `bomber-0.17.0-f9b1769` (test start READY in 9 s), clients
   0.17.0+ (0.16.1 gets "update the game"), Worker `2248889c`; 0.16.1's version deleted. Co-op hides more power-ups
   again (rules 0.17.0). Not tried: a real 0.17.0 online match.
+- **Production on Bomber 0.18.0 (2026-11-27, evening):** Edgegap `bomber-0.18.0-9912935` (digest checked, test start
+  READY in 9 s), clients 0.18.0+, Worker `ad63285f`; 0.17.0's version deleted. Co-op power-ups equal to solo per mage
+  (rules 0.18.0; co-op scores not comparable with 0.17.0). Not tried: a real 0.18.0 online match.
 - **The owner's Google online check (answered 2026-11-27):** online co-op match on 0.16.0 (2026-11-26 10:46 UTC,
   `completed`, 2 stages cleared), leaderboard and `/stats` rows stored; account `Lore1#1664` has Google (linked
   2026-11-23) and Discord (2026-11-26). **First friend account:** a friend's Discord account signed in 2026-11-26

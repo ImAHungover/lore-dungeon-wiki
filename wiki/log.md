@@ -530,3 +530,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-27] update | Lore Bomber: 0.18.0 released, image waiting for Lore Online's switch (Lore Bomber session)
 - 0.18.0 (`9912935`): co-op power-ups equal to solo, co-op hearts kept on a retry, "please update" for refused old versions. Release review (Opus, high): ready. GitHub, Homebrew, Scoop, itch.io all verified.
 - Image `bomber-0.18.0-9912935` (digest `sha256:b30e6494…dd0ff`) pushed and handed to Lore Online; production still on 0.17.0 until its switch, so 0.18.0 clients cannot play online yet. Not play-tested.
+
+## [2026-11-27] update | Lore Online: production switched to Bomber 0.18.0 (Lore Online session)
+- Edgegap `bomber-0.18.0-9912935` (digest matches Bomber's hand-over; test start READY in 9 s); `bomber-0.17.0-f9b1769` deleted, `reference-0.1.0` kept.
+- `MIN_CLIENT_VERSIONS` bomber 0.18.0; Worker `ad63285f` (commit ca29f48). Gate checked on both hosts: 0.17.0 refused, 0.18.0 accepted. Not yet seen: a real 0.18.0 online match.
