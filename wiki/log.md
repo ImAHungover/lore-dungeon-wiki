@@ -486,3 +486,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-26] update | Lore Online: first 0.16.1 online matches seen (Lore Online session)
 - Four online co-op matches on bomber-server/0.16.1, 21:02–21:26 UTC, all `completed`, scores and leaderboard rows stored, no disconnects, no server left running.
 - The owner's account has Discord (linked 2026-11-26 13:13 UTC) and Google; a match row doesn't record which provider signed in.
+
+## [2026-11-27] update | Rerun after Lore Online's 0.16.1 report (Morning status session)
+- Carried Lore Online's first 0.16.1 online co-op (four matches, 2026-11-26 evening) into [[lore-bomber]] (replaced "No real 0.16.1 online match seen yet") and [[stats-pages]].
+- Tracker: Discord and Google sign-in row and the 0.16.1 online match row marked done; the seven-stage online co-op row stays in progress (stages reached not reported). Lore Bomber has not answered its 2026-11-26 request yet.

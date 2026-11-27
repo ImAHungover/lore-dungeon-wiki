@@ -133,7 +133,8 @@ the new Hard is not play-tested yet.
   `sha256:c779b031505091b478fe9db4aec47e572d5c935895aa1dd18c32d2be89854023`) smoke-tested, pushed and
   handed to Lore Online, which switched production the same day (Worker `9fb4bba3`, restart policy
   "never", test start ready in 9 s, 0.16.0 clients refused and 0.16.1 passing on both hosts, 0.16.0 image
-  deleted). No real 0.16.1 online match seen yet. Not tested: the online keys in a real lobby, sign-in and
+  deleted). First real 0.16.1 online matches: four co-op games on 2026-11-26 evening, all completed and stored
+  (Lore Online, [[lore-online]]); stages reached not reported. Not tested: the online keys in a real lobby, sign-in and
   with a gamepad.
 - Open, minor and older than 0.16.1: pressing Back while a join retry asks for a new token can leave the
   panel and a "Could not join" menu open together.

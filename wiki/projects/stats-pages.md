@@ -6,7 +6,7 @@ tags: [online, web, stats]
 status: done
 lang: en
 created: 2026-11-22
-updated: 2026-11-25
+updated: 2026-11-27
 sources: ["[[admin-stats-note]]", "[[individual-stats-note]]", "[[lore-online-repo-docs-2026-11-24]]"]
 related: ["[[multiplayer-engine]]"]
 uses: []
@@ -118,6 +118,9 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
   `disconnected`), six offline solo games stored, no errors. **No second `/v1/servers/ready`** after any result: Edgegap's
   restart `always` was the cause and `never` fixed it. Not seen yet in production: online co-op on 0.15.0 (the owner
   reports playing it; the last stored co-op matches are 2026-11-23 on 0.13.0), offline couch co-op, and a stage 6+ death (**seen 2026-11-25**: an offline solo game reached stage 7, two stage 7 deaths stored).
+- **First online co-op on Bomber 0.16.1 (2026-11-26, 21:02–21:26 UTC, Lore Online session):** four matches `completed`, scores
+  and leaderboard rows stored, no disconnects. The owner's account has Discord (linked 2026-11-26) and Google; which provider
+  signed in per match is not recorded ([[lore-online]]).
 - Privacy policy 2026-11-24 now names "stages cleared"; contract v1.3 allows stages up to 20 (Bomber 0.15.0's seven stages).
 - Bomber 0.14.0 (2026-11-24) fixed the `disconnected` flag and redesigned its in-game Scores and stats pages ([[lore-bomber]]).
 
