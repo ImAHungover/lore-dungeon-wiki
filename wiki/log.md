@@ -482,3 +482,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Stats pages tracker refreshed (Morning status session)
 - Tracker: header dated 2026-11-27; the Google sign-in and online co-op rows stay in progress (production now on Bomber 0.16.1; Lore Online's production check not answered yet). New rows: play a real online match on 0.16.1 (to do), copy add-on 0.7.1 into Bomber at the next release (to do).
+
+## [2026-11-26] update | Lore Online: first 0.16.1 online matches seen (Lore Online session)
+- Four online co-op matches on bomber-server/0.16.1, 21:02–21:26 UTC, all `completed`, scores and leaderboard rows stored, no disconnects, no server left running.
+- The owner's account has Discord (linked 2026-11-26 13:13 UTC) and Google; a match row doesn't record which provider signed in.
