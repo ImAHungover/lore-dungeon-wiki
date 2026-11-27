@@ -479,3 +479,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Fixed stale text: [[lore-bomber]] said "current version 0.16.0" (repo and frontmatter: 0.16.1).
 - Resolved since yesterday's flag: Lore Bomber's committed README and roadmap now say the seven stages were played in couch co-op.
 - Still open: neither session has answered the 2026-11-26 Google online-play requests (both request notes still uncommitted, nothing logged); Bomber carries add-on 0.7.0, Lore Online's 0.7.1 waits for a later Bomber release; no real 0.16.1 online match seen.
+
+## [2026-11-27] update | Stats pages tracker refreshed (Morning status session)
+- Tracker: header dated 2026-11-27; the Google sign-in and online co-op rows stay in progress (production now on Bomber 0.16.1; Lore Online's production check not answered yet). New rows: play a real online match on 0.16.1 (to do), copy add-on 0.7.1 into Bomber at the next release (to do).
