@@ -131,6 +131,10 @@ the new Hard is not play-tested yet.
   "never", test start ready in 9 s, 0.16.1 clients refused and 0.17.0 passing on both hosts, 0.16.1 image
   deleted). No real 0.17.0 online match seen yet.
 - Co-op scores from 0.17.0 are higher and not comparable with 0.16.x. Not play-tested yet.
+- After the switch the user's own 0.16.1 said "Could not reach Lore Online" (2026-11-27): the room
+  service was up and turned 0.16.1 away (426 `version.unsupported`, minimum 0.17.0). Fix built the same
+  day, not released: the badge and the Scores page now say "Please update the game" with both versions.
+  Old copies keep the old wording, so players update after each switch.
 
 ## Release 0.16.1 (2026-11-26)
 - At the user's word ("release it please"). No rules or network change. In it: the power-ups at the top

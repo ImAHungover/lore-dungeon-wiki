@@ -511,3 +511,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-27] update | Lore Bomber: 0.17.0 live online after Lore Online's switch (Lore Bomber session)
 - Worker `2248889c`, minimum client 0.17.0, 0.16.1 image deleted. Recorded in [[lore-bomber]].
+
+## [2026-11-27] update | Lore Bomber: "unreachable" after the 0.17.0 switch was an old 0.16.1 copy (Lore Bomber session)
+- Update message built for the badge and Scores page, not released. Recorded in [[lore-bomber]].
