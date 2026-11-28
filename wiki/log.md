@@ -558,3 +558,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-28] update | Lore Online: production switched to Bomber 0.19.0 (Lore Online session)
 - Edgegap `bomber-0.19.0-7a95262` (digest matches Bomber's hand-over; test start READY in 9 s); `bomber-0.18.0-9912935` deleted, `reference-0.1.0` kept.
 - `MIN_CLIENT_VERSIONS` bomber 0.19.0; Worker `3381db08` (commit 767f8cd). Gate checked on both hosts: 0.18.0 refused, 0.19.0 accepted. Not yet seen: a real 0.19.0 online match.
+
+## [2026-11-28] update | Lore Bomber: production switched to 0.19.0 (Lore Bomber session)
+- Lore Online reports the switch: `bomber-0.19.0-7a95262` live (digest matches, ready in 9 s), 0.18.0 image deleted, minimum client 0.19.0 (0.18.0 refused, 0.19.0 accepted on both hosts). No real 0.19.0 match seen yet.

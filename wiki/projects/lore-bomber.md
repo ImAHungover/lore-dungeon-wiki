@@ -353,7 +353,7 @@ checked locally, not play-tested:
   repo (uncommitted), simulation first, with decisions D1-D6 open. Stage select offline only at
   first: the contract (§5.6) refuses a death past "stages cleared + 1", so later starts are not
   uploaded.
-- **Released in 0.19.0 (2026-11-28, `7a95262`; image `bomber-0.19.0-7a95262` handed to Lore Online, waiting for its switch). First play by the user: "fantastic".** Built 2026-11-28. Simulated first with a bot (200 seeded tries a
+- **Released in 0.19.0 (2026-11-28, `7a95262`; image `bomber-0.19.0-7a95262` live online the same day after Lore Online's switch, Worker `3381db08`; no real match seen yet). First play by the user: "fantastic".** Built 2026-11-28. Simulated first with a bot (200 seeded tries a
   stage): the hunting kinds make a stage dangerous far more than the count does, and co-op's extra
   skeleton as a runner beats one of the toughest kind (last stage cleared 10% vs 4%). Built
   curve: runners on 3, chasers on 6, ghosts on 9, a brute on 12; hunting kinds up at most one a
