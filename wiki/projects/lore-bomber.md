@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-27
-version: 0.18.0
+version: 0.19.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -58,6 +58,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.16.1 | Power-ups at the top in a table, keys and Esc on the online screens (add-on 0.7.0), a full lobby keeps the join line clear |
 | 0.17.0 | More power-ups in co-op: the 0.15.0 counts again, solo unchanged |
 | 0.18.0 | Co-op power-ups equal to solo for each mage, hearts kept on a retry, "please update" for old versions |
+| 0.19.0 | Twelve stages in four acts, co-op adds a runner, stage select of reached stages |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -352,7 +353,7 @@ checked locally, not play-tested:
   repo (uncommitted), simulation first, with decisions D1-D6 open. Stage select offline only at
   first: the contract (§5.6) refuses a death past "stages cleared + 1", so later starts are not
   uploaded.
-- **Built 2026-11-28, not committed or released.** Simulated first with a bot (200 seeded tries a
+- **Released in 0.19.0 (2026-11-28, `7a95262`; image `bomber-0.19.0-7a95262` handed to Lore Online, waiting for its switch). First play by the user: "fantastic".** Built 2026-11-28. Simulated first with a bot (200 seeded tries a
   stage): the hunting kinds make a stage dangerous far more than the count does, and co-op's extra
   skeleton as a runner beats one of the toughest kind (last stage cleared 10% vs 4%). Built
   curve: runners on 3, chasers on 6, ghosts on 9, a brute on 12; hunting kinds up at most one a

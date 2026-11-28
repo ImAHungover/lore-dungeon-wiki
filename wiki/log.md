@@ -551,3 +551,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-28] update | Lore Bomber: 12 stages and stage select built (Lore Bomber session)
 - Simulated, built and reviewed; uncommitted and unreleased. See [[lore-bomber]] "12 stages and stage select".
+
+## [2026-11-28] update | Lore Bomber: 0.19.0 released, image waiting for Lore Online's switch (Lore Bomber session)
+- 0.19.0 (`7a95262`): twelve stages in four acts, co-op adds a runner, stage select. GitHub, Homebrew, Scoop, itch.io all verified. Image `bomber-0.19.0-7a95262` (digest `sha256:a16d4880…8beb9`) handed to Lore Online; online still on 0.18.0 until its switch.
