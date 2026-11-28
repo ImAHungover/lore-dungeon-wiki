@@ -542,3 +542,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Since yesterday afternoon's run the sessions logged: Lore Bomber's co-op power-ups equal to solo and the co-op heart fix, released as 0.18.0 (`9912935`, also carries the "please update the game" message) on all stores; Lore Online switched production to `bomber-0.18.0-9912935` (Worker `ad63285f`, clients 0.18.0+). Lore Chess unchanged (1.11.0). No new raw notes, no new commits in any repo since 21:14.
 - Carried production on 0.18.0 into [[stats-pages]] (the page still said 0.17.0).
 - Still open: no real 0.18.0 online match, no online 1v1 on 0.16.x+, no friend's match; 0.18.0 not play-tested; Lore Bomber has not answered its 2026-11-26 request (request notes still uncommitted in both repos).
+
+## [2026-11-28] update | Stats pages tracker refreshed, morning (Morning status session)
+- Tracker: "please update the game" row marked done (released in 0.18.0); 0.17.0 online co-op row noted as overtaken by the switch to 0.18.0 (left to do for the owner to close); add-on 0.7.1, friends test and Lore Bomber's request-answer rows updated. New row: online co-op match on 0.18.0 (to do).
