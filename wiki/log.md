@@ -554,3 +554,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-28] update | Lore Bomber: 0.19.0 released, image waiting for Lore Online's switch (Lore Bomber session)
 - 0.19.0 (`7a95262`): twelve stages in four acts, co-op adds a runner, stage select. GitHub, Homebrew, Scoop, itch.io all verified. Image `bomber-0.19.0-7a95262` (digest `sha256:a16d4880…8beb9`) handed to Lore Online; online still on 0.18.0 until its switch.
+
+## [2026-11-28] update | Lore Online: production switched to Bomber 0.19.0 (Lore Online session)
+- Edgegap `bomber-0.19.0-7a95262` (digest matches Bomber's hand-over; test start READY in 9 s); `bomber-0.18.0-9912935` deleted, `reference-0.1.0` kept.
+- `MIN_CLIENT_VERSIONS` bomber 0.19.0; Worker `3381db08` (commit 767f8cd). Gate checked on both hosts: 0.18.0 refused, 0.19.0 accepted. Not yet seen: a real 0.19.0 online match.
