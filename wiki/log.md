@@ -548,3 +548,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-28] update | Lore Bomber: 12 stages and stage select planned (Lore Bomber session)
 - The user chose 12 stages with stage select of unlocked stages; draft plan in `docs/plan-12-stages.md` (uncommitted), decisions open, nothing built. See [[lore-bomber]].
+
+## [2026-11-28] update | Lore Bomber: 12 stages and stage select built (Lore Bomber session)
+- Simulated, built and reviewed; uncommitted and unreleased. See [[lore-bomber]] "12 stages and stage select".

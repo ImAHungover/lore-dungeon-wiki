@@ -351,7 +351,16 @@ checked locally, not play-tested:
   where only stages already reached can be chosen. Draft plan: `docs/plan-12-stages.md` in the
   repo (uncommitted), simulation first, with decisions D1-D6 open. Stage select offline only at
   first: the contract (§5.6) refuses a death past "stages cleared + 1", so later starts are not
-  uploaded. Not built.
+  uploaded.
+- **Built 2026-11-28, not committed or released.** Simulated first with a bot (200 seeded tries a
+  stage): the hunting kinds make a stage dangerous far more than the count does, and co-op's extra
+  skeleton as a runner beats one of the toughest kind (last stage cleared 10% vs 4%). Built
+  curve: runners on 3, chasers on 6, ghosts on 9, a brute on 12; hunting kinds up at most one a
+  stage, max 3; kick on 4, hearts on 5, 8, 11; 150 to 130 s. Stage stepper on New Game (the UX
+  review's design, chosen by the user); unlocks per difficulty in `stages.json`; later starts get
+  the earlier stages' power-ups and stay off the top list, best score, escapes and uploads.
+  760 checks pass; reviewed (Opus, high), ready after fixes. Not play-tested; needs 0.19.0, an
+  image and Lore Online's switch (contract allows 20 stages, no change).
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
