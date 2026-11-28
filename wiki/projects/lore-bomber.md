@@ -344,6 +344,15 @@ checked locally, not play-tested:
   blocks of hearts taken (co-op stages hide two). Checks pass (605); reviewed (Opus, high), ready;
   not play-tested. Needs a minor release, image and Lore Online's switch.
 
+## 12 stages and stage select (planned 2026-11-28)
+- Co-op on 0.18.0 is fun, but stages 6-7 feel close to impossible (the user, 2026-11-28): co-op's
+  extra skeleton doubles the kind new on that stage (2 ghosts on 6, 2 brutes on 7).
+- The user prefers 12 stages (4 acts of 3, calmer, still quick) with a stage select on New Game
+  where only stages already reached can be chosen. Draft plan: `docs/plan-12-stages.md` in the
+  repo (uncommitted), simulation first, with decisions D1-D6 open. Stage select offline only at
+  first: the contract (§5.6) refuses a death past "stages cleared + 1", so later starts are not
+  uploaded. Not built.
+
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
   abandoned rule before reporting (a Lore Online rule; matters once servers cost money).

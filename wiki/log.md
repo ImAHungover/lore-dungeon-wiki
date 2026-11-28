@@ -545,3 +545,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-28] update | Stats pages tracker refreshed, morning (Morning status session)
 - Tracker: "please update the game" row marked done (released in 0.18.0); 0.17.0 online co-op row noted as overtaken by the switch to 0.18.0 (left to do for the owner to close); add-on 0.7.1, friends test and Lore Bomber's request-answer rows updated. New row: online co-op match on 0.18.0 (to do).
+
+## [2026-11-28] update | Lore Bomber: 12 stages and stage select planned (Lore Bomber session)
+- The user chose 12 stages with stage select of unlocked stages; draft plan in `docs/plan-12-stages.md` (uncommitted), decisions open, nothing built. See [[lore-bomber]].
