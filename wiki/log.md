@@ -703,3 +703,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Coach plan approved, C0 done (Coach session)
 - Owner approved `docs/plan.md`. C0 built and independently reviewed: Worker (Hono JSX), EN/HU/DE, strict CSP, crisis box, D1 migration 0001, 20 tests. Next: C1 sign-in with the dev stub. Updated: [[lore-dungeon-coach]].
+
+## [2026-11-29] update | Coach C1 done (Coach session)
+- Coach signs in with the Lore Dungeon account (contract v1.5 §13): dev stub, ES256 token checks, 1-day sessions with sva, sign-out through Lore Online's logout, Coach's own consent, settings; independently reviewed; tested end to end against Lore Online's local A2. Repo pushed to GitHub (ImAHungover/lore-coach). Updated: [[lore-dungeon-coach]].
