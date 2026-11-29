@@ -387,10 +387,10 @@ checked locally, not play-tested:
 
 ## Menus in columns and the UX skill (2026-11-29)
 - The user found New Game and Settings "dizzy". A layout review (Opus, high) traced it to rows centred one by one.
-  **Built 2026-11-29, reviewed (Opus, high: 4 minor, fixed), not committed yet:** New Game, Settings and Keys pad their rows (non-breaking spaces, which works
+  **Built 2026-11-29, reviewed (Opus, high: 4 minor, fixed), committed `11e46ed` and pushed, not released:** New Game, Settings and Keys pad their rows (non-breaking spaces, which works
   because JetBrains Mono is monospaced) into columns: names in one column, ‹ › fixed, » « in fixed places, Start/Back
   apart; New Game no longer moves up and down. The title, Pause and How to Play stay centred.
-- New project skill `bomber-ux` (in the repo, not committed yet): fonts, colours, menu grid rules, wording, and the
+- New project skill `bomber-ux` (in the repo, committed `11e46ed`): fonts, colours, menu grid rules, wording, and the
   before-and-after picture routine with two helper scripts.
 
 ## Dropped ideas
