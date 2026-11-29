@@ -107,7 +107,12 @@ header, game marks on game cards and pages, plain-text nav with amber underline,
 **More colour (owner, 2026-11-29: "simple navigation is not enough"):** one colour per area on a black-and-white base:
 Games amber `#FFB000`, Books blue `#4DA3FF`, Toys coral `#FF5C7A`, Coach mint `#3DDC97`; Lore Chess gold `#E8C170`.
 Used for nav squares and the filled active tab, card top bars and icons, area page header strips and main buttons,
-leaderboard top 3, and a four-colour footer key. Logo stays black and white. Store screenshots still need attaching in the Lovable editor by hand.
+leaderboard top 3, and a four-colour footer key. Logo stays black and white.
+**Software area added (owner, 2026-11-29):** fifth menu item and home card "Software" (violet `#A78BFA`, marked
+available): custom mobile apps, web apps and AI solutions built to order. Page `/$lang/software` with three service
+blocks, a four-step "how we work" (talk, plan, build, run), a link to the games as own work, and an enquiry form stored
+in the Lovable Cloud table `software_enquiries` (insert only, no public read). No invented clients or prices.
+Open: who answers enquiries and how they are notified; how this relates to [[resultlab-website]]. Store screenshots still need attaching in the Lovable editor by hand.
 
 ## Open questions
 - The motto on the site: "wise things for wise people"?

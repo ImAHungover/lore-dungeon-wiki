@@ -657,3 +657,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Website: area colour system (knowledge session)
 - Owner asked for more colour; one colour per area (amber, blue, coral, mint; chess gold) added in Lovable. Updated: [[lore-dungeon-website]].
+
+## [2026-11-29] update | Website: Software area (mobile, web, AI) added (knowledge session)
+- Fifth area with its own page and enquiry form. Updated: [[lore-dungeon-website]].
