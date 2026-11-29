@@ -646,3 +646,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Website: logos and UX fixes sent to Lovable (knowledge session)
 - Amber `#FFB000` chosen as the one accent. Logo, maze mark, chess mark and bomber mark traced to SVG and sent with UX fixes 2–7. Updated: [[lore-dungeon-website]].
+
+## [2026-11-29] update | Lore Bomber: JetBrains Mono seen in the game, "looks great" (Lore Bomber session)
+- Updated: [[lore-bomber]].
