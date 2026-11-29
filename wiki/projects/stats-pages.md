@@ -6,7 +6,7 @@ tags: [online, web, stats]
 status: done
 lang: en
 created: 2026-11-22
-updated: 2026-11-28
+updated: 2026-11-29
 sources: ["[[admin-stats-note]]", "[[individual-stats-note]]", "[[lore-online-repo-docs-2026-11-24]]"]
 related: ["[[multiplayer-engine]]"]
 uses: []
@@ -128,6 +128,9 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
 - **Production on Bomber 0.18.0 (2026-11-27 evening, Lore Online session):** co-op power-ups equal to solo per mage, so
   co-op scores are not comparable with 0.17.0; clients older than 0.18.0 get "please update the game". No real 0.18.0
   online match, online 1v1 on 0.16.x+ or friend's match seen yet ([[lore-online]], [[lore-bomber]]).
+- **Production on Bomber 0.19.0 (2026-11-28 evening, Lore Online session):** twelve stages in four acts, co-op adds a
+  runner, stage select; clients older than 0.19.0 get "please update the game". Stages up to 12 fit contract v1.3's 20
+  (no contract change). Not seen yet: a real 0.19.0 online match, stages 8–12 on the stats pages ([[lore-online]], [[lore-bomber]]).
 - Privacy policy 2026-11-24 now names "stages cleared"; contract v1.3 allows stages up to 20 (Bomber 0.15.0's seven stages).
 - Bomber 0.14.0 (2026-11-24) fixed the `disconnected` flag and redesigned its in-game Scores and stats pages ([[lore-bomber]]).
 

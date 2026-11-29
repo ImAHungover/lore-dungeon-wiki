@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-11-27
+updated: 2026-11-28
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-online-repo-docs-2026-11-24]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]

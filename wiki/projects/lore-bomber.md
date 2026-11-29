@@ -6,7 +6,7 @@ tags: [games, real-time, released]
 status: stable
 lang: en
 created: 2026-11-04
-updated: 2026-11-27
+updated: 2026-11-28
 version: 0.19.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
