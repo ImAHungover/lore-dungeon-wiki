@@ -31,7 +31,7 @@ characters, look and sound ([[lore-bomber-refinement]]). **Released; current ver
 | 2b | Online **1v1** (skeletons as a room setting) and **accounts** | 1v1 released in 0.9.0 (2026-11-21), tested online with friends the same day, works well; Discord and Google sign-in released in 0.10.0 (2026-11-22). 1v1 play-test counted done by the user. Left: a friends test of real sign-ins |
 | 3 | Four players online (battle) | planned |
 | 4 | Steam | after online |
-| Later | Public rooms / quick match, couch pair online, "A pinch of RPG", more power-ups, curse | ideas |
+| Later | Public rooms / quick match, couch pair online, more power-ups, curse | ideas |
 
 Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 
@@ -373,11 +373,14 @@ checked locally, not play-tested:
   found the thump cut off with a click at 1.2 s; it now fades out (`f5ce8be`). Sound only: rules and online unchanged, though shipping it is still a new version.
   Heard in the game by the user (2026-11-29): "was it great".
 
+## Dropped ideas
+- "A pinch of RPG" (a second mode with a class chosen before the run): dropped 2026-11-29 by the
+  user, as not fitting the current concept.
+
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
   abandoned rule before reporting (a Lore Online rule; matters once servers cost money).
 - Curse power-up: effects and modes.
 - Tuning the new Hard (0.8.0, not play-tested yet).
 - Battle balance (blocks, power-ups, wall speed) after one play-test; may change.
-- "A pinch of RPG": which classes and advantages.
 - The itch.io page: the user updated it for 0.9.0 and 0.10.0; the 0.11.0 pictures and text are still to upload.

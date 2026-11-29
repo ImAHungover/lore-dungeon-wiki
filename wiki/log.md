@@ -592,3 +592,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: production switched to 0.19.1 (Lore Bomber session)
 - [[lore-bomber]]: 0.19.1 live online (Lore Online's report: Worker `db4ea448`, 0.19.0 clients refused, 0.19.1 accepted; no real match yet).
+
+## [2026-11-29] update | Lore Bomber: "A pinch of RPG" mode dropped (Lore Bomber session)
+- [[lore-bomber]]: removed from Later and Open questions; new "Dropped ideas" line. The user: not fitting the current concept.
