@@ -614,3 +614,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Created: [[resultlab-website]], [[openforticlient]] (1.0.0, 2026-10-20), [[ezinventory]] (0.1.0, 2026-11-08; portfolio place open).
 - Updated: [[resultlab]] (today's state; the "~/Projects/resultlab" question answered), [[freelance-portfolio]], [[overview]] (Resultlab, EZInventory, Coach), [[index]].
 - Flagged: Resultlab's site wording (AI, web, mobile, manufacturing) vs the logo tagline "IT outsourcing & more"; the site's "Q3 engagements" badge; EZInventory's place in the portfolio.
+
+## [2026-11-29] ingest | Lore Dungeon website needed (knowledge session)
+- The owner: focus on Lore Dungeon first; a website on loredungeon.com that binds the parts together, with navigation to games (Bomber, Chess, more), books (later a bookstore), toys (toy shop) and Coach. Captured as `raw/lore-dungeon/Website/Website.md`.
+- Created: [[website-note]], [[lore-dungeon-website]] (sections, what the domain already runs, open questions).
+- Updated: [[lore-dungeon]] (areas), [[overview]], [[index]].

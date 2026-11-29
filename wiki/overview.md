@@ -14,6 +14,7 @@ and enjoy, and maybe to earn something.
     for macOS, Windows and Linux; [[witchcraft-game]] is an idea. Online play on a shared
     [[multiplayer-engine]] is built in [[lore-online]] and live for Lore Bomber (co-op, 1v1, Discord and Google accounts); Lore Chess online is next.
   - [[lore-dungeon-toy-shop]]
+  - [[lore-dungeon-website]]: loredungeon.com, the site that binds the areas together (needed)
   - [[lore-dungeon-coach]]: web app idea for personality tests, development surveys and journals
   - [[lore-dungeon-book-shop]]: psychology, software, AI; Hungarian and English
 - **[[resultlab]]** — an engineering studio for AI, web, mobile and manufacturing software: the
