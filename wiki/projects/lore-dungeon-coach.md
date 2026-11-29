@@ -16,7 +16,7 @@ part_of: ["[[lore-dungeon]]"]
 # Lore Dungeon Coach
 
 A web app that helps people build and develop their skills and potential: content- and survey-based,
-for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29; build not started. On loredungeon.com
+for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29. **Plan written 2026-11-29, waiting for approval** (repo `~/Projects/lore-dungeon/coach`, `docs/plan.md`: Worker + D1 in the EU, slices C0–C11, open choices Q1–Q6, what Coach needs from Lore Online); no validated HU/DE 50-item IPIP set found, so HU/DE items are drafts marked not validated. On loredungeon.com
 it stays "coming soon" with the waiting list until the first version works.
 
 ## What it does

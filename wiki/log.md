@@ -694,3 +694,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Prompts for the one-account work (knowledge session)
 - Prompts 09 (Lore Online: plan the shared account) and 10 (start the Coach session); folder ~/Projects/lore-dungeon/coach with CLAUDE.md.
+
+## [2026-11-29] update | Coach plan written (Coach session)
+- Repo `~/Projects/lore-dungeon/coach` created; `docs/plan.md` (architecture, D1 schema, slices C0–C11, Lore Online needs: code + PKCE, ES256 id_token, JWKS, signed delete webhook) and `content/` drafts (Big Five items EN/HU/DE, suggestions, crisis pointers) wait for the owner. Updated: [[lore-dungeon-coach]].
