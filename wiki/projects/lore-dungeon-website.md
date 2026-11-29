@@ -16,7 +16,7 @@ part_of: ["[[lore-dungeon]]"]
 # Lore Dungeon website
 
 The front door of [[lore-dungeon]] on **loredungeon.com**: one site that binds the parts together and lets
-people navigate to each of them ([[website-note]]). Needed; not designed or built yet (2026-11-29).
+people navigate to each of them ([[website-note]]). Needed; refined 2026-11-29 (decisions below); not built yet.
 
 ## Sections
 | Section | Leads to | State of what it points to |
@@ -38,13 +38,31 @@ people navigate to each of them ([[website-note]]). Needed; not designed or buil
 - Each game's install links: itch.io pages, `brew install --cask imahungover/tap/<game>`, Scoop, AppImage
   ([[lore-dungeon-release-pipeline]]).
 
+## Decisions (Q&A 2026-11-29)
+| Topic | Decision |
+|---|---|
+| Builder and hosting | A site builder: **Lovable**. `loredungeon.com` points to it; `online.loredungeon.com` stays with [[lore-online]] |
+| Languages | **English, Hungarian and German** |
+| Areas not built yet | **"Coming soon" page with a waiting list** (email sign-up) for books, toys and Coach |
+| Game pages | **Screenshots and features**, **downloads**, **live leaderboards** (no release notes) |
+| Sign-in | **None on the site for now**; players use `/stats`; one shared account later, with Coach or the shops |
+| Look | **Dungeon style, toned down**: logo, Uncial Antiqua + Alegreya SC, gold accents; calmer for books and Coach |
+| Waiting list storage | **Lovable's own database**, with a privacy note on the site |
+| Home page | **Lore Dungeon as a whole**: brand and motto first, four equal sections |
+
+## What it needs (checked 2026-11-29)
+- **Live leaderboards:** the room service's `GET /v1/leaderboards/{game}/{board}` needs no sign-in, but it sends
+  **no CORS headers**, so a browser on `loredungeon.com` cannot read it yet. Either Lore Online allows
+  `loredungeon.com` (a small change, its contract and repo) or the site fetches the boards server-side.
+- **Domain:** `loredungeon.com` is on Cloudflare (DNS and registrar); Lovable needs the root domain's DNS records
+  pointed to it, without touching `online.loredungeon.com`.
+- **Waiting list:** email addresses are personal data: a privacy note, a clear purpose, and a way to unsubscribe
+  and be deleted. Lovable's privacy page and the Lore Online policy should not contradict each other.
+- **Content to hand over:** logo, fonts, each game's store text and images from `docs/store/`, install links
+  (itch.io, Homebrew, Scoop, AppImage), Coach and shop descriptions from the wiki.
+- **Cost:** Lovable builds use workspace credits; hosting a custom domain may need a paid plan (to check).
+
 ## Open questions
-- **Who builds and runs it:** the Lore Online session, a new session, or a site builder? Where is it hosted
-  (Cloudflare, like the rest)?
-- **Languages:** English and Hungarian, like the stats page?
-- **Pages for ideas not built yet** (books, toys, Coach): "coming soon" pages, a waiting list, or hidden until ready?
-- **Per-game pages:** screenshots, features, downloads, release notes, leaderboards?
-- **Sign-in on the site:** the same Lore Dungeon account (Google, Discord) as the games and `/stats`, and later
-  Coach and the shops?
-- **Look:** the games' dungeon style for the whole site, or a calmer look that also fits books and Coach?
-- Motto on the site: "wise things for wise people"?
+- The motto on the site: "wise things for wise people"?
+- German texts: who writes or checks them?
+- Which Lovable workspace and plan; who keeps the site updated when a game is released?

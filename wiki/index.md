@@ -21,7 +21,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[lore-bomber]] — released 0.11.0: classic bomber game in 3D, single player, couch co-op and Battle, online co-op and 1v1
 - [[witchcraft-game]] — Magicka-like witchcraft game or minimalistic RPG (idea)
 - [[lore-dungeon-toy-shop]] — toys/games webshop (no details yet)
-- [[lore-dungeon-website]] — loredungeon.com: the site binding games, books, toys and Coach (needed)
+- [[lore-dungeon-website]] — loredungeon.com on Lovable: games, books, toys, Coach; EN/HU/DE; refined 2026-11-29
 - [[lore-dungeon-coach]] — web app idea: personality test, development surveys and journals, smart suggestions
 - [[lore-dungeon-book-shop]] — books/eBooks webshop: psychology, software, AI; HU + EN
 - [[resultlab]] — engineering studio (AI, web, mobile, manufacturing): website and OpenFortiClient

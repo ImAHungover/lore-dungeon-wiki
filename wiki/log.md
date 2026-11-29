@@ -619,3 +619,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - The owner: focus on Lore Dungeon first; a website on loredungeon.com that binds the parts together, with navigation to games (Bomber, Chess, more), books (later a bookstore), toys (toy shop) and Coach. Captured as `raw/lore-dungeon/Website/Website.md`.
 - Created: [[website-note]], [[lore-dungeon-website]] (sections, what the domain already runs, open questions).
 - Updated: [[lore-dungeon]] (areas), [[overview]], [[index]].
+
+## [2026-11-29] refine | Lore Dungeon website Q&A (knowledge session)
+- Q&A recorded in `raw/lore-dungeon/Website/Website.md` and the sheet [Lore Dungeon website — sections and open questions](https://claude.ai/artifact/NeoGCroYcCmMwq9Qmew1yW).
+- Decided: Lovable; English, Hungarian, German; coming soon + waiting list for books, toys, Coach; game pages with screenshots, downloads, live leaderboards; no sign-in for now; dungeon style toned down; waiting list in Lovable's database; home page leads with the whole brand.
+- Found: the leaderboard API sends no CORS headers, so live boards on loredungeon.com need a Lore Online change or a server-side fetch.
+- Updated: [[lore-dungeon-website]], [[website-note]], [[index]].

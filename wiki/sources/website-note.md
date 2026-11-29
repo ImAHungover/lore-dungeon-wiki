@@ -23,5 +23,10 @@ A website on **loredungeon.com** that binds the Lore Dungeon parts together.
   **Coach** (a coaching app).
 - Focus: Lore Dungeon first, before Resultlab and the rest of the portfolio.
 
+## Q&A 2026-11-29
+Lovable; EN/HU/DE; coming soon + waiting list; game pages with screenshots, downloads and live leaderboards;
+no sign-in for now; dungeon style toned down; waiting list in Lovable's database; home page leads with the
+whole brand.
+
 ## Pages updated
 - [[lore-dungeon-website]], [[lore-dungeon]], [[freelance-portfolio]]
