@@ -598,3 +598,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: one-off first-explosion lag after the 0.19.1 update (Lore Bomber session)
 - [[lore-bomber]]: the user's report, gone in later games; not reproduced. Fix kept in reserve: warm up debris and power-ups at stage start.
+
+## [2026-11-29] lint | Stale Bomber versions (knowledge session)
+- [[lore-dungeon]] and [[lore-dungeon-games]] still said Lore Bomber 0.11.0, and the [[lore-bomber]] lead said 0.17.0; all now 0.19.1 (frontmatter and production).
+- Noted for the owner, not ingested yet: `~/Projects/resultlab` holds the Resultlab website (`resultlabsite`) and the OpenFortiClient product (`open-forti-client`); `~/Projects/ezinventory` is an inventory app monorepo not in the wiki.

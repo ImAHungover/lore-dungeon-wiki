@@ -23,7 +23,7 @@ One of the two groups in my [[freelance-portfolio]].
 ## Areas
 | Area | What | Page |
 |---|---|---|
-| Games | [[lore-chess]] (1.11.0) and [[lore-bomber]] (0.11.0) released | [[lore-dungeon-games]] |
+| Games | [[lore-chess]] (1.11.0) and [[lore-bomber]] (0.19.1) released | [[lore-dungeon-games]] |
 | Toys / games shop | Webshop | [[lore-dungeon-toy-shop]] |
 | Books / eBooks shop | Webshop: psychology, software, AI (HU + EN) | [[lore-dungeon-book-shop]] |
 

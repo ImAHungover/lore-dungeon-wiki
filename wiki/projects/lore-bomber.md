@@ -18,7 +18,7 @@ part_of: ["[[lore-dungeon-games]]"]
 # Lore Bomber
 
 A [[lore-dungeon]] arena game in the classic bomber style: familiar rules, its own name,
-characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.17.0**
+characters, look and sound ([[lore-bomber-refinement]]). **Released; current version 0.19.1**
 ([[lore-bomber-repo-docs]]).
 
 ## Status
