@@ -380,7 +380,10 @@ checked locally, not play-tested:
   contract's 2 minutes for a lost player while holding the only Edgegap slot, so their 1v1 never got a
   server. Lore Online's plan QL0-QL4 (contract v1.4) fixes it; Bomber's part is QL4: a quit message
   from the client (no instant close, a 1 s fallback), `player_quit()` on the server, and a duel quit
-  forfeits at once (the user agreed). Waits for add-on 0.8.0. See [[lore-online]].
+  forfeits at once while the other mage is there (the user agreed). Add-on 0.8.0 arrived 2026-11-29 (lore-online `38e7615`);
+  **built 2026-11-29 on the user's "Build it", reviewed (Opus, high: 1 major fixed, a quit with the opponent already
+  away gave the absent one the win; re-review ready), 15 checks pass; not committed or released yet.** Door tests: both
+  co-op players quit → report 2.1 s later. Closing the game window still counts as a lost connection. See [[lore-online]].
 
 ## Dropped ideas
 - "A pinch of RPG" (a second mode with a class chosen before the run): dropped 2026-11-29 by the

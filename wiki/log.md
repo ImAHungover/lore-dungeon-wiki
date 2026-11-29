@@ -663,3 +663,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] decision | Website hosting: Cloudflare Workers + own Supabase, free tier (knowledge session)
 - Supabase project created with the schema; Lovable prepared wrangler.jsonc and DEPLOY.md. Owner connects GitHub and Cloudflare. Updated: [[lore-dungeon-website]].
+
+## [2026-11-29] update | Lore Bomber: quick leave (QL4) built and reviewed, add-on 0.8.0 (Lore Bomber session)
+- A quit message frees the server at once; a 1v1 quit forfeits while the other mage is there. Review ready after one major fix. Not committed yet. Updated: [[lore-bomber]].
