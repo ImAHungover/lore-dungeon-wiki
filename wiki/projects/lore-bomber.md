@@ -369,7 +369,7 @@ checked locally, not play-tested:
   game, then picked B: one thump from 85 Hz (was 120) sinking to 26 Hz, a darker roar, quieter
   crunch and crackle, 2.0 s instead of 1.7 s. **Released in 0.19.1 (2026-11-29, `fc44092`); image
   `bomber-0.19.1-fc44092` live online the same day after Lore Online's switch, Worker `db4ea448`;
-  0.19.0 refused; no real match seen yet).** The release review (Opus, high)
+  0.19.0 refused; no real match seen yet.** The release review (Opus, high)
   found the thump cut off with a click at 1.2 s; it now fades out (`f5ce8be`). Sound only: rules and online unchanged, though shipping it is still a new version.
   Heard in the game by the user (2026-11-29): "was it great".
 
