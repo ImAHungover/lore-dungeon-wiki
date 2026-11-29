@@ -628,3 +628,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Website sheet linked (knowledge session)
 - Checked the sheet against [[lore-dungeon-website]]: the eight decisions match. Linked the sheet from the page.
+
+## [2026-11-29] update | Lore Dungeon website: Lovable project and plan (knowledge session)
+- Lovable project created (free workspace) and the brief sent in plan mode; Lovable's plan solves live leaderboards server-side. Awaiting the owner's approval. Updated: [[lore-dungeon-website]].

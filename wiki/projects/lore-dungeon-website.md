@@ -64,6 +64,15 @@ Also kept in the sheet [Lore Dungeon website — sections and open questions](ht
   (itch.io, Homebrew, Scoop, AppImage), Coach and shop descriptions from the wiki.
 - **Cost:** Lovable builds use workspace credits; hosting a custom domain may need a paid plan (to check).
 
+## Build (Lovable)
+- Project created 2026-11-29 in the free Lovable workspace: [editor](https://lovable.dev/projects/cec5bc3e-d8a0-4823-a3b6-6d607a7176fd),
+  [preview](https://id-preview--cec5bc3e-d8a0-4823-a3b6-6d607a7176fd.lovable.app). Driven from the knowledge
+  session through the Lovable connector; visual tweaks in the Lovable editor.
+- Brief sent in plan mode; Lovable's plan (`.lovable/plan.md`): routes per language (`/en`, `/hu`, `/de`), game
+  pages with downloads and copy buttons, Bomber leaderboards fetched **server-side** with a 60 s cache (so no CORS
+  change needed), a `waitlist_signups` table with consent and an unsubscribe token, translations in one JSON file
+  per language. Waiting for the owner's approval of the plan.
+
 ## Open questions
 - The motto on the site: "wise things for wise people"?
 - German texts: who writes or checks them?
