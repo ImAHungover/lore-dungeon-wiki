@@ -39,6 +39,8 @@ people navigate to each of them ([[website-note]]). Needed; refined 2026-11-29 (
   ([[lore-dungeon-release-pipeline]]).
 
 ## Decisions (Q&A 2026-11-29)
+Also kept in the sheet [Lore Dungeon website — sections and open questions](https://claude.ai/artifact/NeoGCroYcCmMwq9Qmew1yW) (checked identical 2026-11-29).
+
 | Topic | Decision |
 |---|---|
 | Builder and hosting | A site builder: **Lovable**. `loredungeon.com` points to it; `online.loredungeon.com` stays with [[lore-online]] |

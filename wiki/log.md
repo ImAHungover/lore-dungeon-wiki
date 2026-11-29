@@ -625,3 +625,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Decided: Lovable; English, Hungarian, German; coming soon + waiting list for books, toys, Coach; game pages with screenshots, downloads, live leaderboards; no sign-in for now; dungeon style toned down; waiting list in Lovable's database; home page leads with the whole brand.
 - Found: the leaderboard API sends no CORS headers, so live boards on loredungeon.com need a Lore Online change or a server-side fetch.
 - Updated: [[lore-dungeon-website]], [[website-note]], [[index]].
+
+## [2026-11-29] update | Website sheet linked (knowledge session)
+- Checked the sheet against [[lore-dungeon-website]]: the eight decisions match. Linked the sheet from the page.
