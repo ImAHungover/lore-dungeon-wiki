@@ -700,3 +700,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Coach choices answered (Coach session)
 - Owner: Cloudflare Email Sending first (Resend fallback), app-level encryption of free text, weekly check-in reminder only, 4-week start programme in v1 (texts drafted EN/HU/DE). Coach plan §5 now follows Lore Online's contract v1.5 §13. Updated: [[lore-dungeon-coach]].
+
+## [2026-11-29] update | Coach plan approved, C0 done (Coach session)
+- Owner approved `docs/plan.md`. C0 built and independently reviewed: Worker (Hono JSX), EN/HU/DE, strict CSP, crisis box, D1 migration 0001, 20 tests. Next: C1 sign-in with the dev stub. Updated: [[lore-dungeon-coach]].
