@@ -595,3 +595,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: "A pinch of RPG" mode dropped (Lore Bomber session)
 - [[lore-bomber]]: removed from Later and Open questions; new "Dropped ideas" line. The user: not fitting the current concept.
+
+## [2026-11-29] update | Lore Bomber: one-off first-explosion lag after the 0.19.1 update (Lore Bomber session)
+- [[lore-bomber]]: the user's report, gone in later games; not reproduced. Fix kept in reserve: warm up debris and power-ups at stage start.
