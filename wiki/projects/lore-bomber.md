@@ -382,7 +382,7 @@ checked locally, not play-tested:
   from the client (no instant close, a 1 s fallback), `player_quit()` on the server, and a duel quit
   forfeits at once while the other mage is there (the user agreed). Add-on 0.8.0 arrived 2026-11-29 (lore-online `38e7615`);
   **built 2026-11-29 on the user's "Build it", reviewed (Opus, high: 1 major fixed, a quit with the opponent already
-  away gave the absent one the win; re-review ready), 15 checks pass; not committed or released yet.** Door tests: both
+  away gave the absent one the win; re-review ready), 15 checks pass; committed `fbd2704` and pushed, not released yet.** Door tests: both
   co-op players quit → report 2.1 s later. Closing the game window still counts as a lost connection. See [[lore-online]].
 
 ## Dropped ideas
