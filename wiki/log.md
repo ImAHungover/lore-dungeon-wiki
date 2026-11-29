@@ -685,3 +685,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] refine | Coach: first refinement, 12 decisions (knowledge session)
 - Self-service for anyone; Big Five (IPIP); rules-based suggestions, AI later; MVP = test, gratitude journal, 7-column thought record, reminders; Google + email link; private by design; EN/HU/DE; Lovable + own Supabase + Cloudflare; free. Updated: [[lore-dungeon-coach]]; new: [[coach-build-stack]].
+
+## [2026-11-29] refine | Coach: round 2 (knowledge session)
+- coach.loredungeon.com with own accounts; reminders daily/weekly/3-monthly/custom; HU/DE test translated and labelled if no validated version; opt-in sharing with a coach in version 2. Updated: [[lore-dungeon-coach]].

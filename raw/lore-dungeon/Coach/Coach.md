@@ -32,3 +32,11 @@ In Lore Dungeon Coach, you can fill out a personality test, and you can get smar
 | Reminders? | Both (email and calendar) |
 | 7-column form? | Yes, the CBT 7-column thought record |
 | Who writes the content? | Drafted by AI, checked by me |
+
+## Q&A 2026-11-29 (round 2)
+| Question | Answer |
+|---|---|
+| Web address, shared accounts? | coach.loredungeon.com, own accounts |
+| Reminder rhythm? | Daily (gratitude journal), weekly check-in, test retake every 3 months, user sets their own |
+| No checked HU/DE Big Five version? | Translate, label it |
+| Clients share results with me? | Yes, later, opt-in |

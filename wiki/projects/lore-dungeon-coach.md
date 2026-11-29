@@ -78,8 +78,14 @@ privacy below the line "Open questions" (kept for history). Apple sign-in from t
 - **Disclaimer:** Coach is not therapy; crisis line pointers on the journal pages.
 - **Content:** suggestion texts per Big Five result range, programme texts, all in EN/HU/DE (Claude drafts, owner checks).
 
+## Decisions, round 2 (Q&A 2026-11-29)
+| Topic | Decision |
+|---|---|
+| Address and accounts | coach.loredungeon.com with its own accounts, separate from the games |
+| Reminder rhythm | Daily (gratitude journal), weekly check-in, Big Five retake every 3 months, and user-set days and times |
+| HU/DE test | If no checked Hungarian/German version is found: Claude translates, owner checks, the test says the HU/DE version is not scientifically validated |
+| Sharing with a coach | Version 2, opt-in: a user shares a chosen result or entry with a named coach and can revoke it any time |
+
 ## Still open
-- Final domain (coach.loredungeon.com proposed) and whether it shares accounts with Lore Online later.
 - Which AI provider and model for later suggestions, and consent for sending answers to it.
-- Reminder frequency choices and default programme length.
-- Whether coaching clients can share chosen results with the owner (sharing controls) in a later version.
+- Default programme length.
