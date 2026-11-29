@@ -582,3 +582,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: the user heard explosion B in the game, liked it (Lore Bomber session)
 - [[lore-bomber]] "A much deeper explosion": the user's verdict added.
+
+## [2026-11-29] update | Lore Bomber: 0.19.1 released, a deeper explosion; image waiting for Lore Online's switch (Lore Bomber session)
+- [[lore-bomber]]: version 0.19.1, version table row, release note in "A much deeper explosion". Image `bomber-0.19.1-fc44092` handed over to Lore Online; online stays on 0.19.0 until it switches.
