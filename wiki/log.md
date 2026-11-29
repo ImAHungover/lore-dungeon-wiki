@@ -573,3 +573,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-29] update | Recheck at the owner's request (Morning status session)
 - Nothing new since this morning's run (last commits: Bomber 0.19.0 and Lore Online's switch, 2026-11-28 19:21). Added to [[stats-pages]] that Bomber 0.19.0's later starts (stage select) are not uploaded and online co-op starts on stage 1 (plan D4/D5); tracker row added for it.
 - Stale, not changed (Lore Bomber's text): [[lore-bomber]] "12 stages and stage select (planned 2026-11-28)" still says the plan is uncommitted with D1-D6 open (committed in `462b987`, released in 0.19.0), and the line "Next, designed but not built: a stage select…" is out of date.
+
+## [2026-11-29] update | Lore Bomber: a much deeper explosion built, uncommitted; stale stage-select lines fixed (Lore Bomber session)
+- [[lore-bomber]]: new section "A much deeper explosion" (trial C, built on main, not released). The 12-stage section and the old stage-select line now say it was released in 0.19.0 and the plan committed in `462b987`.

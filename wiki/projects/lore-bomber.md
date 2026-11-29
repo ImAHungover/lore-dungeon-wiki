@@ -310,8 +310,8 @@ checked locally, not play-tested:
 - Lives 3 alone, 5 in co-op on both difficulties, plus a **Life power-up (rose heart)** hidden on
   stages 3 and 5: found once a game, a retried stage keeps that block empty. The user picked this
   over a flat 5 lives and over a life per stage cleared (2026-11-25).
-- Next, designed but not built: a stage select for reached stages (a stepper with a 7-step strip
-  on New Game); a later start is practice, kept off the score list.
+- A stage select for reached stages was designed here; it was built differently and released in
+  0.19.0 (see "12 stages and stage select" below).
 - Rules change: needs a release and Lore Online's switch before it can go online.
 - First play-test of it (2026-11-25, solo Normal, offline upload): reached stage 7, score 17465,
   12 min; found both hearts, "felt better", a bit easier than expected, many power-ups by the end.
@@ -345,12 +345,12 @@ checked locally, not play-tested:
   blocks of hearts taken (co-op stages hide two). Checks pass (605); reviewed (Opus, high), ready;
   not play-tested. Needs a minor release, image and Lore Online's switch.
 
-## 12 stages and stage select (planned 2026-11-28)
+## 12 stages and stage select (planned and released 2026-11-28)
 - Co-op on 0.18.0 is fun, but stages 6-7 feel close to impossible (the user, 2026-11-28): co-op's
   extra skeleton doubles the kind new on that stage (2 ghosts on 6, 2 brutes on 7).
 - The user prefers 12 stages (4 acts of 3, calmer, still quick) with a stage select on New Game
-  where only stages already reached can be chosen. Draft plan: `docs/plan-12-stages.md` in the
-  repo (uncommitted), simulation first, with decisions D1-D6 open. Stage select offline only at
+  where only stages already reached can be chosen. Plan: `docs/plan-12-stages.md` (committed in
+  `462b987`; D1-D6 took the recommended answers). Stage select offline only at
   first: the contract (§5.6) refuses a death past "stages cleared + 1", so later starts are not
   uploaded.
 - **Released in 0.19.0 (2026-11-28, `7a95262`; image `bomber-0.19.0-7a95262` live online the same day after Lore Online's switch, Worker `3381db08`; no real match seen yet). First play by the user: "fantastic".** Built 2026-11-28. Simulated first with a bot (200 seeded tries a
@@ -360,8 +360,15 @@ checked locally, not play-tested:
   stage, max 3; kick on 4, hearts on 5, 8, 11; 150 to 130 s. Stage stepper on New Game (the UX
   review's design, chosen by the user); unlocks per difficulty in `stages.json`; later starts get
   the earlier stages' power-ups and stay off the top list, best score, escapes and uploads.
-  760 checks pass; reviewed (Opus, high), ready after fixes. Not play-tested; needs 0.19.0, an
-  image and Lore Online's switch (contract allows 20 stages, no change).
+  760 checks pass; reviewed (Opus, high), ready after fixes. Not play-tested beyond the user's
+  first play (contract allows 20 stages, no change).
+
+## A much deeper explosion (2026-11-29)
+- The user asked for "much much deeper" blasts and picked trial C of four. Two sub-bass thumps (one
+  sinking to 22 Hz), a long low rumble, less crunch and crackle, 2.6 s instead of 1.7 s; more
+  drive so laptop speakers still carry it. Built on main (`scripts/view/sfx.gd`), uncommitted,
+  not released. Sound only: rules and online unchanged, though shipping it is still a new version.
+  Not yet heard in the game: a long chain of blasts may turn to mush.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
