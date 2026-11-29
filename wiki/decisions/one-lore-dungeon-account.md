@@ -49,3 +49,5 @@ Option 3: **Lore Online becomes the Lore Dungeon account service and everything 
 - Coach loses Lovable's quick building; the website keeps Lovable and calls Lore Online over HTTPS.
 - Removes the Supabase pause risk and the two-free-projects limit once the website has moved.
 - Account security needs the stricter care of sensitive data, kept manageable by the data split.
+
+Sheet: https://claude.ai/artifact/4BbCUnoD2tHFjg6Nry2AtS (decisions, changes, rules, next steps; 2026-11-29)
