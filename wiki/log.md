@@ -697,3 +697,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Coach plan written (Coach session)
 - Repo `~/Projects/lore-dungeon/coach` created; `docs/plan.md` (architecture, D1 schema, slices C0–C11, Lore Online needs: code + PKCE, ES256 id_token, JWKS, signed delete webhook) and `content/` drafts (Big Five items EN/HU/DE, suggestions, crisis pointers) wait for the owner. Updated: [[lore-dungeon-coach]].
+
+## [2026-11-29] update | Coach choices answered (Coach session)
+- Owner: Cloudflare Email Sending first (Resend fallback), app-level encryption of free text, weekly check-in reminder only, 4-week start programme in v1 (texts drafted EN/HU/DE). Coach plan §5 now follows Lore Online's contract v1.5 §13. Updated: [[lore-dungeon-coach]].

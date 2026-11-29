@@ -16,7 +16,7 @@ part_of: ["[[lore-dungeon]]"]
 # Lore Dungeon Coach
 
 A web app that helps people build and develop their skills and potential: content- and survey-based,
-for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29. **Plan written 2026-11-29, waiting for approval** (repo `~/Projects/lore-dungeon/coach`, `docs/plan.md`: Worker + D1 in the EU, slices C0–C11, open choices Q1–Q6, what Coach needs from Lore Online); no validated HU/DE 50-item IPIP set found, so HU/DE items are drafts marked not validated. On loredungeon.com
+for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29. **Plan written 2026-11-29, waiting for approval** (repo `~/Projects/lore-dungeon/coach`, `docs/plan.md`: Worker + D1 in the EU, slices C0–C11, owner's answers: Cloudflare email first, free text encrypted in the app, weekly check-in a reminder only, a guided **4-week programme** in v1; sign-in built against Lore Online's contract v1.5 §13); no validated HU/DE 50-item IPIP set found, so HU/DE items are drafts marked not validated. On loredungeon.com
 it stays "coming soon" with the waiting list until the first version works.
 
 ## What it does
@@ -87,7 +87,7 @@ privacy below the line "Open questions" (kept for history). Apple sign-in from t
 
 ## Still open
 - Which AI provider and model for later suggestions, and consent for sending answers to it.
-- Default programme length.
+- ~~Default programme length.~~ 4 weeks (owner, 2026-11-29).
 
 ## One account (Q&A 2026-11-29, round 3)
 See [[one-lore-dungeon-account]]: Lore Online is the account service (Google, Discord); Coach is a new repo built
