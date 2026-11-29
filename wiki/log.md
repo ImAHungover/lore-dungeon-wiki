@@ -579,3 +579,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: the user switched the deeper explosion from trial C to B (Lore Bomber session)
 - [[lore-bomber]] "A much deeper explosion" now describes B; still uncommitted in the repo, not released.
+
+## [2026-11-29] update | Lore Bomber: the user heard explosion B in the game, liked it (Lore Bomber session)
+- [[lore-bomber]] "A much deeper explosion": the user's verdict added.
