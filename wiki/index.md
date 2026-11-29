@@ -21,6 +21,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[lore-bomber]] — released 0.11.0: classic bomber game in 3D, single player, couch co-op and Battle, online co-op and 1v1
 - [[witchcraft-game]] — Magicka-like witchcraft game or minimalistic RPG (idea)
 - [[lore-dungeon-toy-shop]] — toys/games webshop (no details yet)
+- [[lore-dungeon-coach]] — web app idea: personality test, development surveys and journals, smart suggestions
 - [[lore-dungeon-book-shop]] — books/eBooks webshop: psychology, software, AI; HU + EN
 - [[resultlab]] — IT outsourcing brand, logo concepts
 - [[knowledge-base]] — this wiki: structure, architecture, plans
@@ -62,6 +63,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[lore-bomber-refinement]] — Lore Bomber vision, rules, modes, milestones, decisions
 - [[chess-note]] — Lore Chess plan: local part done, online M1 room with player 2, M2 tournaments/playoffs
 - [[lore-bomber-repo-docs]] — Lore Bomber repo docs at v0.6.0 plus the online work (2a, not released then; a snapshot of 2026-11-18)
+- [[coach-note]] — Lore Dungeon Coach: surveys, journals, Google/Apple sign-in, scheduled programmes
 - [[admin-stats-note]] — admin page stats with diagrams: players, reports, matches, usage, time
 - [[individual-stats-note]] — personal stats page after login: matches, deaths per map/stage, scores, rank, time
 - [[lore-online-repo-docs]] — Lore Online repo docs: protocol v1, free-tier check, Step 1 at S8 (deployed)

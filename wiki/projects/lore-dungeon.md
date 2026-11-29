@@ -26,6 +26,7 @@ One of the two groups in my [[freelance-portfolio]].
 | Games | [[lore-chess]] (1.11.0) and [[lore-bomber]] (0.19.1) released | [[lore-dungeon-games]] |
 | Toys / games shop | Webshop | [[lore-dungeon-toy-shop]] |
 | Books / eBooks shop | Webshop: psychology, software, AI (HU + EN) | [[lore-dungeon-book-shop]] |
+| Coach | Web app: personality test, development surveys and journals, smart suggestions (idea, 2026-11-29) | [[lore-dungeon-coach]] |
 
 ## Brand
 - Logo: a maze in a rounded square with a brain at the centre, wordmark "Lore Dungeon"

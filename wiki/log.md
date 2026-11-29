@@ -602,3 +602,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-11-29] lint | Stale Bomber versions (knowledge session)
 - [[lore-dungeon]] and [[lore-dungeon-games]] still said Lore Bomber 0.11.0, and the [[lore-bomber]] lead said 0.17.0; all now 0.19.1 (frontmatter and production).
 - Noted for the owner, not ingested yet: `~/Projects/resultlab` holds the Resultlab website (`resultlabsite`) and the OpenFortiClient product (`open-forti-client`); `~/Projects/ezinventory` is an inventory app monorepo not in the wiki.
+
+## [2026-11-29] ingest | Coach note (knowledge session)
+- Source created: [[coach-note]] (`raw/lore-dungeon/Coach/Coach.md`, written 2026-11-29).
+- Created: [[lore-dungeon-coach]] — a fourth Lore Dungeon area: web app with a personality test, development surveys and journals, scheduled programmes, smart suggestions, Google/Apple sign-in.
+- Updated: [[lore-dungeon]] (areas), [[freelance-portfolio]], [[index]].
+- Flagged: Apple sign-in was dropped in Lore Online (2026-11-21); personality and journal data is sensitive (possibly health data under GDPR).

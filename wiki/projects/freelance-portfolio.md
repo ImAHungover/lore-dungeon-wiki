@@ -25,7 +25,7 @@ can also earn something ([[freelancer-portfolio-note]]).
 ## Portfolio groups
 | Group | What | Status |
 |---|---|---|
-| [[lore-dungeon]] | Knowledge brand: games, toy shop, book shop | two games released ([[lore-chess]], [[lore-bomber]]); shops are ideas |
+| [[lore-dungeon]] | Knowledge brand: games, toy shop, book shop, Coach | two games released ([[lore-chess]], [[lore-bomber]]); shops and [[lore-dungeon-coach]] are ideas |
 | [[resultlab]] | IT outsourcing brand ("IT outsourcing & more") | logo concepts exist |
 
 Supporting: [[knowledge-base]] (this wiki).
