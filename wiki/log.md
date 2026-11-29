@@ -643,3 +643,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: JetBrains Mono for all text; quick-leave plan (QL4) recorded (Lore Bomber session)
 - The user chose JetBrains Mono for everything after before-and-after pictures; built, not committed yet. The co-op quit that held the only server and blocked a 1v1 is recorded, with Bomber's part of Lore Online's fix (QL4, waits for add-on 0.8.0). Updated: [[lore-bomber]].
+
+## [2026-11-29] update | Website: logos and UX fixes sent to Lovable (knowledge session)
+- Amber `#FFB000` chosen as the one accent. Logo, maze mark, chess mark and bomber mark traced to SVG and sent with UX fixes 2–7. Updated: [[lore-dungeon-website]].

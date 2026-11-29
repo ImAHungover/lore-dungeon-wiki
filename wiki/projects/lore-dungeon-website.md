@@ -98,6 +98,12 @@ From the home page screenshot and the site's code (no browser was available for 
 7. Readability: small uppercase labels at ≥ 12 px; grey secondary text at least 4.5:1 contrast; monospace is fine
    for short text, keep paragraphs short.
 
+**Applied (2026-11-29, sent to Lovable by the knowledge session):** accent chosen: amber `#FFB000`. The wiki logo and
+the two game marks (`chess/assets/brand/lore_chess_mark.png`, `lore-bomber/assets/brand/lore_bomber_mark.png`) were
+traced to SVG (file uploads to Lovable are blocked from Claude's sandbox) and added as `src/assets/brand/`
+lore-dungeon-logo, lore-dungeon-mark (maze only: header and favicon), lore-chess-mark and lore-bomber-mark (amber
+spark). Fixes 2–7 sent in the same request. Store screenshots still need attaching in the Lovable editor by hand.
+
 ## Open questions
 - The motto on the site: "wise things for wise people"?
 - German texts: who writes or checks them?
