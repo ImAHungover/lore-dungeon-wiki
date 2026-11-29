@@ -18,3 +18,8 @@ Website — Q&A 2026-11-29
 | Look | Dungeon style, toned down (logo, Uncial Antiqua + Alegreya SC, gold accents; calmer for books and Coach) |
 | Where waiting-list sign-ups are stored | Lovable's own database, with a privacy note |
 | What the home page leads with | Lore Dungeon as a whole: brand and motto first, four equal sections |
+
+Style change — 2026-11-29 (after seeing the first Lovable build)
+- Content looks good, but the style should be much more minimalistic: black and white.
+- Use the Lore Dungeon logo (raw/assets/lore-dungeon/lore-dungeon-logo.png).
+- Fonts: Consolas or a similar terminal / monospace style.

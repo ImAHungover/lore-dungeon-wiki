@@ -48,7 +48,7 @@ Also kept in the sheet [Lore Dungeon website — sections and open questions](ht
 | Areas not built yet | **"Coming soon" page with a waiting list** (email sign-up) for books, toys and Coach |
 | Game pages | **Screenshots and features**, **downloads**, **live leaderboards** (no release notes) |
 | Sign-in | **None on the site for now**; players use `/stats`; one shared account later, with Coach or the shops |
-| Look | **Dungeon style, toned down**: logo, Uncial Antiqua + Alegreya SC, gold accents; calmer for books and Coach |
+| Look | ~~Dungeon style, toned down~~ → **changed 2026-11-29: minimalist black and white**, the Lore Dungeon logo, a **monospace / terminal** font (Consolas where installed, a free web font such as JetBrains Mono otherwise) |
 | Waiting list storage | **Lovable's own database**, with a privacy note on the site |
 | Home page | **Lore Dungeon as a whole**: brand and motto first, four equal sections |
 
@@ -71,7 +71,7 @@ Also kept in the sheet [Lore Dungeon website — sections and open questions](ht
 - Brief sent in plan mode; Lovable's plan (`.lovable/plan.md`): routes per language (`/en`, `/hu`, `/de`), game
   pages with downloads and copy buttons, Bomber leaderboards fetched **server-side** with a 60 s cache (so no CORS
   change needed), a `waitlist_signups` table with consent and an unsubscribe token, translations in one JSON file
-  per language. Waiting for the owner's approval of the plan.
+  per language. The owner approved the plan in the editor; Lovable built the pages, the waiting list (Lovable Cloud) and the translations, but **the free credits ran out before testing**. The owner then asked for a minimalist black-and-white look with the logo and a monospace font (2026-11-29).
 
 ## Open questions
 - The motto on the site: "wise things for wise people"?
