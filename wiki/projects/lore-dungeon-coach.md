@@ -53,10 +53,10 @@ it stays "coming soon" with the waiting list until the first version works.
 | Personality test | Big Five from the free, public-domain IPIP item pool |
 | Suggestions | Fixed rules per result range now; optional AI later |
 | First version (MVP) | Personality test + results; gratitude journal; 7-column thought record (CBT); reminders / schedule |
-| Sign-in | Google + email link (Supabase Auth); Apple later |
+| Sign-in | ~~Google + email link~~ replaced: the Lore Dungeon account (Lore Online) with Google and Discord; Apple later |
 | Privacy | Private by design: own EU Supabase, each user sees only own data, nobody reads entries in normal operation, export + delete my data, clear consent |
 | Languages | EN / HU / DE from the start, like the site |
-| Build and hosting | Lovable + own Supabase + Cloudflare free tier, at coach.loredungeon.com (see [[coach-build-stack]]) |
+| Build and hosting | ~~Lovable + own Supabase~~ replaced: Cloudflare Workers + D1, built by a Claude Code session, at coach.loredungeon.com ([[one-lore-dungeon-account]]) |
 | Price | Free for now |
 | Reminders | Email reminders and "add to calendar" |
 | 7-column form | Standard CBT thought record: situation, mood, automatic thought, evidence for, evidence against, balanced thought, new mood |
@@ -67,9 +67,8 @@ privacy below the line "Open questions" (kept for history). Apple sign-in from t
 
 ## What it needs (checked 2026-11-29)
 - **Nothing built yet:** no repo, no Lovable project, no database.
-- **Supabase:** the free plan allows two active projects per organisation. Active now: lore-dungeon-website;
-  "resultlab site" is paused. Coach would take the second free slot; reactivating Resultlab's would then need a
-  paid plan or a shared project.
+- ~~**Supabase:** the free plan allows two active projects per organisation. Active now: lore-dungeon-website;
+  "resultlab site" is paused. Coach would take the second free slot.~~ No longer needed: Coach uses Cloudflare D1.
 - **Big Five items in Hungarian and German:** IPIP items are public domain in English; a published, checked
   Hungarian and German version of the 50-item set still has to be found, or translated and marked as unvalidated.
 - **Email sending** for reminders (a free tier such as Resend, or Cloudflare Email) and the sending domain's records.
@@ -81,7 +80,7 @@ privacy below the line "Open questions" (kept for history). Apple sign-in from t
 ## Decisions, round 2 (Q&A 2026-11-29)
 | Topic | Decision |
 |---|---|
-| Address and accounts | coach.loredungeon.com with its own accounts, separate from the games |
+| Address and accounts | coach.loredungeon.com; ~~own accounts~~ replaced: one Lore Dungeon account, Coach data kept separate and opt-in |
 | Reminder rhythm | Daily (gratitude journal), weekly check-in, Big Five retake every 3 months, and user-set days and times |
 | HU/DE test | If no checked Hungarian/German version is found: Claude translates, owner checks, the test says the HU/DE version is not scientifically validated |
 | Sharing with a coach | Version 2, opt-in: a user shares a chosen result or entry with a named coach and can revoke it any time |
@@ -89,3 +88,8 @@ privacy below the line "Open questions" (kept for history). Apple sign-in from t
 ## Still open
 - Which AI provider and model for later suggestions, and consent for sending answers to it.
 - Default programme length.
+
+## One account (Q&A 2026-11-29, round 3)
+See [[one-lore-dungeon-account]]: Lore Online is the account service (Google, Discord); Coach is a new repo built
+by a Claude Code session on Workers + D1, with its own database keyed by account ID, opt-in consent on first use,
+and "delete Coach data only". Needs from Lore Online first: web sign-in for other sites, signed tokens, public key.

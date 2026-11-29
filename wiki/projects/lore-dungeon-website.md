@@ -132,3 +132,8 @@ Owner's choice: **Cloudflare Workers (free) for the site, own Supabase (free) fo
 - The motto on the site: "wise things for wise people"?
 - German texts: who writes or checks them?
 - Which Lovable workspace and plan; who keeps the site updated when a game is released?
+
+## Data move (decided 2026-11-29)
+Per [[one-lore-dungeon-account]]: the waiting list and software enquiries move to Lore Online (Cloudflare D1); the
+website keeps Lovable and calls Lore Online over HTTPS; the Supabase project `lore-dungeon-website` is retired once
+the move works. Until then it stays in use.

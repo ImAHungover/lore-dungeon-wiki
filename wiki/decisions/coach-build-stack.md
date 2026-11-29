@@ -3,7 +3,7 @@ type: decision
 title: Coach build stack
 aliases: [Coach stack]
 tags: [architecture, coach]
-status: accepted
+status: superseded
 lang: en
 created: 2026-11-29
 updated: 2026-11-29
@@ -12,6 +12,8 @@ related: ["[[lore-dungeon-coach]]", "[[lore-dungeon-website]]"]
 supersedes: []
 ---
 # Coach build stack
+
+> **Superseded 2026-11-29 by [[one-lore-dungeon-account]]** (one account on Lore Online, Coach on Cloudflare).
 
 ## Context
 [[lore-dungeon-coach]] stores very personal data (personality results, journals) and must stay on free tiers.

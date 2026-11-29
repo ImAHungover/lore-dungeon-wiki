@@ -40,3 +40,11 @@ In Lore Dungeon Coach, you can fill out a personality test, and you can get smar
 | Reminder rhythm? | Daily (gratitude journal), weekly check-in, test retake every 3 months, user sets their own |
 | No checked HU/DE Big Five version? | Translate, label it |
 | Clients share results with me? | Yes, later, opt-in |
+
+## Q&A 2026-11-29 (round 3: one Lore Dungeon account)
+| Question | Answer |
+|---|---|
+| Sign-in methods for the shared account? | Google, Discord; Apple later, now the two major is enough |
+| Who builds Coach on the Cloudflare stack? | Claude Code session |
+| Website waiting list and enquiries off Supabase? | Yes, retire Supabase |
+| Existing game accounts and guests? | They become Lore Dungeon accounts |

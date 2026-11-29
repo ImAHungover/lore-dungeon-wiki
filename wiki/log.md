@@ -688,3 +688,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] refine | Coach: round 2 (knowledge session)
 - coach.loredungeon.com with own accounts; reminders daily/weekly/3-monthly/custom; HU/DE test translated and labelled if no validated version; opt-in sharing with a coach in version 2. Updated: [[lore-dungeon-coach]].
+
+## [2026-11-29] decision | One Lore Dungeon account on Lore Online (knowledge session)
+- Google + Discord (Apple later); Coach by a Claude Code session on Workers + D1; website data moves to Lore Online and Supabase is retired; game accounts become Lore Dungeon accounts. New: [[one-lore-dungeon-account]] (replaces [[coach-build-stack]]). Updated: [[lore-dungeon-coach]], [[lore-dungeon-website]], [[lore-online]].

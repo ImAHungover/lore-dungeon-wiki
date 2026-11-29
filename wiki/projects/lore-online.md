@@ -110,6 +110,12 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   2026-11-23) and Discord (2026-11-26). **First friend account:** a friend's Discord account signed in 2026-11-26
   21:07 UTC (S9 friends test under way), no games yet. Still not seen: online 1v1 on 0.16.x/0.17.0, a friend playing.
 
+## Lore Dungeon account (decided 2026-11-29)
+Lore Online becomes the account service for all Lore Dungeon apps ([[one-lore-dungeon-account]]): web sign-in
+for loredungeon.com and coach.loredungeon.com, signed short-lived tokens and a public key, a shared account page,
+Delete my data per app and for everything, and an API for the website's waiting list and enquiries. Request:
+`docs/request-2026-11-29-lore-dungeon-account.md`.
+
 ## Three Claude Code sessions
 | Session | Repo | Builds |
 |---|---|---|
