@@ -566,3 +566,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Since yesterday morning's run the sessions logged: Lore Bomber planned, built and released 0.19.0 (`7a95262`: twelve stages in four acts, co-op runner, stage select) on all stores; Lore Online switched production to `bomber-0.19.0-7a95262` (Worker `3381db08`, clients 0.19.0+). Lore Chess unchanged (1.11.0). No new raw notes, no repo commits since 19:21.
 - Carried production on 0.19.0 into [[stats-pages]] (the page still said 0.18.0); fixed the `updated` date of [[lore-online]] and [[lore-bomber]] (both said 2026-11-27, content from 2026-11-28).
 - Still open: no real 0.19.0 online match, no online 1v1 on 0.16.x+, no friend's match; 0.19.0 not play-tested beyond the owner's first play; Lore Bomber has not answered its 2026-11-26 request (request notes still uncommitted in both repos).
+
+## [2026-11-29] update | Stats pages tracker refreshed, morning (Morning status session)
+- Tracker: 0.18.0 online co-op row noted as overtaken by the switch to 0.19.0 (left to do for the owner to close); add-on 0.7.1 (0.19.0 still ships 0.7.0), friends test and Lore Bomber's request-answer rows updated. New row: online co-op match on 0.19.0 with stages 8–12 on the stats pages (to do).
