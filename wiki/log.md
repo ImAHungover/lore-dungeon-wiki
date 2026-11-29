@@ -691,3 +691,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] decision | One Lore Dungeon account on Lore Online (knowledge session)
 - Google + Discord (Apple later); Coach by a Claude Code session on Workers + D1; website data moves to Lore Online and Supabase is retired; game accounts become Lore Dungeon accounts. New: [[one-lore-dungeon-account]] (replaces [[coach-build-stack]]). Updated: [[lore-dungeon-coach]], [[lore-dungeon-website]], [[lore-online]].
+
+## [2026-11-29] update | Prompts for the one-account work (knowledge session)
+- Prompts 09 (Lore Online: plan the shared account) and 10 (start the Coach session); folder ~/Projects/lore-dungeon/coach with CLAUDE.md.

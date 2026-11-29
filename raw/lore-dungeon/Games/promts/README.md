@@ -13,3 +13,5 @@ Copy one into a session; replace the parts in <angle brackets>.
 | `06-stats-pages-lore-online.md` | Lore Online session: plan its part of the stats pages |
 | `07-stats-pages-lore-bomber.md` | Lore Bomber session: plan its part of the stats pages |
 | `08-export-to-spreadsheet.md` | Turn decisions and next steps into a spreadsheet |
+| `09-lore-dungeon-account-lore-online.md` | Lore Online session: plan the shared Lore Dungeon account |
+| `10-coach-session-start.md` | Start the Coach session in `~/Projects/lore-dungeon/coach` |
