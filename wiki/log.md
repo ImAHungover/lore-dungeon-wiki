@@ -640,3 +640,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] review | Website UX review (knowledge session)
 - Seven recommendations recorded on [[lore-dungeon-website]] (logo and imagery, button hierarchy, one accent colour, live vs coming soon, leaderboards, waiting-list link, readability). Owner's rule: mostly black and white, some colour allowed.
+
+## [2026-11-29] update | Lore Bomber: JetBrains Mono for all text; quick-leave plan (QL4) recorded (Lore Bomber session)
+- The user chose JetBrains Mono for everything after before-and-after pictures; built, not committed yet. The co-op quit that held the only server and blocked a 1v1 is recorded, with Bomber's part of Lore Online's fix (QL4, waits for add-on 0.8.0). Updated: [[lore-bomber]].

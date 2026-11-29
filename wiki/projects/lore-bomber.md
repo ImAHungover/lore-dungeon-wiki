@@ -95,7 +95,7 @@ the new Hard is not play-tested yet.
 
 ## Look and sound
 - 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (released in 0.11.0): grey stone stays, many kinds of green tree and bush can be blasted. Stone Dungeon is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): many kinds of grey stone pillar and wall stay, brown wooden stores can be blasted. On both, gold, red and teal are kept for power-ups, gate and orbs.
-- Fonts: Uncial Antiqua (titles), Alegreya SC (text) — shared with [[lore-chess]].
+- Font: JetBrains Mono everywhere (bold titles, regular text), chosen by the user 2026-11-29 (built, not committed or released yet). Until then Uncial Antiqua (titles) and Alegreya SC (text), as in [[lore-chess]]; the Lore Dungeon website also uses JetBrains Mono.
 - Blasts: Fire and smoke from Binbun's [[stylized-explosion-fx|Stylized Explosion FX]] pack (CC0), picked 2026-11-22, released in 0.11.0. Forward+ only; OpenGL draws the older flames.
 - Skeletons killed by a blast fly apart into their own bones (picked 2026-11-22, released in 0.11.0).
 - How to keep a map readable (what stays against what can be blasted, colours kept off the board) is in the repo's `README.md`; any new piece is picked by the view from the tile, never from the rules' random numbers.
@@ -374,6 +374,13 @@ checked locally, not play-tested:
   one-off (macOS checking the new app or caches rebuilding). The release review (Opus, high)
   found the thump cut off with a click at 1.2 s; it now fades out (`f5ce8be`). Sound only: rules and online unchanged, though shipping it is still a new version.
   Heard in the game by the user (2026-11-29): "was it great".
+
+## A quit frees the server at once (planned 2026-11-29)
+- In the user's online tests on 0.19.1 (2026-11-29), both co-op players quit, and the server waited the
+  contract's 2 minutes for a lost player while holding the only Edgegap slot, so their 1v1 never got a
+  server. Lore Online's plan QL0-QL4 (contract v1.4) fixes it; Bomber's part is QL4: a quit message
+  from the client (no instant close, a 1 s fallback), `player_quit()` on the server, and a duel quit
+  forfeits at once (the user agreed). Waits for add-on 0.8.0. See [[lore-online]].
 
 ## Dropped ideas
 - "A pinch of RPG" (a second mode with a class chosen before the run): dropped 2026-11-29 by the
