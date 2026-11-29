@@ -123,7 +123,10 @@ Owner's choice: **Cloudflare Workers (free) for the site, own Supabase (free) fo
 - Path: Lovable → GitHub sync → Cloudflare Workers Builds (build `npm run build`, deploy `npx wrangler deploy`) →
   custom domains loredungeon.com and www (online.loredungeon.com untouched).
 - Lovable preview keeps using Lovable Cloud; every new schema file must also be applied to the production Supabase.
-- Risk: free Supabase projects pause after a week of too little database activity; a quiet waiting list could pause it. Store screenshots still need attaching in the Lovable editor by hand.
+- Risk: free Supabase projects pause after a week of too little database activity; a quiet waiting list could pause it.
+- **Live 2026-11-29:** loredungeon.com and www.loredungeon.com serve the Worker (custom domains); email (MX/SPF/DKIM)
+  and online.loredungeon.com unchanged. Checked: home, games and privacy pages load. Open: form test against the new
+  database; privacy note still says "Lovable Cloud database" and lacks contact/publisher details. Store screenshots still need attaching in the Lovable editor by hand.
 
 ## Open questions
 - The motto on the site: "wise things for wise people"?

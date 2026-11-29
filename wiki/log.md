@@ -666,3 +666,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: quick leave (QL4) built and reviewed, add-on 0.8.0 (Lore Bomber session)
 - A quit message frees the server at once; a 1v1 quit forfeits while the other mage is there. Review ready after one major fix. Not committed yet. Updated: [[lore-bomber]].
+
+## [2026-11-29] update | Website live on loredungeon.com (knowledge session)
+- Cloudflare Worker with custom domains; pages checked. Privacy note needs the new database and contact details. Updated: [[lore-dungeon-website]].
