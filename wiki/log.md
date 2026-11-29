@@ -669,3 +669,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Website live on loredungeon.com (knowledge session)
 - Cloudflare Worker with custom domains; pages checked. Privacy note needs the new database and contact details. Updated: [[lore-dungeon-website]].
+
+## [2026-11-29] update | Lore Bomber: menus in columns built; bomber-ux skill (Lore Bomber session)
+- Not committed yet; review running. Updated: [[lore-bomber]].

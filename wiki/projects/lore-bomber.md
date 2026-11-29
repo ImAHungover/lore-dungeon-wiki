@@ -385,6 +385,14 @@ checked locally, not play-tested:
   away gave the absent one the win; re-review ready), 15 checks pass; committed `fbd2704` and pushed, not released yet.** Door tests: both
   co-op players quit → report 2.1 s later. Closing the game window still counts as a lost connection. See [[lore-online]].
 
+## Menus in columns and the UX skill (2026-11-29)
+- The user found New Game and Settings "dizzy". A layout review (Opus, high) traced it to rows centred one by one.
+  **Built 2026-11-29, not committed yet:** New Game, Settings and Keys pad their rows (non-breaking spaces, which works
+  because JetBrains Mono is monospaced) into columns: names in one column, ‹ › fixed, » « in fixed places, Start/Back
+  apart; New Game no longer moves up and down. The title, Pause and How to Play stay centred.
+- New project skill `bomber-ux` (in the repo, not committed yet): fonts, colours, menu grid rules, wording, and the
+  before-and-after picture routine with two helper scripts.
+
 ## Dropped ideas
 - "A pinch of RPG" (a second mode with a class chosen before the run): dropped 2026-11-29 by the
   user, as not fitting the current concept.
