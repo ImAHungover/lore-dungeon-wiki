@@ -637,3 +637,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Website restyled; leaderboards fetch fails (knowledge session)
 - Lovable restyle done (black and white, JetBrains Mono, logo placeholder) and tested in en/hu/de, phone, game pages and the waiting list. Live Bomber leaderboards do not load (fallback message); cause unknown. Logo to be attached by the owner in the editor. Updated: [[lore-dungeon-website]].
+
+## [2026-11-29] review | Website UX review (knowledge session)
+- Seven recommendations recorded on [[lore-dungeon-website]] (logo and imagery, button hierarchy, one accent colour, live vs coming soon, leaderboards, waiting-list link, readability). Owner's rule: mostly black and white, some colour allowed.

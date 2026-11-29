@@ -81,6 +81,23 @@ Also kept in the sheet [Lore Dungeon website — sections and open questions](ht
   request, user agent, or Cloudflare protection). The logo upload from the knowledge session is blocked by its
   network allowlist, so the owner attaches the logo in the Lovable editor.
 
+## UX review (knowledge session, 2026-11-29)
+From the home page screenshot and the site's code (no browser was available for other pages). Owner's new rule:
+**mostly black and white, some colour allowed** (2026-11-29).
+1. Real logo and game imagery: the wordmark appears twice on the home page; game pages show an "image pending"
+   box and generic icons (bomb, chess knight). Use the logo, each game's app icon and the store screenshots
+   from each repo's `docs/store/`.
+2. Button hierarchy: every button and all four nav items are outlined boxes, so nothing is primary. Make the one
+   main action per page filled white; nav as plain text links with an underline for the current page.
+3. One accent colour, used sparingly (proposed: amber, close to the games' gold) for "available now", the main
+   action's hover, focus rings and leaderboard top 3 — everything else stays black and white.
+4. Available vs coming soon: three of four home cards are "coming soon"; mark Games as live (accent) and dim the
+   coming-soon cards slightly; "Enter the dungeon" should go to Games.
+5. Leaderboards: they do not load yet; show the section only once they do, or a quiet line, not an error box.
+6. Waiting list: the manage link appears once on screen and is easy to lose; add a copy button and say to save it.
+7. Readability: small uppercase labels at ≥ 12 px; grey secondary text at least 4.5:1 contrast; monospace is fine
+   for short text, keep paragraphs short.
+
 ## Open questions
 - The motto on the site: "wise things for wise people"?
 - German texts: who writes or checks them?
