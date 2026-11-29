@@ -383,7 +383,7 @@ checked locally, not play-tested:
   from the client (no instant close, a 1 s fallback), `player_quit()` on the server, and a duel quit
   forfeits at once while the other mage is there (the user agreed). Add-on 0.8.0 arrived 2026-11-29 (lore-online `38e7615`);
   **built 2026-11-29 on the user's "Build it", reviewed (Opus, high: 1 major fixed, a quit with the opponent already
-  away gave the absent one the win; re-review ready), 15 checks pass; released in 0.20.0 (2026-11-29, `421950c`), online after Lore Online's switch.** Door tests: both
+  away gave the absent one the win; re-review ready), 15 checks pass; released in 0.20.0 (2026-11-29, `421950c`), live online the same day.** Door tests: both
   co-op players quit → report 2.1 s later. Closing the game window still counts as a lost connection. See [[lore-online]].
 
 ## Release 0.20.0 (2026-11-29)
@@ -391,7 +391,8 @@ checked locally, not play-tested:
   Rules unchanged (scores comparable), network changed. Release review (Opus, high): ready. All channels verified
   (GitHub, Homebrew, Scoop, itch.io, notarized Mac). Server image `bomber-0.20.0-421950c`
   (sha256:5cbb33771c446b369684e7ca2b93aace14812d30045ed03b02620aa38f2d0f71) pushed and handed to [[lore-online]];
-  **waiting for its switch** (minimum client 0.20.0): until then 0.20.0 clients cannot play online.
+  **live online since its switch the same day** (Worker `c11d01e5`, minimum client 0.20.0, 0.19.1 refused, 0.19.1 image
+  deleted). No real 0.20.0 match with a quit seen yet.
 
 ## Menus in columns and the UX skill (2026-11-29)
 - The user found New Game and Settings "dizzy". A layout review (Opus, high) traced it to rows centred one by one.
