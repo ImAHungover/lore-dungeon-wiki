@@ -102,7 +102,8 @@ From the home page screenshot and the site's code (no browser was available for 
 the two game marks (`chess/assets/brand/lore_chess_mark.png`, `lore-bomber/assets/brand/lore_bomber_mark.png`) were
 traced to SVG (file uploads to Lovable are blocked from Claude's sandbox) and added as `src/assets/brand/`
 lore-dungeon-logo, lore-dungeon-mark (maze only: header and favicon), lore-chess-mark and lore-bomber-mark (amber
-spark). Fixes 2–7 sent in the same request. Store screenshots still need attaching in the Lovable editor by hand.
+spark). Fixes 2–7 sent in the same request. Done and checked the same day: logo in the hero, maze mark in the
+header, game marks on game cards and pages, plain-text nav with amber underline, one filled "Games" button, amber LIVE badge. Store screenshots still need attaching in the Lovable editor by hand.
 
 ## Open questions
 - The motto on the site: "wise things for wise people"?
