@@ -72,6 +72,14 @@ Also kept in the sheet [Lore Dungeon website — sections and open questions](ht
   pages with downloads and copy buttons, Bomber leaderboards fetched **server-side** with a 60 s cache (so no CORS
   change needed), a `waitlist_signups` table with consent and an unsubscribe token, translations in one JSON file
   per language. The owner approved the plan in the editor; Lovable built the pages, the waiting list (Lovable Cloud) and the translations, but **the free credits ran out before testing**. The owner then asked for a minimalist black-and-white look with the logo and a monospace font (2026-11-29).
+- Owner upgraded the Lovable plan (2026-11-29). **Restyle done** (Lovable, 2026-11-29 15:41 UTC): black and white,
+  JetBrains Mono everywhere, 1px borders, inverting buttons, `$` prompt copy boxes, blinking cursor after the motto,
+  a `BrandLogo` placeholder ("LORE DUNGEON") waiting for the real logo; dungeon photo removed. Lovable tested
+  `/en`, `/hu`, `/de`, phone layout, all game pages and the waiting list (sign-up and delete): all fine.
+- **Open:** the live Bomber leaderboards show "The records are temporarily unavailable." — the server-side fetch
+  from Lovable to `online.loredungeon.com` failed; cause not known yet (to check with Lore Online: blocked
+  request, user agent, or Cloudflare protection). The logo upload from the knowledge session is blocked by its
+  network allowlist, so the owner attaches the logo in the Lovable editor.
 
 ## Open questions
 - The motto on the site: "wise things for wise people"?

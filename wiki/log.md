@@ -634,3 +634,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] decision | Website look changed: minimalist black and white, monospace (knowledge session)
 - After the first Lovable build (pages, waiting list, translations; credits ran out before testing), the owner chose a minimalist black-and-white look with the Lore Dungeon logo and a terminal-style font. Recorded in `raw/lore-dungeon/Website/Website.md`; [[lore-dungeon-website]] updated (supersedes "dungeon style, toned down").
+
+## [2026-11-29] update | Website restyled; leaderboards fetch fails (knowledge session)
+- Lovable restyle done (black and white, JetBrains Mono, logo placeholder) and tested in en/hu/de, phone, game pages and the waiting list. Live Bomber leaderboards do not load (fallback message); cause unknown. Logo to be attached by the owner in the editor. Updated: [[lore-dungeon-website]].
