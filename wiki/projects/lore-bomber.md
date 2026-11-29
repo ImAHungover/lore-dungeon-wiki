@@ -95,7 +95,7 @@ the new Hard is not play-tested yet.
 
 ## Look and sound
 - 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (released in 0.11.0): grey stone stays, many kinds of green tree and bush can be blasted. Stone Dungeon is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): many kinds of grey stone pillar and wall stay, brown wooden stores can be blasted. On both, gold, red and teal are kept for power-ups, gate and orbs.
-- Font: JetBrains Mono everywhere (bold titles, regular text), chosen by the user 2026-11-29 (built, not committed or released yet). Until then Uncial Antiqua (titles) and Alegreya SC (text), as in [[lore-chess]]; the Lore Dungeon website also uses JetBrains Mono.
+- Font: JetBrains Mono everywhere (bold titles, regular text), chosen by the user 2026-11-29 (committed `6ac5bb4` and pushed, not released yet). Until then Uncial Antiqua (titles) and Alegreya SC (text), as in [[lore-chess]]; the Lore Dungeon website also uses JetBrains Mono.
 - Blasts: Fire and smoke from Binbun's [[stylized-explosion-fx|Stylized Explosion FX]] pack (CC0), picked 2026-11-22, released in 0.11.0. Forward+ only; OpenGL draws the older flames.
 - Skeletons killed by a blast fly apart into their own bones (picked 2026-11-22, released in 0.11.0).
 - How to keep a map readable (what stays against what can be blasted, colours kept off the board) is in the repo's `README.md`; any new piece is picked by the view from the tile, never from the rules' random numbers.
