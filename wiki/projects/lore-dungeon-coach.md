@@ -3,7 +3,7 @@ type: project
 title: Lore Dungeon Coach
 aliases: [Coach, Lore Coach]
 tags: [web-app, self-development]
-status: draft
+status: active
 lang: en
 created: 2026-11-29
 updated: 2026-11-29
@@ -16,7 +16,8 @@ part_of: ["[[lore-dungeon]]"]
 # Lore Dungeon Coach
 
 A web app that helps people build and develop their skills and potential: content- and survey-based,
-for individuals who want to evolve ([[coach-note]]). Idea stage, written down 2026-11-29.
+for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29; build not started. On loredungeon.com
+it stays "coming soon" with the waiting list until the first version works.
 
 ## What it does
 - A **personality test**, then **smart suggestions** for development.
@@ -44,3 +45,41 @@ for individuals who want to evolve ([[coach-note]]). Idea stage, written down 20
 - Shared Lore Dungeon accounts with the games, or its own?
 - **Privacy:** personality results and journals are very personal, and some answers can count as health
   data under GDPR, which has stricter rules. Where is it stored, who can read it, encryption, and Delete my data.
+
+## Decisions (Q&A 2026-11-29)
+| Topic | Decision |
+|---|---|
+| Audience | Anyone, self-service (own clients can use it too) |
+| Personality test | Big Five from the free, public-domain IPIP item pool |
+| Suggestions | Fixed rules per result range now; optional AI later |
+| First version (MVP) | Personality test + results; gratitude journal; 7-column thought record (CBT); reminders / schedule |
+| Sign-in | Google + email link (Supabase Auth); Apple later |
+| Privacy | Private by design: own EU Supabase, each user sees only own data, nobody reads entries in normal operation, export + delete my data, clear consent |
+| Languages | EN / HU / DE from the start, like the site |
+| Build and hosting | Lovable + own Supabase + Cloudflare free tier, at coach.loredungeon.com (see [[coach-build-stack]]) |
+| Price | Free for now |
+| Reminders | Email reminders and "add to calendar" |
+| 7-column form | Standard CBT thought record: situation, mood, automatic thought, evidence for, evidence against, balanced thought, new mood |
+| Content | Drafted by AI (Claude), checked by the owner, in all three languages |
+
+These replace the open questions on audience, test, suggestions, 7-column form, content, calendar, sign-in and
+privacy below the line "Open questions" (kept for history). Apple sign-in from the original note is moved to later.
+
+## What it needs (checked 2026-11-29)
+- **Nothing built yet:** no repo, no Lovable project, no database.
+- **Supabase:** the free plan allows two active projects per organisation. Active now: lore-dungeon-website;
+  "resultlab site" is paused. Coach would take the second free slot; reactivating Resultlab's would then need a
+  paid plan or a shared project.
+- **Big Five items in Hungarian and German:** IPIP items are public domain in English; a published, checked
+  Hungarian and German version of the 50-item set still has to be found, or translated and marked as unvalidated.
+- **Email sending** for reminders (a free tier such as Resend, or Cloudflare Email) and the sending domain's records.
+- **Sensitive data:** answers can count as health data under GDPR (special category): explicit consent, privacy
+  page, export and delete, no third-party analytics on journal pages, no AI on personal data until decided.
+- **Disclaimer:** Coach is not therapy; crisis line pointers on the journal pages.
+- **Content:** suggestion texts per Big Five result range, programme texts, all in EN/HU/DE (Claude drafts, owner checks).
+
+## Still open
+- Final domain (coach.loredungeon.com proposed) and whether it shares accounts with Lore Online later.
+- Which AI provider and model for later suggestions, and consent for sending answers to it.
+- Reminder frequency choices and default programme length.
+- Whether coaching clients can share chosen results with the owner (sharing controls) in a later version.

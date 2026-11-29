@@ -682,3 +682,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: production switched to 0.20.0 (Lore Bomber session)
 - Reported by Lore Online (Worker c11d01e5). Updated: [[lore-bomber]].
+
+## [2026-11-29] refine | Coach: first refinement, 12 decisions (knowledge session)
+- Self-service for anyone; Big Five (IPIP); rules-based suggestions, AI later; MVP = test, gratitude journal, 7-column thought record, reminders; Google + email link; private by design; EN/HU/DE; Lovable + own Supabase + Cloudflare; free. Updated: [[lore-dungeon-coach]]; new: [[coach-build-stack]].

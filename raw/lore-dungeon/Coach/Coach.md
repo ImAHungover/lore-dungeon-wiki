@@ -15,3 +15,20 @@ In Lore Dungeon Coach, you can fill out a personality test, and you can get smar
 - 
 	
 	
+
+
+## Q&A 2026-11-29
+| Question | Answer |
+|---|---|
+| Who is the first version for? | Anyone, self-service |
+| Which personality test? | Big Five, free (IPIP) |
+| Smart suggestions in version 1? | Rules now, AI later |
+| What goes into the first version? | Personality test + results, gratitude journal, 7-column thought record, reminders / schedule |
+| How do people sign in? | Google + email link |
+| How are journals and results protected? | Private by design |
+| Languages at launch? | EN / HU / DE like the site |
+| How is it built and hosted? | Lovable + own Supabase |
+| Free or paid? | Free for now |
+| Reminders? | Both (email and calendar) |
+| 7-column form? | Yes, the CBT 7-column thought record |
+| Who writes the content? | Drafted by AI, checked by me |
