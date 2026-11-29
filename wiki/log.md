@@ -672,3 +672,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: menus in columns built; bomber-ux skill (Lore Bomber session)
 - Not committed yet; review running. Updated: [[lore-bomber]].
+
+## [2026-11-29] update | Lore Bomber: 0.20.0 released, image waiting for Lore Online's switch (Lore Bomber session)
+- Updated: [[lore-bomber]].

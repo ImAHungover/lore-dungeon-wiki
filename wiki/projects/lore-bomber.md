@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-28
-version: 0.19.1
+version: 0.20.0
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -60,6 +60,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.18.0 | Co-op power-ups equal to solo for each mage, hearts kept on a retry, "please update" for old versions |
 | 0.19.0 | Twelve stages in four acts, co-op adds a runner, stage select of reached stages |
 | 0.19.1 | A deeper explosion (sound only; rules unchanged) |
+| 0.20.0 | JetBrains Mono, menus in columns, a quit frees the server at once (rules unchanged; network changed) |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -95,7 +96,7 @@ the new Hard is not play-tested yet.
 
 ## Look and sound
 - 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (released in 0.11.0): grey stone stays, many kinds of green tree and bush can be blasted. Stone Dungeon is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): many kinds of grey stone pillar and wall stay, brown wooden stores can be blasted. On both, gold, red and teal are kept for power-ups, gate and orbs.
-- Font: JetBrains Mono everywhere (bold titles, regular text), chosen by the user 2026-11-29 (committed `6ac5bb4` and pushed, not released yet; seen in the game by the user: "looks great"). Until then Uncial Antiqua (titles) and Alegreya SC (text), as in [[lore-chess]]; the Lore Dungeon website also uses JetBrains Mono.
+- Font: JetBrains Mono everywhere (bold titles, regular text), chosen by the user 2026-11-29 (released in 0.20.0; seen in the game by the user: "looks great"). Until then Uncial Antiqua (titles) and Alegreya SC (text), as in [[lore-chess]]; the Lore Dungeon website also uses JetBrains Mono.
 - Blasts: Fire and smoke from Binbun's [[stylized-explosion-fx|Stylized Explosion FX]] pack (CC0), picked 2026-11-22, released in 0.11.0. Forward+ only; OpenGL draws the older flames.
 - Skeletons killed by a blast fly apart into their own bones (picked 2026-11-22, released in 0.11.0).
 - How to keep a map readable (what stays against what can be blasted, colours kept off the board) is in the repo's `README.md`; any new piece is picked by the view from the tile, never from the rules' random numbers.
@@ -382,12 +383,19 @@ checked locally, not play-tested:
   from the client (no instant close, a 1 s fallback), `player_quit()` on the server, and a duel quit
   forfeits at once while the other mage is there (the user agreed). Add-on 0.8.0 arrived 2026-11-29 (lore-online `38e7615`);
   **built 2026-11-29 on the user's "Build it", reviewed (Opus, high: 1 major fixed, a quit with the opponent already
-  away gave the absent one the win; re-review ready), 15 checks pass; committed `fbd2704` and pushed, not released yet.** Door tests: both
+  away gave the absent one the win; re-review ready), 15 checks pass; released in 0.20.0 (2026-11-29, `421950c`), online after Lore Online's switch.** Door tests: both
   co-op players quit → report 2.1 s later. Closing the game window still counts as a lost connection. See [[lore-online]].
+
+## Release 0.20.0 (2026-11-29)
+- `421950c`, tag v0.20.0, on the user's "release it". JetBrains Mono, menus in columns, the quick leave (QL4, add-on 0.8.0).
+  Rules unchanged (scores comparable), network changed. Release review (Opus, high): ready. All channels verified
+  (GitHub, Homebrew, Scoop, itch.io, notarized Mac). Server image `bomber-0.20.0-421950c`
+  (sha256:5cbb33771c446b369684e7ca2b93aace14812d30045ed03b02620aa38f2d0f71) pushed and handed to [[lore-online]];
+  **waiting for its switch** (minimum client 0.20.0): until then 0.20.0 clients cannot play online.
 
 ## Menus in columns and the UX skill (2026-11-29)
 - The user found New Game and Settings "dizzy". A layout review (Opus, high) traced it to rows centred one by one.
-  **Built 2026-11-29, reviewed (Opus, high: 4 minor, fixed), committed `11e46ed` and pushed, not released:** New Game, Settings and Keys pad their rows (non-breaking spaces, which works
+  **Built 2026-11-29, reviewed (Opus, high: 4 minor, fixed), released in 0.20.0:** New Game, Settings and Keys pad their rows (non-breaking spaces, which works
   because JetBrains Mono is monospaced) into columns: names in one column, ‹ › fixed, » « in fixed places, Start/Back
   apart; New Game no longer moves up and down. The title, Pause and How to Play stay centred.
 - New project skill `bomber-ux` (in the repo, committed `11e46ed`): fonts, colours, menu grid rules, wording, and the
