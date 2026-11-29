@@ -103,7 +103,11 @@ the two game marks (`chess/assets/brand/lore_chess_mark.png`, `lore-bomber/asset
 traced to SVG (file uploads to Lovable are blocked from Claude's sandbox) and added as `src/assets/brand/`
 lore-dungeon-logo, lore-dungeon-mark (maze only: header and favicon), lore-chess-mark and lore-bomber-mark (amber
 spark). Fixes 2–7 sent in the same request. Done and checked the same day: logo in the hero, maze mark in the
-header, game marks on game cards and pages, plain-text nav with amber underline, one filled "Games" button, amber LIVE badge. Store screenshots still need attaching in the Lovable editor by hand.
+header, game marks on game cards and pages, plain-text nav with amber underline, one filled "Games" button, amber LIVE badge.
+**More colour (owner, 2026-11-29: "simple navigation is not enough"):** one colour per area on a black-and-white base:
+Games amber `#FFB000`, Books blue `#4DA3FF`, Toys coral `#FF5C7A`, Coach mint `#3DDC97`; Lore Chess gold `#E8C170`.
+Used for nav squares and the filled active tab, card top bars and icons, area page header strips and main buttons,
+leaderboard top 3, and a four-colour footer key. Logo stays black and white. Store screenshots still need attaching in the Lovable editor by hand.
 
 ## Open questions
 - The motto on the site: "wise things for wise people"?

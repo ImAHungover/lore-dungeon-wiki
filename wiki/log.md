@@ -654,3 +654,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Cause found for the 0.19.1 1v1 that never started: the co-op server's 2-minute abandon wait held the only Edgegap slot.
 - v1.4: a match whose players all quit ends at once; `match.waiting` `server.busy` tells a waiting room why. Reviewed (Opus, high) twice, fixed. Add-on 0.8.0 handed to Bomber (QL4: quit packet, `lore.player_quit`).
 - Web pages now use JetBrains Mono (Bomber's font), self-hosted. Worker `f64a9e26` (commit 38e7615), pushed.
+
+## [2026-11-29] update | Website: area colour system (knowledge session)
+- Owner asked for more colour; one colour per area (amber, blue, coral, mint; chess gold) added in Lovable. Updated: [[lore-dungeon-website]].
