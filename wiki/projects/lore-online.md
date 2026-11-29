@@ -102,6 +102,9 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   Bomber for QL4; room service live (Worker `f64a9e26`). The quick end needs Bomber's release + switch.
 - **Web font (2026-11-29):** the stats, sign-in, privacy and admin pages use JetBrains Mono, Bomber's font, served
   by the Worker at `/fonts/` (OFL license included, no font CDN).
+- **Production on Bomber 0.20.0 (2026-11-29):** Edgegap `bomber-0.20.0-421950c` (digest checked, test start READY in
+  9 s), clients 0.20.0+, Worker `c11d01e5`; 0.19.1's version deleted. Brings QL4: a quit ends the match at once when
+  every player quit, a duel quit forfeits at once. Not tried: a real 0.20.0 online match with a quit.
 - **The owner's Google online check (answered 2026-11-27):** online co-op match on 0.16.0 (2026-11-26 10:46 UTC,
   `completed`, 2 stages cleared), leaderboard and `/stats` rows stored; account `Lore1#1664` has Google (linked
   2026-11-23) and Discord (2026-11-26). **First friend account:** a friend's Discord account signed in 2026-11-26

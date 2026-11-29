@@ -675,3 +675,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: 0.20.0 released, image waiting for Lore Online's switch (Lore Bomber session)
 - Updated: [[lore-bomber]].
+
+## [2026-11-29] update | Lore Online: production switched to Bomber 0.20.0 (Lore Online session)
+- Edgegap `bomber-0.20.0-421950c` (digest matches Bomber's hand-over; test start READY in 9 s); `bomber-0.19.1-fc44092` deleted, `reference-0.1.0` kept.
+- `MIN_CLIENT_VERSIONS` bomber 0.20.0; Worker `c11d01e5` (commit 5216ab8). Gate checked on both hosts: 0.19.1 refused, 0.20.0 accepted. The quick quit is now live end to end; not yet seen in a real match.
