@@ -608,3 +608,9 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Created: [[lore-dungeon-coach]] — a fourth Lore Dungeon area: web app with a personality test, development surveys and journals, scheduled programmes, smart suggestions, Google/Apple sign-in.
 - Updated: [[lore-dungeon]] (areas), [[freelance-portfolio]], [[index]].
 - Flagged: Apple sign-in was dropped in Lore Online (2026-11-21); personality and journal data is sensitive (possibly health data under GDPR).
+
+## [2026-11-29] ingest | Resultlab repos and EZInventory (knowledge session)
+- Sources created: [[resultlab-repos]] (resultlabsite, open-forti-client), [[ezinventory-repo-docs]].
+- Created: [[resultlab-website]], [[openforticlient]] (1.0.0, 2026-10-20), [[ezinventory]] (0.1.0, 2026-11-08; portfolio place open).
+- Updated: [[resultlab]] (today's state; the "~/Projects/resultlab" question answered), [[freelance-portfolio]], [[overview]] (Resultlab, EZInventory, Coach), [[index]].
+- Flagged: Resultlab's site wording (AI, web, mobile, manufacturing) vs the logo tagline "IT outsourcing & more"; the site's "Q3 engagements" badge; EZInventory's place in the portfolio.

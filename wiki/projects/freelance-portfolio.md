@@ -26,6 +26,7 @@ can also earn something ([[freelancer-portfolio-note]]).
 | Group | What | Status |
 |---|---|---|
 | [[lore-dungeon]] | Knowledge brand: games, toy shop, book shop, Coach | two games released ([[lore-chess]], [[lore-bomber]]); shops and [[lore-dungeon-coach]] are ideas |
-| [[resultlab]] | IT outsourcing brand ("IT outsourcing & more") | logo concepts exist |
+| [[resultlab]] | Engineering studio: AI, web, mobile, manufacturing | [[resultlab-website]] built; [[openforticlient]] 1.0.0 released |
+| [[ezinventory]]? | Enterprise inventory and lifecycle system | 0.1.0 released; **placement in the portfolio not decided** |
 
 Supporting: [[knowledge-base]] (this wiki).

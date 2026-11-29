@@ -14,8 +14,11 @@ and enjoy, and maybe to earn something.
     for macOS, Windows and Linux; [[witchcraft-game]] is an idea. Online play on a shared
     [[multiplayer-engine]] is built in [[lore-online]] and live for Lore Bomber (co-op, 1v1, Discord and Google accounts); Lore Chess online is next.
   - [[lore-dungeon-toy-shop]]
+  - [[lore-dungeon-coach]]: web app idea for personality tests, development surveys and journals
   - [[lore-dungeon-book-shop]]: psychology, software, AI; Hungarian and English
-- **[[resultlab]]** — an IT outsourcing brand ("IT outsourcing & more"); logo concepts exist.
+- **[[resultlab]]** — an engineering studio for AI, web, mobile and manufacturing software: the
+  [[resultlab-website]] is built and [[openforticlient]] 1.0.0 is released.
+- **[[ezinventory]]** — an enterprise inventory and lifecycle system (0.1.0); its place in the portfolio is open.
 
 ## How this wiki works
 I add sources to `raw/`; the LLM turns them into interlinked pages in `wiki/` following
