@@ -660,3 +660,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Website: Software area (mobile, web, AI) added (knowledge session)
 - Fifth area with its own page and enquiry form. Updated: [[lore-dungeon-website]].
+
+## [2026-11-29] decision | Website hosting: Cloudflare Workers + own Supabase, free tier (knowledge session)
+- Supabase project created with the schema; Lovable prepared wrangler.jsonc and DEPLOY.md. Owner connects GitHub and Cloudflare. Updated: [[lore-dungeon-website]].

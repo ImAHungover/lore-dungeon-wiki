@@ -112,7 +112,18 @@ leaderboard top 3, and a four-colour footer key. Logo stays black and white.
 available): custom mobile apps, web apps and AI solutions built to order. Page `/$lang/software` with three service
 blocks, a four-step "how we work" (talk, plan, build, run), a link to the games as own work, and an enquiry form stored
 in the Lovable Cloud table `software_enquiries` (insert only, no public read). No invented clients or prices.
-Open: who answers enquiries and how they are notified; how this relates to [[resultlab-website]]. Store screenshots still need attaching in the Lovable editor by hand.
+Open: who answers enquiries and how they are notified; how this relates to [[resultlab-website]].
+
+## Hosting (decided 2026-11-29: completely free tier)
+Owner's choice: **Cloudflare Workers (free) for the site, own Supabase (free) for the data**; Lovable stays the editor.
+- Supabase project `lore-dungeon-website` (ref `fwktynkvgnescqnzskdy`, eu-central-1, https://fwktynkvgnescqnzskdy.supabase.co),
+  created 2026-11-29 with the two schema files (waiting list, software enquiries). No data moved (only test entries existed).
+- The code already reads `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` at run time; Lovable added `wrangler.jsonc`
+  (Worker `lore-dungeon-website`, `.output/server/index.mjs`, assets `.output/public`, nodejs_compat) and `DEPLOY.md`.
+- Path: Lovable → GitHub sync → Cloudflare Workers Builds (build `npm run build`, deploy `npx wrangler deploy`) →
+  custom domains loredungeon.com and www (online.loredungeon.com untouched).
+- Lovable preview keeps using Lovable Cloud; every new schema file must also be applied to the production Supabase.
+- Risk: free Supabase projects pause after a week of too little database activity; a quiet waiting list could pause it. Store screenshots still need attaching in the Lovable editor by hand.
 
 ## Open questions
 - The motto on the site: "wise things for wise people"?
