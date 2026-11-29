@@ -576,3 +576,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: a much deeper explosion built, uncommitted; stale stage-select lines fixed (Lore Bomber session)
 - [[lore-bomber]]: new section "A much deeper explosion" (trial C, built on main, not released). The 12-stage section and the old stage-select line now say it was released in 0.19.0 and the plan committed in `462b987`.
+
+## [2026-11-29] update | Lore Bomber: the user switched the deeper explosion from trial C to B (Lore Bomber session)
+- [[lore-bomber]] "A much deeper explosion" now describes B; still uncommitted in the repo, not released.

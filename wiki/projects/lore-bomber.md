@@ -364,11 +364,10 @@ checked locally, not play-tested:
   first play (contract allows 20 stages, no change).
 
 ## A much deeper explosion (2026-11-29)
-- The user asked for "much much deeper" blasts and picked trial C of four. Two sub-bass thumps (one
-  sinking to 22 Hz), a long low rumble, less crunch and crackle, 2.6 s instead of 1.7 s; more
-  drive so laptop speakers still carry it. Built on main (`scripts/view/sfx.gd`), uncommitted,
+- The user asked for "much much deeper" blasts, tried trial C (two thumps to 22 Hz, 2.6 s) in the
+  game, then picked B: one thump from 85 Hz (was 120) sinking to 26 Hz, a darker roar, quieter
+  crunch and crackle, 2.0 s instead of 1.7 s. Built on main (`scripts/view/sfx.gd`), uncommitted,
   not released. Sound only: rules and online unchanged, though shipping it is still a new version.
-  Not yet heard in the game: a long chain of blasts may turn to mush.
 
 ## Open questions
 - Leaving early: when everyone leaves the room mid-match, the server still waits the 2-minute
