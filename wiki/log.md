@@ -649,3 +649,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Lore Bomber: JetBrains Mono seen in the game, "looks great" (Lore Bomber session)
 - Updated: [[lore-bomber]].
+
+## [2026-11-29] update | Lore Online: contract v1.4 (quick quit), add-on 0.8.0, web font (Lore Online session)
+- Cause found for the 0.19.1 1v1 that never started: the co-op server's 2-minute abandon wait held the only Edgegap slot.
+- v1.4: a match whose players all quit ends at once; `match.waiting` `server.busy` tells a waiting room why. Reviewed (Opus, high) twice, fixed. Add-on 0.8.0 handed to Bomber (QL4: quit packet, `lore.player_quit`).
+- Web pages now use JetBrains Mono (Bomber's font), self-hosted. Worker `f64a9e26` (commit 38e7615), pushed.

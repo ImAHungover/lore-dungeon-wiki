@@ -94,6 +94,14 @@ next to the two game sessions. Steps and actions for all three sessions are belo
 - **Production on Bomber 0.19.1 (2026-11-29):** Edgegap `bomber-0.19.1-fc44092` (digest checked, test start READY in
   9 s), clients 0.19.1+, Worker `db4ea448`; 0.19.0's version deleted. Sound only, but the server accepts only its own
   game version, so every Bomber release, a patch too, needs the switch. Not tried: a real 0.19.x online match.
+- **0.19.1 tested live (2026-11-29):** co-op worked (stored, 300 points), but the 1v1 right after never started: the
+  co-op server waited the 2-minute abandon rule after both players quit, holding the only Edgegap slot.
+- **Quick quit, contract v1.4 (2026-11-29, plan `docs/quick-leave-plan.md`, approved):** every player quits on
+  purpose → the match ends `abandoned` at once; the room says `match.waiting` `server.busy` while another match holds
+  the server. Add-on 0.8.0 (`player_quit`, panel text EN/HU; also fixes a seat-replace leak) pushed and handed to
+  Bomber for QL4; room service live (Worker `f64a9e26`). The quick end needs Bomber's release + switch.
+- **Web font (2026-11-29):** the stats, sign-in, privacy and admin pages use JetBrains Mono, Bomber's font, served
+  by the Worker at `/fonts/` (OFL license included, no font CDN).
 - **The owner's Google online check (answered 2026-11-27):** online co-op match on 0.16.0 (2026-11-26 10:46 UTC,
   `completed`, 2 stages cleared), leaderboard and `/stats` rows stored; account `Lore1#1664` has Google (linked
   2026-11-23) and Discord (2026-11-26). **First friend account:** a friend's Discord account signed in 2026-11-26
