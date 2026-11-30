@@ -721,3 +721,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-30] update | Stats pages tracker refreshed, morning (Morning status session)
 - Header date 2026-11-30. Add-on 0.7.1 row set to done (in add-on 0.8.0, Bomber 0.20.0); friends test, 0.19.0 match and later-starts rows updated. New rows: quick quit (done), a 0.20.0 co-op-quit-then-1v1 check for the owner (to do), web font (done), Lore Dungeon account A3 for /stats (in progress).
+
+## [2026-11-30] update | Coach: C3 Big Five test built (Coach session)
+- Test (5 pages, stored only when finished), results with bands, history with language and HU/DE not-validated notes; reviewed by coach-reviewer (Opus, high): fixed, then ready. Not committed in the Coach repo yet. Updated: [[lore-dungeon-coach]].
