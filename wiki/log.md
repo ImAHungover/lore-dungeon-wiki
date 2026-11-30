@@ -706,3 +706,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-29] update | Coach C1 done (Coach session)
 - Coach signs in with the Lore Dungeon account (contract v1.5 §13): dev stub, ES256 token checks, 1-day sessions with sva, sign-out through Lore Online's logout, Coach's own consent, settings; independently reviewed; tested end to end against Lore Online's local A2. Repo pushed to GitHub (ImAHungover/lore-coach). Updated: [[lore-dungeon-coach]].
+
+## [2026-11-30] update | Coach C2 done (Coach session)
+- My data: JSON export, printable page, delete Coach data; `/api/lore-events` (app.data_delete, account.deleted, account.signed_out) tested with stub-signed events; hourly clean-up in one 15-minute cron; independently reviewed. Next C3 (Big Five test). Updated: [[lore-dungeon-coach]].
