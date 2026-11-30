@@ -709,3 +709,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-30] update | Coach C2 done (Coach session)
 - My data: JSON export, printable page, delete Coach data; `/api/lore-events` (app.data_delete, account.deleted, account.signed_out) tested with stub-signed events; hourly clean-up in one 15-minute cron; independently reviewed. Next C3 (Big Five test). Updated: [[lore-dungeon-coach]].
+
+## [2026-11-30] update | Coach: workflow skills taken over from Lore Bomber (Coach session)
+- coach-code, coach-ux, coach-review (coach-reviewer on Opus, high effort), coach-release, coach-docs in the Coach repo; commit, push and deploy now wait for the owner's word, as in Lore Bomber. Not yet committed in the Coach repo.
