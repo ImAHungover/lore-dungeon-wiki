@@ -712,3 +712,12 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-30] update | Coach: workflow skills taken over from Lore Bomber (Coach session)
 - coach-code, coach-ux, coach-review (coach-reviewer on Opus, high effort), coach-release, coach-docs in the Coach repo; commit, push and deploy now wait for the owner's word, as in Lore Bomber. Not yet committed in the Coach repo.
+
+## [2026-11-30] update | Morning check (Morning status session)
+- Since yesterday's runs the sessions logged: Lore Bomber 0.19.1 (deeper explosion), JetBrains Mono, menus in columns and quick quit, released as 0.20.0; Lore Online the quick quit (contract v1.4, add-on 0.8.0), the web font and switches to 0.19.1 and 0.20.0; the knowledge session the website, Coach and the one-account decision; the Coach session C0–C2. No new raw notes.
+- Not yet recorded, now ingested: Lore Online's account slices (plan A0–A8 and contract v1.5 approved, A1 done, A2 and A4 built; 10 commits not pushed, nothing deployed, later A4 changes uncommitted). New: [[lore-online-account-plan]]. Updated: [[lore-online]], [[one-lore-dungeon-account]], [[stats-pages]] (0.19.1 live test, quick quit on 0.20.0, web font, A3), [[index]].
+- Lore Chess: `8e37863` (JetBrains Mono, Bomber's menu columns; pushed, not released, still 1.11.0) added to [[lore-chess]].
+- Stale, not changed: the Coach session's last entry says its workflow skills are not yet committed; they are (`ec534a4`, pushed). Bomber's roadmap still has "Copy add-on 0.7.1" open, though 0.20.0 ships add-on 0.8.0, which includes 0.7.1.
+
+## [2026-11-30] update | Stats pages tracker refreshed, morning (Morning status session)
+- Header date 2026-11-30. Add-on 0.7.1 row set to done (in add-on 0.8.0, Bomber 0.20.0); friends test, 0.19.0 match and later-starts rows updated. New rows: quick quit (done), a 0.20.0 co-op-quit-then-1v1 check for the owner (to do), web font (done), Lore Dungeon account A3 for /stats (in progress).

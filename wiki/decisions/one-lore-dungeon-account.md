@@ -6,8 +6,8 @@ tags: [architecture, accounts, privacy]
 status: accepted
 lang: en
 created: 2026-11-29
-updated: 2026-11-29
-sources: ["[[coach-note]]"]
+updated: 2026-11-30
+sources: ["[[coach-note]]", "[[lore-online-account-plan]]"]
 related: ["[[lore-online]]", "[[lore-dungeon-coach]]", "[[lore-dungeon-website]]"]
 supersedes: ["[[coach-build-stack]]"]
 ---
@@ -33,6 +33,9 @@ Option 3: **Lore Online becomes the Lore Dungeon account service and everything 
 | Coach | Built by a Claude Code session in a new repo (Workers + D1), at coach.loredungeon.com |
 | Website data | Waiting list and enquiries move to Lore Online; the website's Supabase project is retired afterwards |
 | Existing accounts | Game accounts (e.g. `Lore1#1664`) become Lore Dungeon accounts; guests stay game-only until they sign in; Coach is opt-in on first use |
+
+## Progress
+- 2026-11-30: Lore Online's plan A0–A8 approved; A1, A2, A4 built locally, not deployed ([[lore-online-account-plan]]).
 
 ## Design rules
 - **Shared identity, separate data:** the account holds identity only; each app keeps its own D1 database keyed by

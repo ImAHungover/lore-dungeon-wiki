@@ -76,6 +76,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[admin-stats-note]] — admin page stats with diagrams: players, reports, matches, usage, time
 - [[individual-stats-note]] — personal stats page after login: matches, deaths per map/stage, scores, rank, time
 - [[lore-online-repo-docs]] — Lore Online repo docs: protocol v1, free-tier check, Step 1 at S8 (deployed)
+- [[lore-online-account-plan]] — Lore Online repo, 2026-11-30: account plan A0–A8 approved, A1 done, A2 and A4 built, not pushed or deployed
 - [[lore-online-repo-docs-2026-11-24]] — Lore Online repo, 2026-11-24: stats UX redesign deployed, contract v1.3, privacy policy, switches to Bomber 0.14.0–0.15.0
 - [[lore-chess-repo-docs]] — Lore Chess repo docs at v1.11.0
 - [[resultlab-logo-concepts]] — Resultlab logo sheets and 3D render

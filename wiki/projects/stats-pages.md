@@ -6,8 +6,8 @@ tags: [online, web, stats]
 status: done
 lang: en
 created: 2026-11-22
-updated: 2026-11-29
-sources: ["[[admin-stats-note]]", "[[individual-stats-note]]", "[[lore-online-repo-docs-2026-11-24]]"]
+updated: 2026-11-30
+sources: ["[[admin-stats-note]]", "[[individual-stats-note]]", "[[lore-online-repo-docs-2026-11-24]]", "[[lore-online-account-plan]]"]
 related: ["[[multiplayer-engine]]"]
 uses: []
 depends_on: ["[[lore-online]]"]
@@ -134,6 +134,13 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
 - **Later starts not on the stats pages (Bomber 0.19.0, Lore Bomber's plan D4/D5):** an offline game started from a later
   stage with stage select is not uploaded (contract §5.6 refuses a death past "stages cleared + 1"), and online co-op
   always starts on stage 1; changing either needs a contract change in Lore Online ([[lore-bomber]]).
+- **Bomber 0.19.1 live test (2026-11-29):** a co-op match stored (300 points); the 1v1 right after never started
+  because the co-op server held the only Edgegap slot. **Fixed by quick quit** (contract v1.4, add-on 0.8.0), live
+  with **Bomber 0.20.0** since 2026-11-29 evening (Worker `c11d01e5`). Not seen yet: a real 0.20.0 match with a quit,
+  an online 1v1 on 0.16.x+ ([[lore-online]], [[lore-bomber]]).
+- **Web font (2026-11-29):** `/stats` and `/admin/stats` use JetBrains Mono, served by the Worker.
+- **Lore Dungeon account (planned, not deployed):** A3 moves `/stats` onto the shared account browser session
+  ([[lore-online-account-plan]]).
 - Privacy policy 2026-11-24 now names "stages cleared"; contract v1.3 allows stages up to 20 (Bomber 0.15.0's seven stages).
 - Bomber 0.14.0 (2026-11-24) fixed the `disconnected` flag and redesigned its in-game Scores and stats pages ([[lore-bomber]]).
 

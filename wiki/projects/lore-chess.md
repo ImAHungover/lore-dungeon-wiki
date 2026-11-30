@@ -6,7 +6,7 @@ tags: [games, released]
 status: stable
 lang: en
 created: 2026-11-04
-updated: 2026-11-17
+updated: 2026-11-30
 version: 1.11.0
 repo: "~/Projects/lore-dungeon/chess"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-chess-repo-docs]]", "[[chess-note]]"]
@@ -29,6 +29,9 @@ board or in a 3D dungeon where pieces fight on every capture. **Released; curren
 - Stats screen: game rating with ranks Squire, Knight, Champion, Warlord, Lich King; record by
   level and clock; streaks; special moves.
 - Same fonts and living menu as [[lore-bomber]] (1.11.0).
+- **JetBrains Mono and Bomber's menu columns (2026-11-29, `8e37863`, pushed, not released):** JetBrains Mono everywhere
+  (Alegreya SC and Uncial Antiqua removed), main menu follows Lore Bomber's menu rules (gold » « marks, fixed widths,
+  keys and gamepad work at once). Still version 1.11.0.
 - Builds for Macs, Windows, Linux through the [[lore-dungeon-release-pipeline]].
 
 ## How it is built
