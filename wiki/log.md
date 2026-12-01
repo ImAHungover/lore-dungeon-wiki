@@ -724,3 +724,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-11-30] update | Coach: C3 Big Five test built (Coach session)
 - Test (5 pages, stored only when finished), results with bands, history with language and HU/DE not-validated notes; reviewed by coach-reviewer (Opus, high): fixed, then ready. Not committed in the Coach repo yet. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-01] update | Morning check (Morning status session)
+- Since yesterday's run the sessions logged only Coach C3 (Coach session). No new raw notes. Lore Chess (1.11.0) and Lore Bomber (0.20.0): no new commits.
+- Not yet recorded, now ingested: Lore Online A4 review fixes (`810dee2`), admin Delete player sends events at once (`0322574`, found by Coach's test), **A3 account page built and reviewed** (`fae81ca`, `a48a351`; `/stats` accepts the account session). 13 commits ahead of origin, nothing deployed. Updated: [[lore-online]], [[lore-online-account-plan]], [[stats-pages]], [[one-lore-dungeon-account]].
+- Stale, not changed: the Coach session's C3 entry says "not committed in the Coach repo yet"; it is (`6dc6a70`, pushed).

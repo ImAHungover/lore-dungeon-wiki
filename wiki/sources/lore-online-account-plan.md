@@ -6,7 +6,7 @@ tags: [source, repo, accounts]
 status: stable
 lang: en
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 raw: "~/Projects/lore-dungeon/lore-online/docs/account-plan.md"
 sources: []
 related: ["[[lore-online]]", "[[one-lore-dungeon-account]]", "[[lore-online-repo-docs-2026-11-24]]"]
@@ -32,7 +32,11 @@ The Lore Online session logged its quick-quit, font and 0.20.0 switch work in th
 - **A4 built** (`b858d77`, 2026-11-30 07:27): signed app-events outbox (migration 0009) on Delete my data,
   inactivity, admin deletion, per-app delete and sign out everywhere; retried with back-off, given up after 7 days
   with an owner alert. The plan header lists review fixes; further changes to A4 files are **uncommitted**.
-- **Not done:** A3 (`/account` page; `/stats` will use the same session), A5 (website forms API), A6 (one privacy
+- **Update 2026-12-01 (morning status session; commits `810dee2`, `0322574`, `fae81ca`, `a48a351`):** A4 review
+  fixes committed; admin Delete player sends events at once (found by Coach's test); **A3 built** (`/account` page,
+  `/stats` accepts the account session), Opus (high) review: 2 medium, 7 low, fixed. 13 commits ahead of origin, not
+  deployed. The bullets below are as of 2026-11-30 morning.
+- **Not done (2026-11-30):** A3 (`/account` page; `/stats` will use the same session), A5 (website forms API), A6 (one privacy
   policy), A7 (docs), A8 (release: secrets, migration, deploy).
 - **Waiting on the owner:** `main` is **10 commits ahead of origin** (not pushed); nothing of A1–A4 is deployed.
   `docs/request-2026-11-29-lore-dungeon-account.md` and `docs/request-2026-11-26-google-online-check.md` are untracked.

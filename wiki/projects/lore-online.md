@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-11-30
+updated: 2026-12-01
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-online-repo-docs-2026-11-24]]", "[[lore-online-account-plan]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -117,8 +117,13 @@ Delete my data per app and for everything, and an API for the website's waiting 
 `docs/request-2026-11-29-lore-dungeon-account.md`.
 - **Build (2026-11-29/30, from the repo; [[lore-online-account-plan]]):** plan A0–A8 and contract v1.5 §13 approved
   by the owner; A1 done (ES256 keys, JWKS), A2 built (`/v1/oauth/authorize`, `/token`, `/logout`, consent pages),
-  A4 built (signed app-events outbox); each reviewed (Opus, high) and fixed. Not pushed (10 commits ahead), not
-  deployed; later A4 changes uncommitted. Next: A3 account page, A5 website forms, A6 policy, A8 release.
+  A4 built (signed app-events outbox); each reviewed (Opus, high) and fixed. Next: A3 account page, A5 website forms, A6 policy, A8 release.
+- **2026-11-30 (from the repo):** A4 review fixes committed (`810dee2`); the admin's Delete player now sends app
+  events at once, one `account.deleted` per account (`0322574`, found by Coach's test); **A3 built** — `/account`
+  (sign-in, link Discord/Google, apps, per-app delete, sign out here/everywhere, Delete everything after a sign-in in
+  the last 10 minutes; `/stats` accepts the account session) (`fae81ca`), reviewed (Opus, high) and fixed (`a48a351`).
+  `main` is **13 commits ahead of origin** (not pushed), nothing of A1–A4 deployed. Later: retire `/stats`' own sign-in.
+  Next: A5 website forms, A6 policy, A7 docs, A8 release.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |
