@@ -729,3 +729,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Since yesterday's run the sessions logged only Coach C3 (Coach session). No new raw notes. Lore Chess (1.11.0) and Lore Bomber (0.20.0): no new commits.
 - Not yet recorded, now ingested: Lore Online A4 review fixes (`810dee2`), admin Delete player sends events at once (`0322574`, found by Coach's test), **A3 account page built and reviewed** (`fae81ca`, `a48a351`; `/stats` accepts the account session). 13 commits ahead of origin, nothing deployed. Updated: [[lore-online]], [[lore-online-account-plan]], [[stats-pages]], [[one-lore-dungeon-account]].
 - Stale, not changed: the Coach session's C3 entry says "not committed in the Coach repo yet"; it is (`6dc6a70`, pushed).
+
+## [2026-12-01] update | Stats pages tracker refreshed, morning (Morning status session)
+- Header date 2026-12-01. Account row (A3 built, 13 commits not pushed, nothing deployed) and the Bomber Google-check row updated. New row: retire the stats page's own older sign-in once the account session is live (to do).
