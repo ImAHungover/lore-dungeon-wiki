@@ -740,3 +740,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-12-02] update | Lore Online: the Lore Dungeon account and website forms deployed (Lore Online session)
 - Worker `3d558f43` live: JWKS, `/v1/oauth/*`, `/account`, app events, the website forms (`/v1/site/*`, Turnstile on) and the new privacy policy (EN/HU/DE, 2026-12-02; the games show the policy notice). Migrations 0008–0010 applied; the owner set the signing key and the Turnstile secret.
 - Next: a real account sign-in; the website switches its forms to `/v1/site/*` (contract §14), then Supabase is retired; Coach's client secret and privacy section when Coach opens.
+
+## [2026-12-02] update | Lore Online: hand-off for the website's forms (Lore Online session)
+- What the site must change to use Lore Online's forms (Turnstile site key, endpoints, manage link in the URL fragment, error texts, privacy link) and the checks before retiring Supabase: `~/Projects/lore-dungeon/lore-online/docs/website-forms-handoff.md`. For the session that builds the site.
