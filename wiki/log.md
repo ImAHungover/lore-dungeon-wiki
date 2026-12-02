@@ -732,3 +732,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-01] update | Stats pages tracker refreshed, morning (Morning status session)
 - Header date 2026-12-01. Account row (A3 built, 13 commits not pushed, nothing deployed) and the Bomber Google-check row updated. New row: retire the stats page's own older sign-in once the account session is live (to do).
+
+## [2026-12-02] update | Lore Online: website forms, one privacy policy, docs (Lore Online session)
+- A5 (website waiting list and enquiries, contract §14 v1.6), A6 (one privacy policy EN/HU/DE, approved by the owner; record of processing) and A7 (docs) built and reviewed. Waiting list kept 24 months after joining (owner). Coach's full privacy section staged until Coach opens.
+- Not pushed (23 commits ahead), not deployed. Next: A8 release.

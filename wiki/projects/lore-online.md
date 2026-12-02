@@ -124,6 +124,13 @@ Delete my data per app and for everything, and an API for the website's waiting 
   the last 10 minutes; `/stats` accepts the account session) (`fae81ca`), reviewed (Opus, high) and fixed (`a48a351`).
   `main` is **13 commits ahead of origin** (not pushed), nothing of A1–A4 deployed. Later: retire `/stats`' own sign-in.
   Next: A5 website forms, A6 policy, A7 docs, A8 release.
+- **2026-12-02 (from the repo):** **A5 built** — the website's waiting list and enquiries on Lore Online (contract
+  §14, v1.6; CORS for loredungeon.com, Turnstile, hashed manage token in a header, admin `/admin/site` with CSV, kept
+  24 months after joining, the owner's choice). **A6** — one short privacy policy (EN original, HU, DE at
+  `/privacy?lang=`) and a record of processing, **approved by the owner**; Coach's approved section (full version) is
+  staged for when Coach opens. **A7** docs done. Each slice reviewed (Opus, high) and fixed. `main` is **23 commits
+  ahead of origin**, nothing of the account work deployed. **Next: A8 release** (deploy, the owner's secrets: signing
+  key, Turnstile, Coach's client secret; the website switches its forms; Supabase retired after).
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |
