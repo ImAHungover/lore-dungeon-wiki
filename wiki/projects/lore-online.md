@@ -131,6 +131,8 @@ Delete my data per app and for everything, and an API for the website's waiting 
   staged for when Coach opens. **A7** docs done. Each slice reviewed (Opus, high) and fixed. `main` is **23 commits
   ahead of origin**, nothing of the account work deployed. **Next: A8 release** (deploy, the owner's secrets: signing
   key, Turnstile, Coach's client secret; the website switches its forms; Supabase retired after).
+- **2026-12-02: deployed** (Worker `3d558f43`): the account for other sites, the account page, app events, the website
+  forms (Turnstile on) and the new privacy policy. Waiting: the website's switch to `/v1/site/*`, then Supabase retired.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |

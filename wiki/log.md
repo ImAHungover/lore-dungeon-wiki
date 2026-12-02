@@ -736,3 +736,7 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-12-02] update | Lore Online: website forms, one privacy policy, docs (Lore Online session)
 - A5 (website waiting list and enquiries, contract §14 v1.6), A6 (one privacy policy EN/HU/DE, approved by the owner; record of processing) and A7 (docs) built and reviewed. Waiting list kept 24 months after joining (owner). Coach's full privacy section staged until Coach opens.
 - Not pushed (23 commits ahead), not deployed. Next: A8 release.
+
+## [2026-12-02] update | Lore Online: the Lore Dungeon account and website forms deployed (Lore Online session)
+- Worker `3d558f43` live: JWKS, `/v1/oauth/*`, `/account`, app events, the website forms (`/v1/site/*`, Turnstile on) and the new privacy policy (EN/HU/DE, 2026-12-02; the games show the policy notice). Migrations 0008–0010 applied; the owner set the signing key and the Turnstile secret.
+- Next: a real account sign-in; the website switches its forms to `/v1/site/*` (contract §14), then Supabase is retired; Coach's client secret and privacy section when Coach opens.
