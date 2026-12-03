@@ -761,3 +761,4 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-12-03] update | Coach: C5 gratitude journal and encryption (Coach session)
 - Journal per day with edit/delete and day navigation; journal text encrypted (AES-GCM, HKDF per account, `v1:` values); export decrypts and marks unreadable rows. Reviewed by coach-reviewer (Opus, high): fixed, then ready. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
 - Later: deployed (Worker `0f0f9bdd`), checked live on both hosts (system font, no @font-face, no font-src, `/fonts` 404), pushed. Updated: [[lore-online]], [[stats-pages]].
+- The owner signed in on `/account` again after the deploy: works with the system font.
