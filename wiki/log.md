@@ -774,3 +774,4 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C9 email reminders (Coach session)
 - Email reminders: confirmed address (double opt-in, encrypted), 15-minute cron sender, one-click unsubscribe, programme-day reminders. Q1 decided by the owner: Cloudflare Email Sending on Workers Paid (upgrade before go-live), no new processor. Reviewed by coach-reviewer (Opus, high): fixed, then ready. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
+- Coach C10: Coach's production client secret made (owner's file `~/.lore-online/coach-client-secret.txt`, never printed), its hash in `env.production` ACCOUNT_CLIENTS (`3081046`), deployed as Worker `b89297c9`, checked live (the real secret passes the client check, a wrong one gets 401), pushed. Coach's own go-live (C11) sets the secret in Coach.
