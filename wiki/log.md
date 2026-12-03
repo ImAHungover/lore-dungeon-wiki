@@ -778,3 +778,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C10 real Lore Online sign-in (Coach session)
 - Sign-in, sign-out, silent sign-in and the app events (signed out everywhere, delete my data) tested against Lore Online's current code locally; Coach's production client secret made and deployed by the Lore Online session. Reviewed by coach-reviewer (Opus, high): ready after minor fixes (sign-in rate limit, consent after a deletion, fail closed on missing config). Rate-limit namespace_id 1001 is Coach's. Production sign-in waits for C11. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-03] update | Coach: slice C10a planned (Coach session)
+- UX review of Coach's signed-in pages: the home was a row of buttons with no status. Designed a Today dashboard, month calendar, history with filters, read-only entry views with previous/next, and top-bar / phone-tab navigation (Figma drafts, then a working trial with sample data). The owner made it slice C10a before go-live (C11). Nothing new stored. Updated: [[lore-dungeon-coach]].
