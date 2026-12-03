@@ -757,3 +757,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Lore Online web pages back to the system font (Lore Online session)
 - The owner found the system font easier to read: JetBrains Mono and `/fonts/` removed (`ef0b19e`, review fixes `bde5b0d`), committed locally, not pushed or deployed. Updated: [[lore-online]], [[stats-pages]].
+
+## [2026-12-03] update | Coach: C5 gratitude journal and encryption (Coach session)
+- Journal per day with edit/delete and day navigation; journal text encrypted (AES-GCM, HKDF per account, `v1:` values); export decrypts and marks unreadable rows. Reviewed by coach-reviewer (Opus, high): fixed, then ready. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
