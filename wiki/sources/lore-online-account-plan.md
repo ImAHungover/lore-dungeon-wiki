@@ -6,7 +6,7 @@ tags: [source, repo, accounts]
 status: stable
 lang: en
 created: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-03
 raw: "~/Projects/lore-dungeon/lore-online/docs/account-plan.md"
 sources: []
 related: ["[[lore-online]]", "[[one-lore-dungeon-account]]", "[[lore-online-repo-docs-2026-11-24]]"]
@@ -36,6 +36,16 @@ The Lore Online session logged its quick-quit, font and 0.20.0 switch work in th
   fixes committed; admin Delete player sends events at once (found by Coach's test); **A3 built** (`/account` page,
   `/stats` accepts the account session), Opus (high) review: 2 medium, 7 low, fixed. 13 commits ahead of origin, not
   deployed. The bullets below are as of 2026-11-30 morning.
+- **Update 2026-12-03 (morning status session; commits `03d026b` → `5f8ccfd`):** A5–A7 built and reviewed, A6 policy
+  approved by the owner; **A8 deployed 2026-12-02** (Worker `3d558f43`, migrations 0008–0010, signing key and Turnstile
+  secret set by the owner); **the owner signed in on `/account` — works** (`1d428fa`); `main` is pushed (even with
+  origin). Not yet: a real form post from loredungeon.com (A8 step 5); the site's changes are in
+  `docs/website-forms-handoff.md` (`5f8ccfd`).
+
+> [!warning] Stale text in the repo plan
+> `docs/account-plan.md` "A8 release steps" still has the pre-release line "Production today: … migrations 0008–0010
+> not applied; no `ACCOUNT_SIGNING_KEYS` or `TURNSTILE_SECRET`" right under the "Done 2026-12-02" note. The Done note
+> and the commits say the release happened. Left for the Lore Online session to fix.
 - **Not done (2026-11-30):** A3 (`/account` page; `/stats` will use the same session), A5 (website forms API), A6 (one privacy
   policy), A7 (docs), A8 (release: secrets, migration, deploy).
 - **Waiting on the owner:** `main` is **10 commits ahead of origin** (not pushed); nothing of A1–A4 is deployed.

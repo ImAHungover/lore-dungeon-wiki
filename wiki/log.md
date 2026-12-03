@@ -746,3 +746,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C4 suggestions built, privacy section approved (Coach session)
 - Suggestions on the results page from the owner's draft Markdown (strict build, fingerprint test); reviewed by coach-reviewer (Opus, high): fixed, then ready. Coach's section of the shared privacy policy approved by the owner (full version) on 2026-12-02 and staged by Lore Online until Coach opens. C4 not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-03] update | Morning check (Morning status session)
+- Since yesterday's run the sessions logged: Lore Online A5–A7, the A8 deploy (Worker `3d558f43`) and the website-forms hand-off; Coach C4 and its privacy section. No new raw notes. Lore Chess (1.11.0) and Lore Bomber (0.20.0): no new commits.
+- Not yet recorded, now ingested: the owner's sign-in on `/account` works (`1d428fa`); Lore Online `main` is pushed (even with origin); the account session is live on `/stats`; the website's forms switch is still open. Updated: [[lore-online-account-plan]], [[lore-online]], [[stats-pages]], [[one-lore-dungeon-account]], [[lore-dungeon-website]], [[index]].
+- Stale, not changed: Lore Online's `docs/account-plan.md` "A8 release steps" still says production has migrations 0008–0010 not applied and no signing key or Turnstile secret, under the note that they were done (warning added on [[lore-online-account-plan]]). The Coach session's C4 entry says C4 is not committed; still true (10 files modified in the Coach repo).

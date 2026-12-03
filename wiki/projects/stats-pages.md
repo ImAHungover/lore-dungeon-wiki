@@ -6,7 +6,7 @@ tags: [online, web, stats]
 status: done
 lang: en
 created: 2026-11-22
-updated: 2026-12-01
+updated: 2026-12-03
 sources: ["[[admin-stats-note]]", "[[individual-stats-note]]", "[[lore-online-repo-docs-2026-11-24]]", "[[lore-online-account-plan]]"]
 related: ["[[multiplayer-engine]]"]
 uses: []
@@ -142,6 +142,8 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
 - **Lore Dungeon account (A3 built 2026-11-30, not deployed):** `/stats` accepts the shared account browser session
   (`lore_account`) from the new `/account` page; its own older sign-in still works and is to be retired later; signing
   out on `/stats` also ends the account session in that browser ([[lore-online-account-plan]]).
+- **Account session live (2026-12-02, Worker `3d558f43`):** A3 went live with the A8 release; the owner's sign-in on
+  `/account` works. `/stats`' own older sign-in is still on and still to be retired ([[lore-online]]).
 - Privacy policy 2026-11-24 now names "stages cleared"; contract v1.3 allows stages up to 20 (Bomber 0.15.0's seven stages).
 - Bomber 0.14.0 (2026-11-24) fixed the `disconnected` flag and redesigned its in-game Scores and stats pages ([[lore-bomber]]).
 

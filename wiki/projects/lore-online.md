@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-12-01
+updated: 2026-12-03
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-online-repo-docs-2026-11-24]]", "[[lore-online-account-plan]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -133,6 +133,9 @@ Delete my data per app and for everything, and an API for the website's waiting 
   key, Turnstile, Coach's client secret; the website switches its forms; Supabase retired after).
 - **2026-12-02: deployed** (Worker `3d558f43`): the account for other sites, the account page, app events, the website
   forms (Turnstile on) and the new privacy policy. Waiting: the website's switch to `/v1/site/*`, then Supabase retired.
+- **2026-12-02 evening (from the repo, `1d428fa`, `5f8ccfd`):** the owner signed in on `/account` — works. `main` is
+  pushed (even with origin). Still to check: a real form post from loredungeon.com (A8 step 5); hand-off for the site
+  in `docs/website-forms-handoff.md` ([[lore-online-account-plan]]).
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |

@@ -6,7 +6,7 @@ tags: [web, brand]
 status: draft
 lang: en
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 sources: ["[[website-note]]"]
 related: ["[[lore-online]]", "[[stats-pages]]"]
 uses: []
@@ -137,3 +137,6 @@ Owner's choice: **Cloudflare Workers (free) for the site, own Supabase (free) fo
 Per [[one-lore-dungeon-account]]: the waiting list and software enquiries move to Lore Online (Cloudflare D1); the
 website keeps Lovable and calls Lore Online over HTTPS; the Supabase project `lore-dungeon-website` is retired once
 the move works. Until then it stays in use.
+- 2026-12-02: Lore Online's side is live (`/v1/site/*`, Turnstile on). What the site must change (Turnstile site key,
+  endpoints, manage link after `#`, error texts, privacy link) is in Lore Online's `docs/website-forms-handoff.md`
+  ([[lore-online]]). The site has not switched yet; Supabase is still in use.

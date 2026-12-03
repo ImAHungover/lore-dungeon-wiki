@@ -6,7 +6,7 @@ tags: [architecture, accounts, privacy]
 status: accepted
 lang: en
 created: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-03
 sources: ["[[coach-note]]", "[[lore-online-account-plan]]"]
 related: ["[[lore-online]]", "[[lore-dungeon-coach]]", "[[lore-dungeon-website]]"]
 supersedes: ["[[coach-build-stack]]"]
@@ -37,6 +37,8 @@ Option 3: **Lore Online becomes the Lore Dungeon account service and everything 
 ## Progress
 - 2026-11-30: Lore Online's plan A0–A8 approved; A1, A2, A4 built locally, not deployed ([[lore-online-account-plan]]).
 - 2026-11-30 (later): A3 account page built and reviewed; still local, not pushed or deployed ([[lore-online-account-plan]]).
+- 2026-12-02: A5–A8 done; deployed (Worker `3d558f43`), pushed; the owner's sign-in on `/account` works. Website forms
+  live on Lore Online, waiting for the site's switch; then Supabase is retired ([[lore-online-account-plan]]).
 
 ## Design rules
 - **Shared identity, separate data:** the account holds identity only; each app keeps its own D1 database keyed by
