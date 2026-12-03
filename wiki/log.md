@@ -784,3 +784,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C10a home, calendar, history and entry pages done (Coach session)
 - Signed-in home is now "Today" (what is due and done, week strip, recent, coming up); month calendar with planned reminders; history with type and month filters; read-only thought-record view with Older / Newer; new top bar and phone tab bar. Read only, nothing new stored. Reviewed by coach-reviewer (Opus, high): ready after fixes (the tab title showed entry text; reads past 500 rows; filters). Known limit: "show older" can skip part of a day at 250+ entries a day. HU/DE wording waits for the owner. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-03] update | Coach: C10a committed and pushed (Coach session)
+- Commit aa734cd on `ImAHungover/lore-coach` main; also: My results in the top bar, Tools grouped (Write, Grow, Know yourself, Reminders). Next: C11 go-live. Updated: [[lore-dungeon-coach]].
