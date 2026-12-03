@@ -771,3 +771,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C8 reminders and calendar files (Coach session)
 - Reminders page (gratitude, weekly check-in, Big Five retake every 3 months, own reminders) and `.ics` calendar files with a time zone computed per account; reviewed by coach-reviewer (Opus, high): fixed, then ready. No email yet (C9). Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-03] update | Coach: C9 email reminders (Coach session)
+- Email reminders: confirmed address (double opt-in, encrypted), 15-minute cron sender, one-click unsubscribe, programme-day reminders. Q1 decided by the owner: Cloudflare Email Sending on Workers Paid (upgrade before go-live), no new processor. Reviewed by coach-reviewer (Opus, high): fixed, then ready. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
