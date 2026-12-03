@@ -100,8 +100,8 @@ next to the two game sessions. Steps and actions for all three sessions are belo
   purpose → the match ends `abandoned` at once; the room says `match.waiting` `server.busy` while another match holds
   the server. Add-on 0.8.0 (`player_quit`, panel text EN/HU; also fixes a seat-replace leak) pushed and handed to
   Bomber for QL4; room service live (Worker `f64a9e26`). The quick end needs Bomber's release + switch.
-- **Web font (2026-11-29):** the stats, sign-in, privacy and admin pages use JetBrains Mono, Bomber's font, served
-  by the Worker at `/fonts/` (OFL license included, no font CDN).
+- **Web font:** JetBrains Mono (2026-11-29) was dropped again on 2026-12-03 for readability: the web pages use the
+  visitor's system font, `/fonts/` is gone (`ef0b19e`, `bde5b0d`; not deployed yet).
 - **Production on Bomber 0.20.0 (2026-11-29):** Edgegap `bomber-0.20.0-421950c` (digest checked, test start READY in
   9 s), clients 0.20.0+, Worker `c11d01e5`; 0.19.1's version deleted. Brings QL4: a quit ends the match at once when
   every player quit, a duel quit forfeits at once. Not tried: a real 0.20.0 online match with a quit.

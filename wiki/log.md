@@ -754,3 +754,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Stats pages tracker refreshed, morning (Morning status session)
 - Header date 2026-12-03. Account row set to done (deployed 2026-12-02, the owner's sign-in works, pushed); older /stats sign-in and Bomber Google-check rows re-checked. New rows: switch the website's forms to Lore Online, then retire Supabase (to do); A8 step 5 live form post from loredungeon.com (to do).
+
+## [2026-12-03] update | Lore Online web pages back to the system font (Lore Online session)
+- The owner found the system font easier to read: JetBrains Mono and `/fonts/` removed (`ef0b19e`, review fixes `bde5b0d`), committed locally, not pushed or deployed. Updated: [[lore-online]], [[stats-pages]].

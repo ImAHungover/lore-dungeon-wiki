@@ -138,7 +138,7 @@ Handed to the sessions as `docs/handover-stats-pages.md` in `lore-online` and `l
   because the co-op server held the only Edgegap slot. **Fixed by quick quit** (contract v1.4, add-on 0.8.0), live
   with **Bomber 0.20.0** since 2026-11-29 evening (Worker `c11d01e5`). Not seen yet: a real 0.20.0 match with a quit,
   an online 1v1 on 0.16.x+ ([[lore-online]], [[lore-bomber]]).
-- **Web font (2026-11-29):** `/stats` and `/admin/stats` use JetBrains Mono, served by the Worker.
+- **Web font:** back to the system font on 2026-12-03 (JetBrains Mono from 2026-11-29 dropped for readability; not deployed yet).
 - **Lore Dungeon account (A3 built 2026-11-30, not deployed):** `/stats` accepts the shared account browser session
   (`lore_account`) from the new `/account` page; its own older sign-in still works and is to be retired later; signing
   out on `/stats` also ends the account session in that browser ([[lore-online-account-plan]]).
