@@ -743,3 +743,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-02] update | Lore Online: hand-off for the website's forms (Lore Online session)
 - What the site must change to use Lore Online's forms (Turnstile site key, endpoints, manage link in the URL fragment, error texts, privacy link) and the checks before retiring Supabase: `~/Projects/lore-dungeon/lore-online/docs/website-forms-handoff.md`. For the session that builds the site.
+
+## [2026-12-03] update | Coach: C4 suggestions built, privacy section approved (Coach session)
+- Suggestions on the results page from the owner's draft Markdown (strict build, fingerprint test); reviewed by coach-reviewer (Opus, high): fixed, then ready. Coach's section of the shared privacy policy approved by the owner (full version) on 2026-12-02 and staged by Lore Online until Coach opens. C4 not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
