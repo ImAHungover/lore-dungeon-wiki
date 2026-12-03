@@ -765,3 +765,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C6 thought record (Coach session)
 - 7-column CBT thought record, encrypted, with strongest-feeling trend; reviewed by coach-reviewer (Opus, high): fixed, then ready. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-03] update | Coach: C7 programme and "your week" (Coach session)
+- 4-week start programme (progress only stored) and a read-only weekly look-back page; reviewed by coach-reviewer (Opus, high): fixed, then ready. Week 4 draft texts reworded to promise no reminders before C8. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
