@@ -787,3 +787,4 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C10a committed and pushed (Coach session)
 - Commit aa734cd on `ImAHungover/lore-coach` main; also: My results in the top bar, Tools grouped (Write, Grow, Know yourself, Reminders). Next: C11 go-live. Updated: [[lore-dungeon-coach]].
+- `/token` rate limits reworked after Coach's C10 review (`c13a5f0`, review fixes `34b311c`, `cf41511`, `384f180`; three Opus reviews): the client check comes first and only its failures count per address (30/min); issued tokens count per app (600/min, checked before the code is used); codes per account at `/authorize` (10/min, 200/day, over it the app gets `error=temporarily_unavailable`). Contract v1.6 note. Deployed as Worker `959a6460`, checked live, pushed; Coach told.
