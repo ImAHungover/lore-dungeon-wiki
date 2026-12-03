@@ -768,3 +768,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-03] update | Coach: C7 programme and "your week" (Coach session)
 - 4-week start programme (progress only stored) and a read-only weekly look-back page; reviewed by coach-reviewer (Opus, high): fixed, then ready. Week 4 draft texts reworded to promise no reminders before C8. Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-03] update | Coach: C8 reminders and calendar files (Coach session)
+- Reminders page (gratitude, weekly check-in, Big Five retake every 3 months, own reminders) and `.ics` calendar files with a time zone computed per account; reviewed by coach-reviewer (Opus, high): fixed, then ready. No email yet (C9). Not yet committed in the Coach repo. Updated: [[lore-dungeon-coach]].
