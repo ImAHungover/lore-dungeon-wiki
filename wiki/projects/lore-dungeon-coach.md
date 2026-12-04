@@ -16,8 +16,45 @@ part_of: ["[[lore-dungeon]]"]
 # Lore Dungeon Coach
 
 A web app that helps people build and develop their skills and potential: content- and survey-based,
-for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29. **Plan approved 2026-11-29; C0 (scaffold), C1 (sign-in, consent, settings; tested end to end against Lore Online's local sign-in) C2 (export, delete, Lore Online events, clean-up; delete events tested against Lore Online's local A4) C3 (Big Five test, results, history; HU/DE items still the owner's unchecked drafts) C4 (suggestions per trait and band from the owner's draft texts in `content/`) and C5 (gratitude journal; Coach's own encryption of journal text with a per-account key from the secret `COACH_DATA_KEY`) C6 (7-column thought record with mood trend, encrypted) C7 (4-week programme and "your week") C8 (reminders page and `.ics` calendar files, own reminder labels encrypted) and C9 (email reminders with double opt-in and one-click unsubscribe, sent by Cloudflare Email Sending; the owner upgrades to Workers Paid before go-live) and C10 (real Lore Online sign-in and events, tested against Lore Online's current code locally; production client secret made by the Lore Online session 2026-12-03; Coach's sign-in rate limit uses Cloudflare rate-limit namespace_id 1001, account-wide: don't reuse it) done; C10a (home dashboard, month calendar, history, read-only entry views with previous/next; nothing new stored; added by the owner 2026-12-03 after a UX review) done 2026-12-03, reviewed, committed aa734cd and pushed; adaptation to Lore Online contract v1.6 (code format check before /token, "Too many sign-in tries" message, invalid_client logged) reviewed 2026-12-03 evening, not committed yet; next C11 (go-live)**; Coach's privacy section approved 2026-12-02 and staged in Lore Online's policy until Coach opens; repo on GitHub `ImAHungover/lore-coach` (earlier: plan written (repo `~/Projects/lore-dungeon/coach`, `docs/plan.md`: Worker + D1 in the EU, slices C0–C11, owner's answers: Cloudflare email first, free text encrypted in the app, weekly check-in a reminder only, a guided **4-week programme** in v1; sign-in built against Lore Online's contract v1.5 §13; dev server on port 8789)); no validated HU/DE 50-item IPIP set found, so HU/DE items are drafts marked not validated. On loredungeon.com
-it stays "coming soon" with the waiting list until the first version works.
+for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29; plan approved 2026-11-29; **built (C0–C10a),
+not live yet; next C11 (go-live)**. Repo `~/Projects/lore-dungeon/coach`, GitHub `ImAHungover/lore-coach` (public),
+plan `docs/plan.md`. On loredungeon.com it stays "coming soon" with the waiting list until Coach opens.
+
+## Status (review by the knowledge session, 2026-12-04)
+20 commits, 257 tests, every slice reviewed independently (`coach-reviewer`, Opus, high effort) before it counted.
+| Slice | What it gives | State |
+|---|---|---|
+| C0–C1 | Worker scaffold (Hono pages, EN/HU/DE, crisis box); sign-in with the Lore Dungeon account, Coach consent, settings | Done |
+| C2 | My data: JSON export, printable page, delete Coach data; Lore Online events (signed out everywhere, delete) | Done, all three events tested end to end |
+| C3–C4 | Big Five test (50 IPIP items, 5 pages), results with bands, history; suggestions per trait and band | Done; HU/DE items marked not validated |
+| C5–C6 | Gratitude journal; 7-column thought record with feelings before/after and average change; free text encrypted per account (AES-GCM, key from `COACH_DATA_KEY`) | Done |
+| C7 | 4-week programme (one task a day) and "Your week" look back | Done |
+| C8–C9 | Reminders (daily, weekly, 3-monthly retake, own); `.ics` calendar files; email reminders with double opt-in and one-click unsubscribe | Done; real sending untested |
+| C10 | Real Lore Online sign-in and events; production client secret made by Lore Online | Done locally; production waits for C11 |
+| C10a | Today dashboard, month calendar, history with filters, read-only entry views (owner's UX slice) | Done, committed `aa734cd` |
+| v1.6 adaptation | Lore Online contract v1.6 (code check before /token, "too many sign-in tries") | Reviewed, **not committed** (6 files) |
+| **C11** | Go-live | **Next** |
+
+**Changed from earlier decisions:** Q1 (owner, 2026-12-03): reminder emails go through Cloudflare Email Sending,
+which sends to any address only on **Workers Paid ($5/month)**; the owner upgrades before C11. This is the first
+paid item in the otherwise free-tier stack ([[one-lore-dungeon-account]]). Also decided: weekly check-in is a
+reminder only (Q3), a guided 4-week programme in v1 (Q5), free text encrypted in the app (Q2). Proposed, not yet
+confirmed: keep the 50 raw answers (Q4), band limits 39/60 (Q6).
+
+**C11 checklist (from `docs/plan.md`):** upgrade to Workers Paid and onboard loredungeon.com for Email Sending,
+confirm `MAIL_FROM`; D1 with `--jurisdiction eu`; coach.loredungeon.com as a custom domain (no challenge or Bot Fight
+Mode on `/api/lore-events`); secrets `LORE_CLIENT_SECRET` (from `~/.lore-online/coach-client-secret.txt`, then delete
+the file), `COACH_DATA_KEY`, `COACH_COOKIE_KEY`; production `vars` and rate-limit binding; Workers Logs without
+headers, cookies or query strings; `docs/operations.md`; **DPIA (`docs/dpia.md`) not started**; Lore Online's
+staged privacy copy updated; smoke test with real Discord and Google sign-in.
+
+**Waiting for the owner:** commit of the v1.6 adaptation; check of the HU/DE test items (e.g. HU item 40), the
+English "gender" wording (IPIP says "same sex"), suggestion and programme texts in three languages, the German
+label "Probier", HU/DE names of the Tools groups, week 4 task 3 pointing at reminders; Q4 and Q6.
+
+**Not tested yet:** real phones, Safari and Firefox, screen readers, importing `.ics` into Google/Apple/Outlook,
+real email delivery and one-click unsubscribe in Gmail/Outlook, production. Known limits: "show older" can skip part
+of a day at about 250+ entries of one kind; five time zones with irregular rules are exact for about six years.
 
 ## What it does
 - A **personality test**, then **smart suggestions** for development.

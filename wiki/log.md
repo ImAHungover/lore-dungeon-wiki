@@ -802,3 +802,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Lore Bomber: system font committed and pushed `be061af` (Lore Bomber session)
 - Review (Opus, high): ready, 5 minor, fixed or noted. Not released.
+
+## [2026-12-04] review | Coach progress reviewed (knowledge session)
+- C0–C10a built and reviewed (20 commits, 257 tests); v1.6 adaptation reviewed but not committed; next C11 go-live. Q1 means Workers Paid ($5/month) for reminder emails, the first paid item. DPIA not started; HU/DE content and wording checks wait for the owner. Coach page intro condensed into a Status section. Updated: [[lore-dungeon-coach]].
