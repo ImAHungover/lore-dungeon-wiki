@@ -788,3 +788,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-12-03] update | Coach: C10a committed and pushed (Coach session)
 - Commit aa734cd on `ImAHungover/lore-coach` main; also: My results in the top bar, Tools grouped (Write, Grow, Know yourself, Reminders). Next: C11 go-live. Updated: [[lore-dungeon-coach]].
 - `/token` rate limits reworked after Coach's C10 review (`c13a5f0`, review fixes `34b311c`, `cf41511`, `384f180`; three Opus reviews): the client check comes first and only its failures count per address (30/min); issued tokens count per app (600/min, checked before the code is used); codes per account at `/authorize` (10/min, 200/day, over it the app gets `error=temporarily_unavailable`). Contract v1.6 note. Deployed as Worker `959a6460`, checked live, pushed; Coach told.
+
+## [2026-12-04] update | Morning check (Morning status session)
+- Since yesterday's run the sessions logged: Lore Online system font (deployed `0f0f9bdd`), Coach's production client secret (`b89297c9`) and the `/token` rate limits (`959a6460`); Coach C5–C10a (committed `aa734cd`, pushed). No new raw notes. Lore Chess (1.11.0) and Lore Bomber (0.20.0): no new commits.
+- Not yet recorded, now ingested: the `/token` rate limits on [[lore-online]]; Coach's uncommitted contract v1.6 adaptation (6 files modified in the Coach repo, `docs/plan.md` 2026-12-03 evening) on [[lore-dungeon-coach]].
+- Stale, not changed: the Coach entries for C5–C9 and C10 say "not yet committed in the Coach repo"; they are (`22e457c`…`52c5add`, pushed). The Coach C5 entry also holds a Lore Online bullet (system font deploy `0f0f9bdd`) that belongs to the Lore Online font entry.

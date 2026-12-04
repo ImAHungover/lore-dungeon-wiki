@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-12-03
+updated: 2026-12-04
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-online-repo-docs-2026-11-24]]", "[[lore-online-account-plan]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -136,6 +136,10 @@ Delete my data per app and for everything, and an API for the website's waiting 
 - **2026-12-02 evening (from the repo, `1d428fa`, `5f8ccfd`):** the owner signed in on `/account` — works. `main` is
   pushed (even with origin). Still to check: a real form post from loredungeon.com (A8 step 5); hand-off for the site
   in `docs/website-forms-handoff.md` ([[lore-online-account-plan]]).
+- **2026-12-03 evening:** `/token` rate limits reworked after Coach's C10 review (`c13a5f0`, `34b311c`, `cf41511`,
+  `384f180`): client-check failures count per address (30/min), issued tokens per app (600/min), codes per account at
+  `/authorize` (10/min, 200/day; over it the app gets `error=temporarily_unavailable`). Contract v1.6 note. Deployed as
+  Worker `959a6460`, pushed.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |
