@@ -793,3 +793,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Since yesterday's run the sessions logged: Lore Online system font (deployed `0f0f9bdd`), Coach's production client secret (`b89297c9`) and the `/token` rate limits (`959a6460`); Coach C5–C10a (committed `aa734cd`, pushed). No new raw notes. Lore Chess (1.11.0) and Lore Bomber (0.20.0): no new commits.
 - Not yet recorded, now ingested: the `/token` rate limits on [[lore-online]]; Coach's uncommitted contract v1.6 adaptation (6 files modified in the Coach repo, `docs/plan.md` 2026-12-03 evening) on [[lore-dungeon-coach]].
 - Stale, not changed: the Coach entries for C5–C9 and C10 say "not yet committed in the Coach repo"; they are (`22e457c`…`52c5add`, pushed). The Coach C5 entry also holds a Lore Online bullet (system font deploy `0f0f9bdd`) that belongs to the Lore Online font entry.
+
+## [2026-12-04] update | Stats pages tracker refreshed, morning (Morning status session)
+- Header date 2026-12-04. JetBrains Mono row marked as replaced; friend test, Bomber Google-check, older /stats sign-in and website-forms rows re-checked (no change). New rows (done): web pages back to the system font (`0f0f9bdd`), Coach's production client secret (`b89297c9`), `/token` rate limits per app (`959a6460`).
