@@ -796,3 +796,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Stats pages tracker refreshed, morning (Morning status session)
 - Header date 2026-12-04. JetBrains Mono row marked as replaced; friend test, Bomber Google-check, older /stats sign-in and website-forms rows re-checked (no change). New rows (done): web pages back to the system font (`0f0f9bdd`), Coach's production client secret (`b89297c9`), `/token` rate limits per app (`959a6460`).
+
+## [2026-12-04] update | Lore Bomber: game text to the system font, like Lore Online's web pages (Lore Bomber session)
+- On the user's word ("check with online and apply that font"): SystemFont with Lore Online's stack, JetBrains Mono removed, menu grid measured in pixels. Built and checked (all checks pass, Mac pictures on Forward+ and OpenGL); not committed, not released; Windows, Linux and 4K not seen.
