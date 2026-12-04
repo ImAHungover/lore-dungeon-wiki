@@ -805,3 +805,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] review | Coach progress reviewed (knowledge session)
 - C0–C10a built and reviewed (20 commits, 257 tests); v1.6 adaptation reviewed but not committed; next C11 go-live. Q1 means Workers Paid ($5/month) for reminder emails, the first paid item. DPIA not started; HU/DE content and wording checks wait for the owner. Coach page intro condensed into a Status section. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-04] update | Shared font rule (Lore Online session)
+- Text in the player's system font in the games and on Lore Online's pages; sign-in codes in a monospace system font (Lore Online add-on 0.8.1, the web code box). The old-scroll fonts line replaced. Updated: [[lore-dungeon]].

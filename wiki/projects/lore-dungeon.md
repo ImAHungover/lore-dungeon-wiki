@@ -33,8 +33,9 @@ One of the two groups in my [[freelance-portfolio]].
 - Logo: a maze in a rounded square with a brain at the centre, wordmark "Lore Dungeon"
   (black and white). File: `raw/assets/lore-dungeon/lore-dungeon-logo.png`.
 - Game app icons put a game symbol where the brain sits: a knight for Lore Chess, a rune orb for Lore Bomber.
-- Shared game look: old-scroll fonts **Uncial Antiqua** (titles) and **Alegreya SC** (text),
-  gold highlights, living menus over a 3D dungeon; low-poly [[kaykit]] art.
+- Shared look: text in the **player's own system font** (San Francisco, Segoe UI, the desktop's sans-serif; no font
+  files ship) in the games and on Lore Online's pages since 2026-12-04; codes read character by character (sign-in
+  codes) in a **monospace** system font. Earlier: Uncial Antiqua and Alegreya SC, then JetBrains Mono. Gold highlights, living menus over a 3D dungeon; low-poly [[kaykit]] art.
 - Publisher name on stores: **ImAHungover** (GitHub, Homebrew tap, Scoop bucket, itch.io).
 
 ## Open questions
