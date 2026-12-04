@@ -97,7 +97,7 @@ the new Hard is not play-tested yet.
 
 ## Look and sound
 - 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (released in 0.11.0): grey stone stays, many kinds of green tree and bush can be blasted. Stone Dungeon is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): many kinds of grey stone pillar and wall stay, brown wooden stores can be blasted. On both, gold, red and teal are kept for power-ups, gate and orbs.
-- Font: the player's own system font from 2026-12-04, following [[lore-online]]'s web pages back to the system font (lore-online `ef0b19e`); same list through Godot's SystemFont (San Francisco on a Mac, Segoe UI on Windows, sans-serif on Linux), bold titles and HUD, no font file ships. Released in 0.20.1 (2026-12-04, `4fa56e3`) with add-on 0.8.1 (sign-in code in the system monospace); server image `bomber-0.20.1-4fa56e3` pushed, waiting for Lore Online's switch. The menu columns are now measured in pixels, as the font is not monospaced. Before: JetBrains Mono (2026-11-29, 0.20.0), and earlier Uncial Antiqua and Alegreya SC, as in [[lore-chess]].
+- Font: the player's own system font from 2026-12-04, following [[lore-online]]'s web pages back to the system font (lore-online `ef0b19e`); same list through Godot's SystemFont (San Francisco on a Mac, Segoe UI on Windows, sans-serif on Linux), bold titles and HUD, no font file ships. Released in 0.20.1 (2026-12-04, `4fa56e3`) with add-on 0.8.1 (sign-in code in the system monospace); live online since Lore Online's switch the same day (Worker `3a9b9a5a`). The menu columns are now measured in pixels, as the font is not monospaced. Before: JetBrains Mono (2026-11-29, 0.20.0), and earlier Uncial Antiqua and Alegreya SC, as in [[lore-chess]].
 - Blasts: Fire and smoke from Binbun's [[stylized-explosion-fx|Stylized Explosion FX]] pack (CC0), picked 2026-11-22, released in 0.11.0. Forward+ only; OpenGL draws the older flames.
 - Skeletons killed by a blast fly apart into their own bones (picked 2026-11-22, released in 0.11.0).
 - How to keep a map readable (what stays against what can be blasted, colours kept off the board) is in the repo's `README.md`; any new piece is picked by the view from the tile, never from the rules' random numbers.
@@ -388,7 +388,7 @@ checked locally, not play-tested:
   co-op players quit → report 2.1 s later. Closing the game window still counts as a lost connection. See [[lore-online]].
 
 ## Release 0.20.1 (2026-12-04)
-- `4fa56e3`, tag v0.20.1, on the user's "release it" (2026-12-04). The system font, add-on 0.8.1, new store pictures; image `bomber-0.20.1-4fa56e3` waiting for Lore Online's switch.
+- `4fa56e3`, tag v0.20.1, on the user's "release it" (2026-12-04). The system font, add-on 0.8.1, new store pictures; image `bomber-0.20.1-4fa56e3` live: Lore Online switched the same day (Worker `3a9b9a5a`, minimum client 0.20.1; no real match on 0.20.1 yet).
 
 ## Release 0.20.0 (2026-11-29)
 - `421950c`, tag v0.20.0, on the user's "release it". JetBrains Mono, menus in columns, the quick leave (QL4, add-on 0.8.0).
