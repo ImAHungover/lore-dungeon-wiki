@@ -387,8 +387,10 @@ checked locally, not play-tested:
   away gave the absent one the win; re-review ready), 15 checks pass; released in 0.20.0 (2026-11-29, `421950c`), live online the same day.** Door tests: both
   co-op players quit → report 2.1 s later. Closing the game window still counts as a lost connection. See [[lore-online]].
 
-## Release 0.20.0 (2026-11-29)
+## Release 0.20.1 (2026-12-04)
 - `4fa56e3`, tag v0.20.1, on the user's "release it" (2026-12-04). The system font, add-on 0.8.1, new store pictures; image `bomber-0.20.1-4fa56e3` waiting for Lore Online's switch.
+
+## Release 0.20.0 (2026-11-29)
 - `421950c`, tag v0.20.0, on the user's "release it". JetBrains Mono, menus in columns, the quick leave (QL4, add-on 0.8.0).
   Rules unchanged (scores comparable), network changed. Release review (Opus, high): ready. All channels verified
   (GitHub, Homebrew, Scoop, itch.io, notarized Mac). Server image `bomber-0.20.0-421950c`
