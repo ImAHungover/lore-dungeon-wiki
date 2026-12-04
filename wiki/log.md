@@ -811,3 +811,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Lore Bomber: add-on 0.8.1 copied in (Lore Bomber session)
 - From lore-online `7708871` on the user's "Copy it in"; checks pass; uncommitted in Bomber, not released.
+
+## [2026-12-04] update | Lore Bomber: add-on 0.8.1 pushed `11a7f58` (Lore Bomber session)
+- Not released; the next release carries the system font and 0.8.1.
