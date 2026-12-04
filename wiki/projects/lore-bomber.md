@@ -7,7 +7,7 @@ status: stable
 lang: en
 created: 2026-11-04
 updated: 2026-11-28
-version: 0.20.0
+version: 0.20.1
 repo: "~/Projects/lore-dungeon/lore-bomber"
 sources: ["[[game-ideas-note]]", "[[multiplayer-note]]", "[[lore-bomber-refinement]]", "[[lore-bomber-repo-docs]]", "[[lore-online-repo-docs]]"]
 related: ["[[turn-based-and-real-time-multiplayer]]", "[[lore-bomber-godot]]", "[[lore-chess]]", "[[lore-bomber-online-plan]]"]
@@ -61,6 +61,7 @@ Online plan decided 2026-11-17: [[lore-bomber-online-plan]].
 | 0.19.0 | Twelve stages in four acts, co-op adds a runner, stage select of reached stages |
 | 0.19.1 | A deeper explosion (sound only; rules unchanged) |
 | 0.20.0 | JetBrains Mono, menus in columns, a quit frees the server at once (rules unchanged; network changed) |
+| 0.20.1 | The system font (as on Lore Online's web pages), sign-in code in monospace (add-on 0.8.1), new store pictures (rules unchanged) |
 
 ## The game
 - **Arena:** 13 × 11 inside the wall, pillars on every second tile, random soft blocks.
@@ -96,7 +97,7 @@ the new Hard is not play-tested yet.
 
 ## Look and sound
 - 3D low-poly maps from [[kaykit]] packs. Old Library is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): square dark-topped bookcases stay, round tables and book piles can be blasted. Deep Forest is built from Forest Nature pieces since 2026-11-22 (released in 0.11.0): grey stone stays, many kinds of green tree and bush can be blasted. Stone Dungeon is built from Dungeon 1.1 pieces since 2026-11-22 (released in 0.11.0): many kinds of grey stone pillar and wall stay, brown wooden stores can be blasted. On both, gold, red and teal are kept for power-ups, gate and orbs.
-- Font: the player's own system font from 2026-12-04, following [[lore-online]]'s web pages back to the system font (lore-online `ef0b19e`); same list through Godot's SystemFont (San Francisco on a Mac, Segoe UI on Windows, sans-serif on Linux), bold titles and HUD, no font file ships. Committed and pushed `be061af`, not released yet (0.20.0 still has JetBrains Mono). Add-on 0.8.1 (sign-in code in the system monospace) committed and pushed `11a7f58` 2026-12-04, not released yet. The menu columns are now measured in pixels, as the font is not monospaced. Before: JetBrains Mono (2026-11-29, 0.20.0), and earlier Uncial Antiqua and Alegreya SC, as in [[lore-chess]].
+- Font: the player's own system font from 2026-12-04, following [[lore-online]]'s web pages back to the system font (lore-online `ef0b19e`); same list through Godot's SystemFont (San Francisco on a Mac, Segoe UI on Windows, sans-serif on Linux), bold titles and HUD, no font file ships. Released in 0.20.1 (2026-12-04, `4fa56e3`) with add-on 0.8.1 (sign-in code in the system monospace); server image `bomber-0.20.1-4fa56e3` pushed, waiting for Lore Online's switch. The menu columns are now measured in pixels, as the font is not monospaced. Before: JetBrains Mono (2026-11-29, 0.20.0), and earlier Uncial Antiqua and Alegreya SC, as in [[lore-chess]].
 - Blasts: Fire and smoke from Binbun's [[stylized-explosion-fx|Stylized Explosion FX]] pack (CC0), picked 2026-11-22, released in 0.11.0. Forward+ only; OpenGL draws the older flames.
 - Skeletons killed by a blast fly apart into their own bones (picked 2026-11-22, released in 0.11.0).
 - How to keep a map readable (what stays against what can be blasted, colours kept off the board) is in the repo's `README.md`; any new piece is picked by the view from the tile, never from the rules' random numbers.

@@ -814,3 +814,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Lore Bomber: add-on 0.8.1 pushed `11a7f58` (Lore Bomber session)
 - Not released; the next release carries the system font and 0.8.1.
+
+## [2026-12-04] update | Lore Bomber: 0.20.1 released (Lore Bomber session)
+- `4fa56e3`, tag v0.20.1, on the user's "release it": system font, add-on 0.8.1, new store pictures. All channels verified; image `bomber-0.20.1-4fa56e3` pushed and handed to Lore Online; waiting for their switch.
