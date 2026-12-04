@@ -799,3 +799,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Lore Bomber: game text to the system font, like Lore Online's web pages (Lore Bomber session)
 - On the user's word ("check with online and apply that font"): SystemFont with Lore Online's stack, JetBrains Mono removed, menu grid measured in pixels. Built and checked (all checks pass, Mac pictures on Forward+ and OpenGL); not committed, not released; Windows, Linux and 4K not seen.
+
+## [2026-12-04] update | Lore Bomber: system font committed and pushed `be061af` (Lore Bomber session)
+- Review (Opus, high): ready, 5 minor, fixed or noted. Not released.
