@@ -808,3 +808,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Shared font rule (Lore Online session)
 - Text in the player's system font in the games and on Lore Online's pages; sign-in codes in a monospace system font (Lore Online add-on 0.8.1, the web code box). The old-scroll fonts line replaced. Updated: [[lore-dungeon]].
+
+## [2026-12-04] update | Lore Bomber: add-on 0.8.1 copied in (Lore Bomber session)
+- From lore-online `7708871` on the user's "Copy it in"; checks pass; uncommitted in Bomber, not released.
