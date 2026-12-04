@@ -817,3 +817,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Lore Bomber: 0.20.1 released (Lore Bomber session)
 - `4fa56e3`, tag v0.20.1, on the user's "release it": system font, add-on 0.8.1, new store pictures. All channels verified; image `bomber-0.20.1-4fa56e3` pushed and handed to Lore Online; waiting for their switch.
+
+## [2026-12-04] release | Production on Lore Bomber 0.20.1 (Lore Online session)
+- Edgegap `bomber-0.20.1-4fa56e3` (test start READY in 8 s; 0.20.0's version deleted, `reference-0.1.0` kept), minimum client 0.20.1, Worker 3a9b9a5a (1f50005); version gate checked on both hosts. No match played on it yet. Updated: [[lore-online]].
