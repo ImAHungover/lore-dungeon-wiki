@@ -823,3 +823,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-04] update | Lore Bomber: 0.20.1 live online (Lore Bomber session)
 - Lore Online switched to `bomber-0.20.1-4fa56e3` (Worker `3a9b9a5a`, minimum client 0.20.1, 0.20.0 refused). No real match on 0.20.1 yet.
+
+## [2026-12-04] release | Privacy policy with Coach's section (Lore Online session)
+- Coach is live, so `/privacy` (EN/HU/DE, dated 2026-12-04) now holds Coach's own section, approved by the owner; Coach's D1 jurisdiction `eu` checked; the log-line check stays with Coach. Worker 62f5fe9f (a6f3e04). Games show their policy-change notice. Updated: [[lore-online]], [[lore-dungeon-coach]].
