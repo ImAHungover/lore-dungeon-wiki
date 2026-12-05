@@ -6,8 +6,8 @@ tags: [web-app, self-development]
 status: active
 lang: en
 created: 2026-11-29
-updated: 2026-12-04
-sources: ["[[coach-note]]"]
+updated: 2026-12-05
+sources: ["[[coach-note]]", "[[coach-repo-docs]]"]
 related: ["[[lore-dungeon-book-shop]]", "[[lore-online]]"]
 uses: []
 depends_on: []
@@ -17,7 +17,7 @@ part_of: ["[[lore-dungeon]]"]
 
 A web app that helps people build and develop their skills and potential: content- and survey-based,
 for individuals who want to evolve ([[coach-note]]). Refined 2026-11-29; plan approved 2026-11-29; **built (C0–C10a),
-not live yet; next C11 (go-live)**. Repo `~/Projects/lore-dungeon/coach`, GitHub `ImAHungover/lore-coach` (public),
+live since 2026-12-04 (C11) on coach.loredungeon.com** ([[coach-repo-docs]]). Repo `~/Projects/lore-dungeon/coach`, GitHub `ImAHungover/lore-coach` (public),
 plan `docs/plan.md`. On loredungeon.com it stays "coming soon" with the waiting list until Coach opens.
 
 ## Status (review by the knowledge session, 2026-12-04)
@@ -30,10 +30,10 @@ plan `docs/plan.md`. On loredungeon.com it stays "coming soon" with the waiting 
 | C5–C6 | Gratitude journal; 7-column thought record with feelings before/after and average change; free text encrypted per account (AES-GCM, key from `COACH_DATA_KEY`) | Done |
 | C7 | 4-week programme (one task a day) and "Your week" look back | Done |
 | C8–C9 | Reminders (daily, weekly, 3-monthly retake, own); `.ics` calendar files; email reminders with double opt-in and one-click unsubscribe | Done; real sending untested |
-| C10 | Real Lore Online sign-in and events; production client secret made by Lore Online | Done locally; production waits for C11 |
+| C10 | Real Lore Online sign-in and events; production client secret made by Lore Online | Done; live with C11 (a real sign-in not yet verified) |
 | C10a | Today dashboard, month calendar, history with filters, read-only entry views (owner's UX slice) | Done, committed `aa734cd` |
-| v1.6 adaptation | Lore Online contract v1.6 (code check before /token, "too many sign-in tries") | Reviewed, **not committed** (6 files) |
-| **C11** | Go-live | **Next** |
+| v1.6 adaptation | Lore Online contract v1.6 (code check before /token, "too many sign-in tries") | Reviewed; committed `452c1a2` (2026-12-04, pushed) |
+| **C11** | Go-live | **Live 2026-12-04** (`43a2fb2`, Worker `lore-dungeon-coach-production` 97cfa63c); see Go-live below |
 
 **Changed from earlier decisions:** Q1 (owner, 2026-12-03): reminder emails go through Cloudflare Email Sending,
 which sends to any address only on **Workers Paid ($5/month)**; the owner upgrades before C11. This is the first
@@ -45,16 +45,33 @@ confirmed: keep the 50 raw answers (Q4), band limits 39/60 (Q6).
 confirm `MAIL_FROM`; D1 with `--jurisdiction eu`; coach.loredungeon.com as a custom domain (no challenge or Bot Fight
 Mode on `/api/lore-events`); secrets `LORE_CLIENT_SECRET` (from `~/.lore-online/coach-client-secret.txt`, then delete
 the file), `COACH_DATA_KEY`, `COACH_COOKIE_KEY`; production `vars` and rate-limit binding; Workers Logs without
-headers, cookies or query strings; `docs/operations.md`; **DPIA (`docs/dpia.md`) not started**; Lore Online's
+headers, cookies or query strings; `docs/operations.md`; **DPIA (`docs/dpia.md`) drafted 2026-12-04, sign-off open**; Lore Online's
 staged privacy copy updated; smoke test with real Discord and Google sign-in.
 
-**Waiting for the owner:** commit of the v1.6 adaptation; check of the HU/DE test items (e.g. HU item 40), the
+**Waiting for the owner:** check of the HU/DE test items (e.g. HU item 40), the
 English "gender" wording (IPIP says "same sex"), suggestion and programme texts in three languages, the German
 label "Probier", HU/DE names of the Tools groups, week 4 task 3 pointing at reminders; Q4 and Q6.
 
 **Not tested yet:** real phones, Safari and Firefox, screen readers, importing `.ics` into Google/Apple/Outlook,
 real email delivery and one-click unsubscribe in Gmail/Outlook, production. Known limits: "show older" can skip part
 of a day at about 250+ entries of one kind; five time zones with irregular rules are exact for about six years.
+
+## Go-live (2026-12-04)
+From `docs/plan.md` ([[coach-repo-docs]]); not logged by the Coach session in this wiki.
+- **Owner steps done:** Workers Paid; Email Sending on loredungeon.com (DNS, DMARC `p=reject`, 200 emails a day to
+  start); D1 `coach` with jurisdiction **eu**; secrets set (the client secret file deleted; data key kept in the owner's
+  password manager); Always Use HTTPS on.
+- **Pre-deploy review** (coach-reviewer, Opus, high): ready after minor fixes (truer log and retention texts, Coach's
+  own rate-limit `namespace_id` 26121, stricter `tools/predeploy.mjs` guard).
+- **Deployed** on the owner's "Deploy now": `43a2fb2`, version 97cfa63c, migrations 0001–0003 on the EU database;
+  headers, https redirect, `/health`, the events endpoint and the sign-in redirect checked live. Lore Online then
+  published Coach's section in `/privacy` ([[lore-online]]).
+- **Fix after go-live:** Month · Week · List switcher on all three calendar pages (`bcc3175`, deployed d01800ae).
+- **Tool hints** (one line per tool in the menu and on its start page; HU/DE wait for the owner): `a16aa25`,
+  committed and pushed, **not deployed** (owner: "Commit and push no deploy"). 263 tests.
+- **Still open:** the `content/` check, DPIA sign-off, the owner's OK on the privacy text (the owner chose to go live
+  before these); not yet verified live: a real Google/Discord sign-in, consent, an entry, My data, sign-out, delete,
+  a Lore Online event for a real account, a real reminder email, what Workers Logs store.
 
 ## What it does
 - A **personality test**, then **smart suggestions** for development.

@@ -22,7 +22,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[witchcraft-game]] — Magicka-like witchcraft game or minimalistic RPG (idea)
 - [[lore-dungeon-toy-shop]] — toys/games webshop (no details yet)
 - [[lore-dungeon-website]] — loredungeon.com on Lovable: games, books, toys, Coach; EN/HU/DE; refined 2026-11-29
-- [[lore-dungeon-coach]] — web app: Big Five test, gratitude and 7-column journals, reminders; refined 2026-11-29, not built
+- [[lore-dungeon-coach]] — web app: Big Five test, gratitude and 7-column journals, reminders; live since 2026-12-04 (C11)
 - [[lore-dungeon-book-shop]] — books/eBooks webshop: psychology, software, AI; HU + EN
 - [[resultlab]] — engineering studio (AI, web, mobile, manufacturing): website and OpenFortiClient
 - [[resultlab-website]] — Resultlab studio site: AI, web, mobile, manufacturing; EN/DE/HU
@@ -79,6 +79,7 @@ Catalog of every wiki page. The LLM keeps this up to date on every ingest.
 - [[lore-online-account-plan]] — Lore Online repo: account plan A0–A8; all slices done, deployed 2026-12-02 (Worker `3d558f43`), owner's sign-in works
 - [[lore-online-repo-docs-2026-11-24]] — Lore Online repo, 2026-11-24: stats UX redesign deployed, contract v1.3, privacy policy, switches to Bomber 0.14.0–0.15.0
 - [[lore-chess-repo-docs]] — Lore Chess repo docs at v1.11.0
+- [[coach-repo-docs]] — Coach repo docs (`docs/plan.md`, operations, DPIA draft): C11 go-live 2026-12-04, read 2026-12-05
 - [[resultlab-logo-concepts]] — Resultlab logo sheets and 3D render
 
 ## Synthesis
