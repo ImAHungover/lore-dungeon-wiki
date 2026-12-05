@@ -842,3 +842,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Values page, weekly check, Today/week/history wiring, export and delete; consent text v2 names values and religious or philosophical beliefs. Review: fix first, then ready after fixes. Not committed or deployed; deploy waits for Lore Online to publish the updated Coach privacy section and the owner's choice on v1-consent accounts. Updated: [[lore-dungeon-coach]].
 
 ## [2026-12-05] update | Coach: C13 quarterly goals built and reviewed, C12 pushed (Coach session)
+
+## [2026-12-05] update | Coach: C13 pushed, C14 personal shield built and reviewed (Coach session)
+- C13 committed and pushed (2c26817). C14 mockups approved ("Build it like this"); `/shield` built with strengths texts as a new owner-checked draft; independent review ready after minor fixes, all fixed. Not committed or deployed. Updated: [[lore-dungeon-coach]].
