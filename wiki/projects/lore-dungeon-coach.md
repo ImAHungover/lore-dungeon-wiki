@@ -34,7 +34,7 @@ plan `docs/plan.md`. On loredungeon.com it stays "coming soon" with the waiting 
 | C10a | Today dashboard, month calendar, history with filters, read-only entry views (owner's UX slice) | Done, committed `aa734cd` |
 | v1.6 adaptation | Lore Online contract v1.6 (code check before /token, "too many sign-in tries") | Reviewed; committed `452c1a2` (2026-12-04, pushed) |
 | **C11** | Go-live | **Live 2026-12-04** (`43a2fb2`, Worker `lore-dungeon-coach-production` 97cfa63c); see Go-live below |
-| C12–C14 | Values (3–5, weekly "did I live by it"), quarterly goals (1–3, tied to a value, if–then plan, weekly progress, quarter review), personal shield (coat of arms from values, Big Five strengths, goals, proud moments, motto) | **Planned 2026-12-05** (owner), not started; Coach `docs/plan.md` §6.2, choices Q7–Q11 |
+| C12–C14 | Values (3–5, weekly "did I live by it"), quarterly goals (1–3, tied to a value, if–then plan, weekly progress, quarter review), personal shield (coat of arms from values, Big Five strengths, goals, proud moments, motto) | **Planned 2026-12-05** (owner), Coach `docs/plan.md` §6.2, choices Q7–Q11. **C12 values built and reviewed 2026-12-05** (not committed or deployed); before deploy: consent text v2 (names values and beliefs), Lore Online publishes the updated Coach privacy section, owner decides how v1-consent accounts are asked. C13–C14 not started |
 
 **Changed from earlier decisions:** Q1 (owner, 2026-12-03): reminder emails go through Cloudflare Email Sending,
 which sends to any address only on **Workers Paid ($5/month)**; the owner upgrades before C11. This is the first

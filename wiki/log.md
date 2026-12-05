@@ -837,3 +837,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-05] update | Coach: C12–C14 planned (values, quarterly goals, personal shield) (Coach session)
 - Owner asked for more self-awareness tooling and chose values, quarterly goals with tracking, and the personal coat of arms (a values-clarification exercise, not a validated test). Planned as slices C12–C14 in Coach `docs/plan.md` §6.2 with open choices Q7–Q11; not started. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-05] update | Coach: C12 values built and reviewed (Coach session)
+- Values page, weekly check, Today/week/history wiring, export and delete; consent text v2 names values and religious or philosophical beliefs. Review: fix first, then ready after fixes. Not committed or deployed; deploy waits for Lore Online to publish the updated Coach privacy section and the owner's choice on v1-consent accounts. Updated: [[lore-dungeon-coach]].
