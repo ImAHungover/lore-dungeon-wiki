@@ -834,3 +834,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-05] update | Stats pages tracker refreshed, morning (Morning status session)
 - Header date 2026-12-05. Rows re-checked and updated for production on Bomber 0.20.1 (friend test, stages 8–12, quick-quit check), Coach's go-live (client secret, v1.6 adaptation committed `452c1a2`); website-forms, A8 step 5, older /stats sign-in and Google-check rows re-checked (no change). New rows: Bomber 0.20.1 release (done), production switch to 0.20.1 (done), privacy policy with Coach's section (done; DE/HU fix `2cc61ae` deploy not recorded), play a real match on 0.20.1 (to do), Coach live checks with a real account (to do).
+
+## [2026-12-05] update | Coach: C12–C14 planned (values, quarterly goals, personal shield) (Coach session)
+- Owner asked for more self-awareness tooling and chose values, quarterly goals with tracking, and the personal coat of arms (a values-clarification exercise, not a validated test). Planned as slices C12–C14 in Coach `docs/plan.md` §6.2 with open choices Q7–Q11; not started. Updated: [[lore-dungeon-coach]].
