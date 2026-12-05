@@ -840,3 +840,5 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 
 ## [2026-12-05] update | Coach: C12 values built and reviewed (Coach session)
 - Values page, weekly check, Today/week/history wiring, export and delete; consent text v2 names values and religious or philosophical beliefs. Review: fix first, then ready after fixes. Not committed or deployed; deploy waits for Lore Online to publish the updated Coach privacy section and the owner's choice on v1-consent accounts. Updated: [[lore-dungeon-coach]].
+
+## [2026-12-05] update | Coach: C13 quarterly goals built and reviewed, C12 pushed (Coach session)
