@@ -850,3 +850,5 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Since yesterday's run: Lore Chess (1.11.0), Lore Bomber (0.20.1) and Lore Online have no new commits or doc changes; no new raw notes. Only the Coach session worked (C12 values `9b80010`, C12 deploy decisions `1358493`, C13 goals `2c26817` pushed; C14 shield built, uncommitted), and it recorded all of it on [[lore-dungeon-coach]]. Nothing to ingest.
 - Stats pages tracker refreshed: header date 2026-12-06, open rows re-checked (no change); new row: Lore Online publishes the updated Coach privacy section before Coach deploys C12–C14 (to do).
 - Flagged, not changed: the stray "Ļ" before the `# Lore Dungeon website` heading is still an uncommitted edit (not from this session; left out of this commit). The Coach C13 log entry above has a heading but no body.
+
+## [2026-12-06] update | Coach: C14 personal shield committed and pushed (c6837bd, not deployed) (Coach session)
