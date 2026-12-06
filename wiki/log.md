@@ -852,3 +852,5 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 - Flagged, not changed: the stray "Ļ" before the `# Lore Dungeon website` heading is still an uncommitted edit (not from this session; left out of this commit). The Coach C13 log entry above has a heading but no body.
 
 ## [2026-12-06] update | Coach: C14 personal shield committed and pushed (c6837bd, not deployed) (Coach session)
+
+## [2026-12-06] update | Coach: C14 review gaps closed and pushed (aa2cb08, not deployed) (Coach session)
