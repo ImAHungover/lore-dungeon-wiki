@@ -6,7 +6,7 @@ tags: [online, platform, plan]
 status: draft
 lang: en
 created: 2026-11-17
-updated: 2026-12-05
+updated: 2026-12-06
 repo: "~/Projects/lore-dungeon/lore-online"
 sources: ["[[multiplayer-note]]", "[[lore-online-repo-docs]]", "[[lore-online-repo-docs-2026-11-24]]", "[[lore-online-account-plan]]"]
 related: ["[[multiplayer-engine]]", "[[multiplayer-engine-design]]", "[[lore-bomber-online-plan]]", "[[lore-chess-online-plan]]"]
@@ -145,8 +145,13 @@ Delete my data per app and for everything, and an API for the website's waiting 
   `bomber-0.20.1-4fa56e3`, minimum client 0.20.1, Worker `3a9b9a5a`); [[lore-dungeon-coach]] went live, so `/privacy`
   (EN/HU/DE, dated 2026-12-04) now holds Coach's own section, approved by the owner (`a6f3e04`, Worker `62f5fe9f`).
   Then a DE/HU wording fix from Coach's check (`2cc61ae`, "Datumsangaben" instead of "Daten", same date): committed and
-  pushed, the generated page holds it; a deploy of it is not recorded. Left: the website's forms (A8 step 5), then
+  pushed, the generated page holds it; deployed with the 2026-12-06 update. Left: the website's forms (A8 step 5), then
   Supabase retired.
+- **2026-12-06:** Coach's privacy section updated for [[lore-dungeon-coach]] C12–C14 (values, quarterly goals, personal
+  shield; values and goals can also be religious or philosophical beliefs, Art. 9). EN is Coach's text verbatim; HU/DE
+  translated by Lore Online, checked by the Coach session (three wording fixes). Approved by the owner; `/privacy`
+  EN/HU/DE dated 2026-12-06 (games show their policy-change notice), commit `419a1d5`, Worker `c303cf28`, pushed;
+  docs `f452e06`. Coach's C12–C14 deploy is unblocked.
 
 ## Three Claude Code sessions
 | Session | Repo | Builds |

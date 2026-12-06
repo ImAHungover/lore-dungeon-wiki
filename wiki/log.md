@@ -854,3 +854,6 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] action | title`
 ## [2026-12-06] update | Coach: C14 personal shield committed and pushed (c6837bd, not deployed) (Coach session)
 
 ## [2026-12-06] update | Coach: C14 review gaps closed and pushed (aa2cb08, not deployed) (Coach session)
+
+## [2026-12-06] update | Lore Online: Coach privacy section C12–C14 live (Lore Online session)
+- `/privacy` EN/HU/DE dated 2026-12-06 with Coach's values, quarterly goals and shield (commit `419a1d5`, Worker `c303cf28`), approved by the owner, HU/DE checked by the Coach session. Updated: [[lore-online]]. Not changed: the C12–C14 row on [[lore-dungeon-coach]] (Coach session's page) still says Lore Online must publish first.
